@@ -6,88 +6,520 @@
       "59": {
         "current": null,
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "205",
+              "exclusiveAreaM2": "59.87",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1350000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "205",
+              "exclusiveAreaM2": "59.87",
+              "floor": "중",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1350000000,
+              "tenantInPlace": true
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1350000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 2
         }
       }
     },
     "65a77504bee0": {
       "59": {
         "current": {
+          "listings": [
+            {
+              "building": "102",
+              "exclusiveAreaM2": "59.39",
+              "floor": 1,
+              "moveInStatus": "negotiable",
+              "priceWon": 1250000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "105",
+              "exclusiveAreaM2": "59.39",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1250000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "108",
+              "exclusiveAreaM2": "59.39",
+              "floor": "저",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1250000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "112",
+              "exclusiveAreaM2": "59.39",
+              "floor": 4,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1290000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "106",
+              "exclusiveAreaM2": "59.39",
+              "floor": 6,
+              "moveInStatus": "negotiable",
+              "priceWon": 1320000000,
+              "tenantInPlace": null
+            }
+          ],
           "lowestAskingPrice": {
             "priceWon": 1250000000,
             "scope": "all_profile_areas"
           },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-27T18:56:10.909263+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 5
         },
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "102",
+              "exclusiveAreaM2": "59.39",
+              "floor": 1,
+              "moveInStatus": "negotiable",
+              "priceWon": 1250000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "105",
+              "exclusiveAreaM2": "59.39",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1250000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "108",
+              "exclusiveAreaM2": "59.39",
+              "floor": "저",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1250000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "112",
+              "exclusiveAreaM2": "59.39",
+              "floor": 4,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1290000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "106",
+              "exclusiveAreaM2": "59.39",
+              "floor": 6,
+              "moveInStatus": "date_specified",
+              "priceWon": 1320000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1250000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
     "83be90ae0b8e": {
       "59": {
         "current": {
+          "listings": [
+            {
+              "building": "204",
+              "exclusiveAreaM2": "59.93",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1050000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "206",
+              "exclusiveAreaM2": "59.93",
+              "floor": 12,
+              "moveInStatus": "negotiable",
+              "priceWon": 1095000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "204",
+              "exclusiveAreaM2": "59.93",
+              "floor": "고",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1100000000,
+              "tenantInPlace": true
+            }
+          ],
           "lowestAskingPrice": {
             "priceWon": 1050000000,
             "scope": "all_profile_areas"
           },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-27T18:56:10.909263+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 3
         },
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "204",
+              "exclusiveAreaM2": "59.93",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1050000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "206",
+              "exclusiveAreaM2": "59.93",
+              "floor": 12,
+              "moveInStatus": "negotiable",
+              "priceWon": 1095000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "204",
+              "exclusiveAreaM2": "59.93",
+              "floor": "고",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1100000000,
+              "tenantInPlace": true
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1050000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 3
         }
       }
     },
     "b1caffa8123b": {
       "59": {
         "current": {
+          "listings": [
+            {
+              "building": "401",
+              "exclusiveAreaM2": "59.96",
+              "floor": 4,
+              "moveInStatus": "date_specified",
+              "priceWon": 1060000000,
+              "tenantInPlace": null
+            }
+          ],
           "lowestAskingPrice": {
             "priceWon": 1060000000,
             "scope": "all_profile_areas"
           },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 1
         },
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "401",
+              "exclusiveAreaM2": "59.96",
+              "floor": 4,
+              "moveInStatus": "date_specified",
+              "priceWon": 1060000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1060000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 1
         }
       }
     },
     "c03a8e48e6cdb": {
       "84": {
         "current": {
+          "listings": [
+            {
+              "building": "212",
+              "exclusiveAreaM2": "84.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1500000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "212",
+              "exclusiveAreaM2": "84.95",
+              "floor": 8,
+              "moveInStatus": "negotiable",
+              "priceWon": 1500000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "205",
+              "exclusiveAreaM2": "84.95",
+              "floor": 6,
+              "moveInStatus": "negotiable",
+              "priceWon": 1600000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "106",
+              "exclusiveAreaM2": "84.91",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1600000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "101",
+              "exclusiveAreaM2": "84.91",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "priceWon": 1630000000,
+              "tenantInPlace": null
+            }
+          ],
           "lowestAskingPrice": {
             "priceWon": 1500000000,
             "scope": "all_profile_areas"
           },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 5
         },
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "212",
+              "exclusiveAreaM2": "84.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1500000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "212",
+              "exclusiveAreaM2": "84.95",
+              "floor": 8,
+              "moveInStatus": "negotiable",
+              "priceWon": 1500000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "205",
+              "exclusiveAreaM2": "84.95",
+              "floor": 6,
+              "moveInStatus": "negotiable",
+              "priceWon": 1600000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "106",
+              "exclusiveAreaM2": "84.91",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1600000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "101",
+              "exclusiveAreaM2": "84.91",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "priceWon": 1630000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1500000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 5
         }
       }
     },
     "c0de9f2089ae7": {
       "59": {
         "current": {
+          "listings": [
+            {
+              "building": "203",
+              "exclusiveAreaM2": "59.88",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1300000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "202",
+              "exclusiveAreaM2": "59.88",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1300000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "202",
+              "exclusiveAreaM2": "59.88",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1320000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "202",
+              "exclusiveAreaM2": "59.88",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1320000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "203",
+              "exclusiveAreaM2": "59.88",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1320000000,
+              "tenantInPlace": null
+            }
+          ],
           "lowestAskingPrice": {
             "priceWon": 1300000000,
             "scope": "all_profile_areas"
           },
+          "lowestMoveInPrice": {
+            "priceWon": 1300000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 5
         },
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "203",
+              "exclusiveAreaM2": "59.88",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1300000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "202",
+              "exclusiveAreaM2": "59.88",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1300000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "202",
+              "exclusiveAreaM2": "59.88",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1320000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "202",
+              "exclusiveAreaM2": "59.88",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1320000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "203",
+              "exclusiveAreaM2": "59.88",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1320000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1300000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 1300000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 5
         }
       }
     },
@@ -103,32 +535,184 @@
     "c14206d78e4f8": {
       "51": {
         "current": {
+          "listings": [
+            {
+              "building": "105",
+              "exclusiveAreaM2": "51.32",
+              "floor": 6,
+              "moveInStatus": "date_specified",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "105",
+              "exclusiveAreaM2": "51.32",
+              "floor": 8,
+              "moveInStatus": "negotiable",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "107",
+              "exclusiveAreaM2": "51.32",
+              "floor": 7,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1480000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "107",
+              "exclusiveAreaM2": "51.32",
+              "floor": 6,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1500000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "105",
+              "exclusiveAreaM2": "51.32",
+              "floor": 6,
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1500000000,
+              "tenantInPlace": null
+            }
+          ],
           "lowestAskingPrice": {
             "priceWon": 1400000000,
             "scope": "all_profile_areas"
           },
+          "lowestMoveInPrice": {
+            "priceWon": 1500000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 5
         },
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "105",
+              "exclusiveAreaM2": "51.32",
+              "floor": 6,
+              "moveInStatus": "date_specified",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "105",
+              "exclusiveAreaM2": "51.32",
+              "floor": 8,
+              "moveInStatus": "negotiable",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "107",
+              "exclusiveAreaM2": "51.32",
+              "floor": 7,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1480000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "107",
+              "exclusiveAreaM2": "51.32",
+              "floor": 6,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1500000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "105",
+              "exclusiveAreaM2": "51.32",
+              "floor": 6,
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1500000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1400000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 1500000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 5
         }
       }
     },
     "c19ec50afc82b": {
       "50": {
         "current": {
+          "listings": [
+            {
+              "building": "107",
+              "exclusiveAreaM2": "50.82",
+              "floor": 6,
+              "moveInStatus": "negotiable",
+              "priceWon": 1710000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "107",
+              "exclusiveAreaM2": "50.82",
+              "floor": 6,
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1710000000,
+              "tenantInPlace": null
+            }
+          ],
           "lowestAskingPrice": {
             "priceWon": 1710000000,
             "scope": "all_profile_areas"
           },
+          "lowestMoveInPrice": {
+            "priceWon": 1710000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-27T18:56:10.909263+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 2
         },
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "107",
+              "exclusiveAreaM2": "50.82",
+              "floor": 6,
+              "moveInStatus": "negotiable",
+              "priceWon": 1710000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "107",
+              "exclusiveAreaM2": "50.82",
+              "floor": 6,
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1710000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1710000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 1710000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 2
         }
       }
     },
@@ -136,8 +720,60 @@
       "59": {
         "current": null,
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "301",
+              "exclusiveAreaM2": "59.87",
+              "floor": "저",
+              "moveInStatus": "date_specified",
+              "priceWon": 1330000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "304",
+              "exclusiveAreaM2": "59.98",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "priceWon": 1360000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "304",
+              "exclusiveAreaM2": "59.98",
+              "floor": "저",
+              "moveInStatus": "date_specified",
+              "priceWon": 1380000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "301",
+              "exclusiveAreaM2": "59.87",
+              "floor": "저",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1380000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "304",
+              "exclusiveAreaM2": "59.98",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1380000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1330000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 1380000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
@@ -145,24 +781,176 @@
       "59": {
         "current": null,
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "302",
+              "exclusiveAreaM2": "59.88",
+              "floor": 1,
+              "moveInStatus": "negotiable",
+              "priceWon": 1330000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "301",
+              "exclusiveAreaM2": "59.88",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1350000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "301",
+              "exclusiveAreaM2": "59.88",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1360000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "301",
+              "exclusiveAreaM2": "59.88",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1370000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "304",
+              "exclusiveAreaM2": "59.88",
+              "floor": 7,
+              "moveInStatus": "date_specified",
+              "priceWon": 1380000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1330000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
     "c348877e5b46a": {
       "59": {
         "current": {
+          "listings": [
+            {
+              "building": "632",
+              "exclusiveAreaM2": "59.96",
+              "floor": 1,
+              "moveInStatus": "negotiable",
+              "priceWon": 1100000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "634",
+              "exclusiveAreaM2": "59.98",
+              "floor": "고",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1150000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "634",
+              "exclusiveAreaM2": "59.98",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1150000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "639",
+              "exclusiveAreaM2": "59.96",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1150000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "633",
+              "exclusiveAreaM2": "59.96",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1150000000,
+              "tenantInPlace": null
+            }
+          ],
           "lowestAskingPrice": {
             "priceWon": 1100000000,
             "scope": "all_profile_areas"
           },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-27T18:56:10.909263+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 5
         },
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "632",
+              "exclusiveAreaM2": "59.96",
+              "floor": 1,
+              "moveInStatus": "negotiable",
+              "priceWon": 1100000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "634",
+              "exclusiveAreaM2": "59.98",
+              "floor": "고",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1150000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "634",
+              "exclusiveAreaM2": "59.98",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1150000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "639",
+              "exclusiveAreaM2": "59.96",
+              "floor": "저",
+              "moveInStatus": "date_specified",
+              "priceWon": 1150000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "633",
+              "exclusiveAreaM2": "59.96",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1150000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1100000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
@@ -170,24 +958,144 @@
       "59": {
         "current": null,
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "101",
+              "exclusiveAreaM2": "59.97",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1300000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "101",
+              "exclusiveAreaM2": "59.97",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1300000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "101",
+              "exclusiveAreaM2": "59.97",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1300000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "102",
+              "exclusiveAreaM2": "59.97",
+              "floor": "저",
+              "moveInStatus": "date_specified",
+              "priceWon": 1310000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "102",
+              "exclusiveAreaM2": "59.97",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1310000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1300000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-30T07:35:31.381831+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
     "c368dca2a1f2c": {
       "71": {
         "current": {
+          "listings": [
+            {
+              "building": "102",
+              "exclusiveAreaM2": "71.65",
+              "floor": "고",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1500000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "102",
+              "exclusiveAreaM2": "71.65",
+              "floor": "중",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1500000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "102",
+              "exclusiveAreaM2": "71.65",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1550000000,
+              "tenantInPlace": null
+            }
+          ],
           "lowestAskingPrice": {
             "priceWon": 1500000000,
             "scope": "all_profile_areas"
           },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-27T18:56:10.909263+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 3
         },
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "102",
+              "exclusiveAreaM2": "71.65",
+              "floor": "고",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1500000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "102",
+              "exclusiveAreaM2": "71.65",
+              "floor": "중",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1500000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "102",
+              "exclusiveAreaM2": "71.65",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1550000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1500000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 3
         }
       }
     },
@@ -195,8 +1103,60 @@
       "59": {
         "current": null,
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "103",
+              "exclusiveAreaM2": "59.88",
+              "floor": 2,
+              "moveInStatus": "negotiable",
+              "priceWon": 1350000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "112",
+              "exclusiveAreaM2": "59.88",
+              "floor": "저",
+              "moveInStatus": "date_specified",
+              "priceWon": 1350000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "106",
+              "exclusiveAreaM2": "59.88",
+              "floor": 2,
+              "moveInStatus": "date_specified",
+              "priceWon": 1380000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "104",
+              "exclusiveAreaM2": "59.88",
+              "floor": 13,
+              "moveInStatus": "negotiable",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "112",
+              "exclusiveAreaM2": "59.88",
+              "floor": 7,
+              "moveInStatus": "negotiable",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1350000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
@@ -221,32 +1181,232 @@
     "c4f240a7081ed": {
       "74": {
         "current": {
+          "listings": [
+            {
+              "building": "802",
+              "exclusiveAreaM2": "74.36",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1480000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "806",
+              "exclusiveAreaM2": "74.36",
+              "floor": "중",
+              "moveInStatus": "unconfirmed",
+              "priceWon": 1500000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "801",
+              "exclusiveAreaM2": "74.36",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "priceWon": 1500000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "805",
+              "exclusiveAreaM2": "74.36",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1550000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "806",
+              "exclusiveAreaM2": "74.36",
+              "floor": "중",
+              "moveInStatus": "unconfirmed",
+              "priceWon": 1580000000,
+              "tenantInPlace": null
+            }
+          ],
           "lowestAskingPrice": {
             "priceWon": 1480000000,
             "scope": "all_profile_areas"
           },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-27T18:56:10.909263+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 5
         },
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "802",
+              "exclusiveAreaM2": "74.36",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1480000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "806",
+              "exclusiveAreaM2": "74.36",
+              "floor": "중",
+              "moveInStatus": "unconfirmed",
+              "priceWon": 1500000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "801",
+              "exclusiveAreaM2": "74.36",
+              "floor": "중",
+              "moveInStatus": "date_specified",
+              "priceWon": 1500000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "805",
+              "exclusiveAreaM2": "74.36",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1550000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "806",
+              "exclusiveAreaM2": "74.36",
+              "floor": "중",
+              "moveInStatus": "unconfirmed",
+              "priceWon": 1580000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1480000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
     "c500693e6cccf": {
       "59": {
         "current": {
+          "listings": [
+            {
+              "building": "127",
+              "exclusiveAreaM2": "59.76",
+              "floor": 10,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1390000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "127",
+              "exclusiveAreaM2": "59.76",
+              "floor": 10,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1390000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "119",
+              "exclusiveAreaM2": "59.76",
+              "floor": 6,
+              "moveInStatus": "negotiable",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "108",
+              "exclusiveAreaM2": "59.76",
+              "floor": 3,
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "119",
+              "exclusiveAreaM2": "59.76",
+              "floor": 6,
+              "moveInStatus": "negotiable",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            }
+          ],
           "lowestAskingPrice": {
             "priceWon": 1390000000,
             "scope": "all_profile_areas"
           },
+          "lowestMoveInPrice": {
+            "priceWon": 1400000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-27T18:56:10.909263+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 5
         },
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "127",
+              "exclusiveAreaM2": "59.76",
+              "floor": 10,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1390000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "127",
+              "exclusiveAreaM2": "59.76",
+              "floor": 10,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1390000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "119",
+              "exclusiveAreaM2": "59.76",
+              "floor": 6,
+              "moveInStatus": "negotiable",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "108",
+              "exclusiveAreaM2": "59.76",
+              "floor": 3,
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "119",
+              "exclusiveAreaM2": "59.76",
+              "floor": 6,
+              "moveInStatus": "negotiable",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1390000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 1400000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
@@ -263,8 +1423,60 @@
       "59": {
         "current": null,
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "210",
+              "exclusiveAreaM2": "59.98",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1280000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "210",
+              "exclusiveAreaM2": "59.98",
+              "floor": "저",
+              "moveInStatus": "date_specified",
+              "priceWon": 1280000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "210",
+              "exclusiveAreaM2": "59.98",
+              "floor": "고",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1300000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "210",
+              "exclusiveAreaM2": "59.98",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1320000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "209",
+              "exclusiveAreaM2": "59.98",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1320000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1280000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
@@ -272,24 +1484,176 @@
       "78": {
         "current": null,
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "903",
+              "exclusiveAreaM2": "79.88",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "902",
+              "exclusiveAreaM2": "79.88",
+              "floor": 6,
+              "moveInStatus": "negotiable",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "903",
+              "exclusiveAreaM2": "79.88",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "priceWon": 1450000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "901",
+              "exclusiveAreaM2": "79.88",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1450000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "902",
+              "exclusiveAreaM2": "79.88",
+              "floor": 24,
+              "moveInStatus": "negotiable",
+              "priceWon": 1480000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1400000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
     "c5c9ee105a13e": {
       "59": {
         "current": {
+          "listings": [
+            {
+              "building": "1502",
+              "exclusiveAreaM2": "59.92",
+              "floor": "저",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1300000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "1501",
+              "exclusiveAreaM2": "59.92",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1330000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "1502",
+              "exclusiveAreaM2": "59.92",
+              "floor": 19,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1350000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "1501",
+              "exclusiveAreaM2": "59.92",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1370000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "1504",
+              "exclusiveAreaM2": "59.92",
+              "floor": 8,
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            }
+          ],
           "lowestAskingPrice": {
             "priceWon": 1300000000,
             "scope": "all_profile_areas"
           },
+          "lowestMoveInPrice": {
+            "priceWon": 1400000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-27T18:56:10.909263+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 5
         },
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "1502",
+              "exclusiveAreaM2": "59.92",
+              "floor": "저",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1300000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "1501",
+              "exclusiveAreaM2": "59.92",
+              "floor": "고",
+              "moveInStatus": "date_specified",
+              "priceWon": 1330000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "1502",
+              "exclusiveAreaM2": "59.92",
+              "floor": 19,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1350000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "1501",
+              "exclusiveAreaM2": "59.92",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1370000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "1504",
+              "exclusiveAreaM2": "59.92",
+              "floor": 8,
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1300000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 1400000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
@@ -297,8 +1661,60 @@
       "51": {
         "current": null,
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "1103",
+              "exclusiveAreaM2": "51.13",
+              "floor": "저",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1400000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "1103",
+              "exclusiveAreaM2": "51.13",
+              "floor": "저",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1400000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "1107",
+              "exclusiveAreaM2": "51.16",
+              "floor": 1,
+              "moveInStatus": "date_specified",
+              "priceWon": 1420000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "1107",
+              "exclusiveAreaM2": "51.16",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1420000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "1107",
+              "exclusiveAreaM2": "51.13",
+              "floor": "고",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1480000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1400000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 1420000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
@@ -306,8 +1722,60 @@
       "35": {
         "current": null,
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "331",
+              "exclusiveAreaM2": "35.10",
+              "floor": 2,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1200000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "329",
+              "exclusiveAreaM2": "35.10",
+              "floor": 10,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1200000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "331",
+              "exclusiveAreaM2": "35.10",
+              "floor": 15,
+              "moveInStatus": "negotiable",
+              "priceWon": 1250000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "329",
+              "exclusiveAreaM2": "35.10",
+              "floor": 2,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1250000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "331",
+              "exclusiveAreaM2": "35.10",
+              "floor": 10,
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1300000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1200000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 1300000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
@@ -315,8 +1783,60 @@
       "59": {
         "current": null,
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "104",
+              "exclusiveAreaM2": "59.98",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1290000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "108",
+              "exclusiveAreaM2": "59.98",
+              "floor": 3,
+              "moveInStatus": "negotiable",
+              "priceWon": 1295000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "108",
+              "exclusiveAreaM2": "59.98",
+              "floor": 2,
+              "moveInStatus": "negotiable",
+              "priceWon": 1300000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "106",
+              "exclusiveAreaM2": "59.98",
+              "floor": "고",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1300000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "102",
+              "exclusiveAreaM2": "59.95",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1300000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1290000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 1300000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
@@ -324,24 +1844,176 @@
       "55": {
         "current": null,
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "1203",
+              "exclusiveAreaM2": "55.42",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1450000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "1204",
+              "exclusiveAreaM2": "55.42",
+              "floor": "고",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1490000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "1203",
+              "exclusiveAreaM2": "55.42",
+              "floor": 4,
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1490000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "1203",
+              "exclusiveAreaM2": "55.42",
+              "floor": "중",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1490000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "1204",
+              "exclusiveAreaM2": "55.42",
+              "floor": "고",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1490000000,
+              "tenantInPlace": true
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1450000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 1450000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
     "c8c70025a5b51": {
       "75": {
         "current": {
+          "listings": [
+            {
+              "building": "101",
+              "exclusiveAreaM2": "75.02",
+              "floor": 33,
+              "moveInStatus": "negotiable",
+              "priceWon": 1500000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "102",
+              "exclusiveAreaM2": "75.02",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1550000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "101",
+              "exclusiveAreaM2": "75.02",
+              "floor": 23,
+              "moveInStatus": "unconfirmed",
+              "priceWon": 1570000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "102",
+              "exclusiveAreaM2": "75.02",
+              "floor": 11,
+              "moveInStatus": "negotiable",
+              "priceWon": 1590000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "101",
+              "exclusiveAreaM2": "75.02",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "priceWon": 1600000000,
+              "tenantInPlace": null
+            }
+          ],
           "lowestAskingPrice": {
             "priceWon": 1500000000,
             "scope": "all_profile_areas"
           },
+          "lowestMoveInPrice": {
+            "priceWon": 1550000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-27T18:56:10.909263+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 5
         },
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "101",
+              "exclusiveAreaM2": "75.02",
+              "floor": 33,
+              "moveInStatus": "negotiable",
+              "priceWon": 1500000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "102",
+              "exclusiveAreaM2": "75.02",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1550000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "101",
+              "exclusiveAreaM2": "75.02",
+              "floor": 23,
+              "moveInStatus": "unconfirmed",
+              "priceWon": 1570000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "102",
+              "exclusiveAreaM2": "75.02",
+              "floor": 11,
+              "moveInStatus": "negotiable",
+              "priceWon": 1590000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "102",
+              "exclusiveAreaM2": "75.02",
+              "floor": 43,
+              "moveInStatus": "negotiable",
+              "priceWon": 1600000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1500000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 1550000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
@@ -358,8 +2030,60 @@
       "84": {
         "current": null,
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "211",
+              "exclusiveAreaM2": "84.91",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1420000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "218",
+              "exclusiveAreaM2": "84.91",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1430000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "211",
+              "exclusiveAreaM2": "84.91",
+              "floor": "중",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1450000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "211",
+              "exclusiveAreaM2": "84.91",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "priceWon": 1450000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "214",
+              "exclusiveAreaM2": "84.91",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1480000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1420000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 1450000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
@@ -367,8 +2091,60 @@
       "50": {
         "current": null,
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "205",
+              "exclusiveAreaM2": "50.10",
+              "floor": 9,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1500000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "209",
+              "exclusiveAreaM2": "50.10",
+              "floor": 1,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1500000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "205",
+              "exclusiveAreaM2": "50.10",
+              "floor": 9,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1500000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "210",
+              "exclusiveAreaM2": "50.10",
+              "floor": "고",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1500000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "210",
+              "exclusiveAreaM2": "50.10",
+              "floor": 15,
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1500000000,
+              "tenantInPlace": true
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1500000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
@@ -376,8 +2152,52 @@
       "72": {
         "current": null,
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "610",
+              "exclusiveAreaM2": "72.15",
+              "floor": 2,
+              "moveInStatus": "negotiable",
+              "priceWon": 1300000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "607",
+              "exclusiveAreaM2": "72.15",
+              "floor": 24,
+              "moveInStatus": "negotiable",
+              "priceWon": 1350000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "609",
+              "exclusiveAreaM2": "72.80",
+              "floor": 4,
+              "moveInStatus": "negotiable",
+              "priceWon": 1350000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "610",
+              "exclusiveAreaM2": "72.15",
+              "floor": 22,
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1400000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1300000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 1400000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 4
         }
       }
     },
@@ -385,8 +2205,60 @@
       "59": {
         "current": null,
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "102",
+              "exclusiveAreaM2": "59.84",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1380000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "101",
+              "exclusiveAreaM2": "59.84",
+              "floor": 2,
+              "moveInStatus": "negotiable",
+              "priceWon": 1390000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "102",
+              "exclusiveAreaM2": "59.84",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1390000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "102",
+              "exclusiveAreaM2": "59.84",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1390000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "101",
+              "exclusiveAreaM2": "59.84",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1390000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1380000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
@@ -394,24 +2266,176 @@
       "59": {
         "current": null,
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "104",
+              "exclusiveAreaM2": "59.79",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1290000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "103",
+              "exclusiveAreaM2": "59.79",
+              "floor": "중",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1290000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "105",
+              "exclusiveAreaM2": "59.65",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1290000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "105",
+              "exclusiveAreaM2": "59.79",
+              "floor": 1,
+              "moveInStatus": "negotiable",
+              "priceWon": 1300000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "103",
+              "exclusiveAreaM2": "59.79",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1300000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1290000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 1290000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
     "cc453b5dd8fef": {
       "59": {
         "current": {
+          "listings": [
+            {
+              "building": "916",
+              "exclusiveAreaM2": "59.98",
+              "floor": "고",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1500000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "916",
+              "exclusiveAreaM2": "59.99",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1500000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "913",
+              "exclusiveAreaM2": "59.99",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1530000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "915",
+              "exclusiveAreaM2": "59.99",
+              "floor": "중",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1530000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "915",
+              "exclusiveAreaM2": "59.98",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1530000000,
+              "tenantInPlace": null
+            }
+          ],
           "lowestAskingPrice": {
             "priceWon": 1500000000,
             "scope": "all_profile_areas"
           },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-27T18:56:10.909263+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 5
         },
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "916",
+              "exclusiveAreaM2": "59.98",
+              "floor": "고",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1500000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "916",
+              "exclusiveAreaM2": "59.99",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1500000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "913",
+              "exclusiveAreaM2": "59.99",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 1530000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "915",
+              "exclusiveAreaM2": "59.99",
+              "floor": "중",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 1530000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "915",
+              "exclusiveAreaM2": "59.98",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1530000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1500000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_five",
+            "status": "unconfirmed"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
@@ -427,16 +2451,116 @@
     "cdc0e15695bce": {
       "59": {
         "current": {
+          "listings": [
+            {
+              "building": "4207",
+              "exclusiveAreaM2": "59.90",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1500000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "4208",
+              "exclusiveAreaM2": "59.90",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1510000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "4208",
+              "exclusiveAreaM2": "59.90",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1510000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "4207",
+              "exclusiveAreaM2": "59.90",
+              "floor": 5,
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1520000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "4208",
+              "exclusiveAreaM2": "59.90",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "priceWon": 1520000000,
+              "tenantInPlace": null
+            }
+          ],
           "lowestAskingPrice": {
             "priceWon": 1500000000,
             "scope": "all_profile_areas"
           },
+          "lowestMoveInPrice": {
+            "priceWon": 1500000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-27T18:56:10.909263+09:00",
-          "status": "ok"
+          "status": "ok",
+          "verifiedListingCount": 5
         },
         "lastAttempt": {
+          "listings": [
+            {
+              "building": "4207",
+              "exclusiveAreaM2": "59.90",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1500000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "4208",
+              "exclusiveAreaM2": "59.90",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1510000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "4208",
+              "exclusiveAreaM2": "59.90",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1510000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "4207",
+              "exclusiveAreaM2": "59.90",
+              "floor": 5,
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 1520000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "4208",
+              "exclusiveAreaM2": "59.90",
+              "floor": "중",
+              "moveInStatus": "date_specified",
+              "priceWon": 1520000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 1500000000,
+            "scope": "confirmed_listings_only"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 1500000000,
+            "scope": "verified_top_five",
+            "status": "advertised_immediate"
+          },
           "observedAt": "2026-11-29T08:22:29.246395+09:00",
-          "status": "partial"
+          "status": "partial",
+          "verifiedListingCount": 5
         }
       }
     },
