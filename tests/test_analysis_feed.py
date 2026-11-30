@@ -62,7 +62,13 @@ class AnalysisTests(unittest.TestCase):
         self.assertEqual(c['focus'],'72');self.assertNotIn('59',[p['id'] for p in c['profiles']])
         c=next(c for c in catalog['candidates'] if c.get('n')=='신흥역하늘채랜더스원2단지')
         self.assertIn(51.89,next(p['exactAreas'] for p in c['profiles'] if p['id']=='51'))
-        self.assertEqual(sum(bool(c.get('n')) for c in catalog['candidates']),53)
+        named = {(c.get('code'), c['n']): c for c in catalog['candidates'] if c.get('n')}
+        self.assertGreaterEqual(len(named),55)
+        for name, seq in [('리센츠','11710-6249'),('파크리오','11710-6266')]:
+            c = named['11710',name]
+            self.assertEqual(c['role'],'goal')
+            self.assertEqual(c['apiLocations'][0][3],seq)
+            self.assertIn((59,60), updater.EXTRA_TARGETS['11710',name])
         self.assertEqual(sum(c['tier']=='core' and c['role']=='first' for c in catalog['candidates']),16)
 
     def test_geumbit_first_complex_has_verified_identity_and_types(self):
