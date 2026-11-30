@@ -1,0 +1,453 @@
+{
+  "generatedAt": "2026-11-30T10:48:24.616104+09:00",
+  "schemaVersion": 1,
+  "targets": {
+    "3ec00bc7e1b2": {
+      "59": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "65a77504bee0": {
+      "59": {
+        "current": {
+          "lowestAskingPrice": {
+            "priceWon": 1250000000,
+            "scope": "all_profile_areas"
+          },
+          "observedAt": "2026-11-27T18:56:10.909263+09:00",
+          "status": "ok"
+        },
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "83be90ae0b8e": {
+      "59": {
+        "current": {
+          "lowestAskingPrice": {
+            "priceWon": 1050000000,
+            "scope": "all_profile_areas"
+          },
+          "observedAt": "2026-11-27T18:56:10.909263+09:00",
+          "status": "ok"
+        },
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "b1caffa8123b": {
+      "59": {
+        "current": {
+          "lowestAskingPrice": {
+            "priceWon": 1060000000,
+            "scope": "all_profile_areas"
+          },
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "ok"
+        },
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "ok"
+        }
+      }
+    },
+    "c03a8e48e6cdb": {
+      "84": {
+        "current": {
+          "lowestAskingPrice": {
+            "priceWon": 1500000000,
+            "scope": "all_profile_areas"
+          },
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "ok"
+        },
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "ok"
+        }
+      }
+    },
+    "c0de9f2089ae7": {
+      "59": {
+        "current": {
+          "lowestAskingPrice": {
+            "priceWon": 1300000000,
+            "scope": "all_profile_areas"
+          },
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "ok"
+        },
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "ok"
+        }
+      }
+    },
+    "c0e737e2fcd98": {
+      "76": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "collection_failed"
+        }
+      }
+    },
+    "c14206d78e4f8": {
+      "51": {
+        "current": {
+          "lowestAskingPrice": {
+            "priceWon": 1400000000,
+            "scope": "all_profile_areas"
+          },
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "ok"
+        },
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "ok"
+        }
+      }
+    },
+    "c19ec50afc82b": {
+      "50": {
+        "current": {
+          "lowestAskingPrice": {
+            "priceWon": 1710000000,
+            "scope": "all_profile_areas"
+          },
+          "observedAt": "2026-11-27T18:56:10.909263+09:00",
+          "status": "ok"
+        },
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c1f86a5fb617b": {
+      "59": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c21b749789c56": {
+      "59": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c348877e5b46a": {
+      "59": {
+        "current": {
+          "lowestAskingPrice": {
+            "priceWon": 1100000000,
+            "scope": "all_profile_areas"
+          },
+          "observedAt": "2026-11-27T18:56:10.909263+09:00",
+          "status": "ok"
+        },
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c35fb51fb38d3": {
+      "59": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-30T07:35:31.381831+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c368dca2a1f2c": {
+      "71": {
+        "current": {
+          "lowestAskingPrice": {
+            "priceWon": 1500000000,
+            "scope": "all_profile_areas"
+          },
+          "observedAt": "2026-11-27T18:56:10.909263+09:00",
+          "status": "ok"
+        },
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c378bb7419b61": {
+      "59": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c3a53c244ea60": {
+      "51": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "collection_failed"
+        }
+      }
+    },
+    "c4bb1302e1e4f": {
+      "59": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "collection_failed"
+        }
+      }
+    },
+    "c4f240a7081ed": {
+      "74": {
+        "current": {
+          "lowestAskingPrice": {
+            "priceWon": 1480000000,
+            "scope": "all_profile_areas"
+          },
+          "observedAt": "2026-11-27T18:56:10.909263+09:00",
+          "status": "ok"
+        },
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c500693e6cccf": {
+      "59": {
+        "current": {
+          "lowestAskingPrice": {
+            "priceWon": 1390000000,
+            "scope": "all_profile_areas"
+          },
+          "observedAt": "2026-11-27T18:56:10.909263+09:00",
+          "status": "ok"
+        },
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c56e36497fb10": {
+      "49": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "collection_failed"
+        }
+      }
+    },
+    "c578558c42cbe": {
+      "59": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c5c69a19c05a1": {
+      "78": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c5c9ee105a13e": {
+      "59": {
+        "current": {
+          "lowestAskingPrice": {
+            "priceWon": 1300000000,
+            "scope": "all_profile_areas"
+          },
+          "observedAt": "2026-11-27T18:56:10.909263+09:00",
+          "status": "ok"
+        },
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c70300c3309b4": {
+      "51": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c70872f6ef6eb": {
+      "35": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c7e90afae6417": {
+      "59": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c846158093992": {
+      "55": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c8c70025a5b51": {
+      "75": {
+        "current": {
+          "lowestAskingPrice": {
+            "priceWon": 1500000000,
+            "scope": "all_profile_areas"
+          },
+          "observedAt": "2026-11-27T18:56:10.909263+09:00",
+          "status": "ok"
+        },
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "c9596a1cff988": {
+      "59": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "collection_failed"
+        }
+      }
+    },
+    "c9732fba3d965": {
+      "84": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "cadd697c8c7ca": {
+      "50": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "cbb7d08152e8c": {
+      "72": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "cbcb31ae44426": {
+      "59": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "cbfef672df9e3": {
+      "59": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "cc453b5dd8fef": {
+      "59": {
+        "current": {
+          "lowestAskingPrice": {
+            "priceWon": 1500000000,
+            "scope": "all_profile_areas"
+          },
+          "observedAt": "2026-11-27T18:56:10.909263+09:00",
+          "status": "ok"
+        },
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "cd9047fe876d2": {
+      "51": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "collection_failed"
+        }
+      }
+    },
+    "cdc0e15695bce": {
+      "59": {
+        "current": {
+          "lowestAskingPrice": {
+            "priceWon": 1500000000,
+            "scope": "all_profile_areas"
+          },
+          "observedAt": "2026-11-27T18:56:10.909263+09:00",
+          "status": "ok"
+        },
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "partial"
+        }
+      }
+    },
+    "cdd7d7b22a395": {
+      "76": {
+        "current": null,
+        "lastAttempt": {
+          "observedAt": "2026-11-29T08:22:29.246395+09:00",
+          "status": "collection_failed"
+        }
+      }
+    }
+  }
+}
