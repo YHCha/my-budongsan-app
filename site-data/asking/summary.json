@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T18:50:52.792327+09:00",
+  "generatedAt": "2026-12-01T21:43:03.296450+09:00",
   "schemaVersion": 1,
   "targets": {
     "3ec00bc7e1b2": {
@@ -6518,7 +6518,14 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "moveInSearch": {
+            "checkedCount": 30,
+            "offer": null,
+            "status": "partial",
+            "stopReason": "limit",
+            "unknownCount": 15
+          },
+          "observedAt": "2026-12-01T21:40:30.754740+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -6609,7 +6616,14 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "moveInSearch": {
+            "checkedCount": 30,
+            "offer": null,
+            "status": "partial",
+            "stopReason": "limit",
+            "unknownCount": 15
+          },
+          "observedAt": "2026-12-01T21:40:30.754740+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
