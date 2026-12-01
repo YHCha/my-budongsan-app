@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:57:22.973963+09:00",
+  "generatedAt": "2026-12-01T18:50:52.792327+09:00",
   "schemaVersion": 1,
   "targets": {
     "3ec00bc7e1b2": {
@@ -75,7 +75,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 9
         },
@@ -150,7 +150,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 9
         }
@@ -224,7 +224,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -294,7 +294,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -350,7 +350,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 3
         },
@@ -402,7 +402,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 3
         }
@@ -421,7 +421,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "no_listings",
           "totalSaleCount": 0,
           "verifiedListingCount": 0
@@ -437,7 +437,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "no_listings",
           "totalSaleCount": 0,
           "verifiedListingCount": 0
@@ -508,7 +508,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -574,7 +574,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -649,7 +649,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -720,7 +720,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -741,21 +741,21 @@
               "tenantInPlace": null
             },
             {
-              "building": "201",
-              "description": "조망 양호",
-              "detailUrl": "https://fin.land.naver.com/articles/2665006956",
-              "exclusiveAreaM2": "76.19",
-              "floor": "중",
-              "moveInStatus": "negotiable",
-              "priceWon": 1480000000,
-              "tenantInPlace": null
-            },
-            {
               "building": "202",
               "description": "입주 협의",
               "detailUrl": "https://fin.land.naver.com/articles/2665021225",
               "exclusiveAreaM2": "76.19",
               "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1480000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "201",
+              "description": "조망 양호",
+              "detailUrl": "https://fin.land.naver.com/articles/2665300753",
+              "exclusiveAreaM2": "76.19",
+              "floor": "중",
               "moveInStatus": "negotiable",
               "priceWon": 1480000000,
               "tenantInPlace": null
@@ -795,7 +795,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -812,21 +812,21 @@
               "tenantInPlace": null
             },
             {
-              "building": "201",
-              "description": "조망 양호",
-              "detailUrl": "https://fin.land.naver.com/articles/2665006956",
-              "exclusiveAreaM2": "76.19",
-              "floor": "중",
-              "moveInStatus": "negotiable",
-              "priceWon": 1480000000,
-              "tenantInPlace": null
-            },
-            {
               "building": "202",
               "description": "입주 협의",
               "detailUrl": "https://fin.land.naver.com/articles/2665021225",
               "exclusiveAreaM2": "76.19",
               "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1480000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "201",
+              "description": "조망 양호",
+              "detailUrl": "https://fin.land.naver.com/articles/2665300753",
+              "exclusiveAreaM2": "76.19",
+              "floor": "중",
               "moveInStatus": "negotiable",
               "priceWon": 1480000000,
               "tenantInPlace": null
@@ -866,7 +866,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -874,9 +874,23 @@
     },
     "c132c06b80118": {
       "59": {
-        "current": null,
-        "lastAttempt": {
+        "current": {
           "listings": [
+            {
+              "building": "107",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2659152156",
+              "exclusiveAreaM2": "59.96",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2026-12",
+                "negotiable": true,
+                "period": "중순"
+              },
+              "priceWon": 2700000000,
+              "tenantInPlace": null
+            },
             {
               "building": "107",
               "description": null,
@@ -894,6 +908,26 @@
             },
             {
               "building": "107",
+              "description": "채광 양호",
+              "detailUrl": "https://fin.land.naver.com/articles/2659474596",
+              "exclusiveAreaM2": "59.96",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2700000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "107",
+              "description": "채광 양호",
+              "detailUrl": "https://fin.land.naver.com/articles/2659477562",
+              "exclusiveAreaM2": "59.96",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "priceWon": 2700000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "107",
               "description": null,
               "detailUrl": "https://fin.land.naver.com/articles/2659542790",
               "exclusiveAreaM2": "59.96",
@@ -904,21 +938,57 @@
               },
               "priceWon": 2700000000,
               "tenantInPlace": null
-            },
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 2700000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_ten",
+            "status": "unconfirmed"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        },
+        "lastAttempt": {
+          "listings": [
             {
               "building": "107",
               "description": null,
-              "detailUrl": "https://fin.land.naver.com/articles/2660844156",
+              "detailUrl": "https://fin.land.naver.com/articles/2659152156",
               "exclusiveAreaM2": "59.96",
               "floor": "중",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2026-12",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 2700000000,
               "tenantInPlace": null
             },
             {
-              "building": "163",
+              "building": "107",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2659390989",
+              "exclusiveAreaM2": "59.96",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-01",
+                "negotiable": true,
+                "period": "중순"
+              },
+              "priceWon": 2700000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "107",
               "description": "채광 양호",
-              "detailUrl": "https://fin.land.naver.com/articles/2661404713",
+              "detailUrl": "https://fin.land.naver.com/articles/2659474596",
               "exclusiveAreaM2": "59.96",
               "floor": "저",
               "moveInStatus": "negotiable",
@@ -926,27 +996,40 @@
               "tenantInPlace": null
             },
             {
-              "building": "167",
+              "building": "107",
               "description": "채광 양호",
-              "detailUrl": "https://fin.land.naver.com/articles/2661702350",
+              "detailUrl": "https://fin.land.naver.com/articles/2659477562",
               "exclusiveAreaM2": "59.96",
               "floor": "중",
               "moveInStatus": "negotiable",
+              "priceWon": 2700000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "107",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2659542790",
+              "exclusiveAreaM2": "59.96",
+              "floor": "저",
+              "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-01-29"
+              },
               "priceWon": 2700000000,
               "tenantInPlace": null
             }
           ],
           "lowestAskingPrice": {
             "priceWon": 2700000000,
-            "scope": "confirmed_listings_only"
+            "scope": "all_profile_areas"
           },
           "lowestMoveInPrice": {
             "priceWon": null,
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
-          "status": "partial",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
           "verifiedListingCount": 10
         }
       },
@@ -1014,7 +1097,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "partial",
           "verifiedListingCount": 10
         }
@@ -1097,7 +1180,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -1176,7 +1259,277 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        }
+      }
+    },
+    "c16e38db32de2": {
+      "59": {
+        "current": {
+          "listings": [
+            {
+              "building": "108",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665131330",
+              "exclusiveAreaM2": "59.97",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2400000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "108",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665296926",
+              "exclusiveAreaM2": "59.97",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2400000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "108",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664489298",
+              "exclusiveAreaM2": "59.97",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2419000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "104",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2663886908",
+              "exclusiveAreaM2": "59.97",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2420000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "108",
+              "description": "입주 협의",
+              "detailUrl": "https://fin.land.naver.com/articles/2664397740",
+              "exclusiveAreaM2": "59.97",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2420000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 2400000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_ten",
+            "status": "unconfirmed"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        },
+        "lastAttempt": {
+          "listings": [
+            {
+              "building": "108",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665131330",
+              "exclusiveAreaM2": "59.97",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2400000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "108",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665296926",
+              "exclusiveAreaM2": "59.97",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2400000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "108",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664489298",
+              "exclusiveAreaM2": "59.97",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2419000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "104",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2663886908",
+              "exclusiveAreaM2": "59.97",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2420000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "108",
+              "description": "입주 협의",
+              "detailUrl": "https://fin.land.naver.com/articles/2664397740",
+              "exclusiveAreaM2": "59.97",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2420000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 2400000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_ten",
+            "status": "unconfirmed"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        }
+      },
+      "84": {
+        "current": {
+          "listings": [
+            {
+              "building": "107",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665279909",
+              "exclusiveAreaM2": "84.82",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2690000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "107",
+              "description": "남향 · 전체 수리 · 입주 협의",
+              "detailUrl": "https://fin.land.naver.com/articles/2664395585",
+              "exclusiveAreaM2": "84.82",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2700000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "123",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664560038",
+              "exclusiveAreaM2": "84.82",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2700000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "107",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665022577",
+              "exclusiveAreaM2": "84.82",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 2700000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "105",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665131193",
+              "exclusiveAreaM2": "84.82",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2700000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 2690000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 2700000000,
+            "scope": "verified_top_ten",
+            "status": "advertised_immediate"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        },
+        "lastAttempt": {
+          "listings": [
+            {
+              "building": "107",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665279909",
+              "exclusiveAreaM2": "84.82",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2690000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "107",
+              "description": "남향 · 전체 수리 · 입주 협의",
+              "detailUrl": "https://fin.land.naver.com/articles/2664395585",
+              "exclusiveAreaM2": "84.82",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2700000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "123",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664560038",
+              "exclusiveAreaM2": "84.82",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2700000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "107",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665022577",
+              "exclusiveAreaM2": "84.82",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 2700000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "105",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665131193",
+              "exclusiveAreaM2": "84.82",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2700000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 2690000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 2700000000,
+            "scope": "verified_top_ten",
+            "status": "advertised_immediate"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -1216,7 +1569,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 2
         },
@@ -1252,7 +1605,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 2
         }
@@ -1340,7 +1693,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -1424,7 +1777,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -1467,7 +1820,7 @@
             {
               "building": "301",
               "description": null,
-              "detailUrl": "https://fin.land.naver.com/articles/2662950996",
+              "detailUrl": "https://fin.land.naver.com/articles/2659573789",
               "exclusiveAreaM2": "59.88",
               "floor": "고",
               "moveInStatus": "negotiable",
@@ -1509,7 +1862,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -1548,7 +1901,7 @@
             {
               "building": "301",
               "description": null,
-              "detailUrl": "https://fin.land.naver.com/articles/2662950996",
+              "detailUrl": "https://fin.land.naver.com/articles/2659573789",
               "exclusiveAreaM2": "59.88",
               "floor": "고",
               "moveInStatus": "negotiable",
@@ -1590,7 +1943,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -1671,7 +2024,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -1748,7 +2101,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -1822,7 +2175,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -1892,7 +2245,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -1966,7 +2319,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -2036,7 +2389,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -2096,7 +2449,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 3
         },
@@ -2152,7 +2505,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 3
         }
@@ -2231,7 +2584,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -2306,7 +2659,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -2380,7 +2733,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -2450,7 +2803,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -2528,7 +2881,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -2602,7 +2955,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -2670,7 +3023,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -2736,7 +3089,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -2819,7 +3172,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 5
         },
@@ -2898,7 +3251,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 5
         }
@@ -2985,9 +3338,9 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
-          "verifiedListingCount": 6
+          "verifiedListingCount": 7
         },
         "lastAttempt": {
           "listings": [
@@ -3068,9 +3421,9 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
-          "verifiedListingCount": 6
+          "verifiedListingCount": 7
         }
       }
     },
@@ -3155,7 +3508,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -3238,7 +3591,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -3308,7 +3661,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -3374,7 +3727,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -3442,7 +3795,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -3508,7 +3861,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -3519,6 +3872,16 @@
             {
               "building": "103",
               "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2663581497",
+              "exclusiveAreaM2": "84.99",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 3020000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "103",
+              "description": null,
               "detailUrl": "https://fin.land.naver.com/articles/2664111184",
               "exclusiveAreaM2": "84.99",
               "floor": "저",
@@ -3555,20 +3918,10 @@
               "moveInStatus": "negotiable",
               "priceWon": 3030000000,
               "tenantInPlace": null
-            },
-            {
-              "building": "106",
-              "description": null,
-              "detailUrl": "https://fin.land.naver.com/articles/2663581477",
-              "exclusiveAreaM2": "84.99",
-              "floor": "중",
-              "moveInStatus": "negotiable",
-              "priceWon": 3040000000,
-              "tenantInPlace": null
             }
           ],
           "lowestAskingPrice": {
-            "priceWon": 3025000000,
+            "priceWon": 3020000000,
             "scope": "all_profile_areas"
           },
           "lowestMoveInPrice": {
@@ -3576,7 +3929,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -3585,6 +3938,16 @@
             {
               "building": "103",
               "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2663581497",
+              "exclusiveAreaM2": "84.99",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 3020000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "103",
+              "description": null,
               "detailUrl": "https://fin.land.naver.com/articles/2664111184",
               "exclusiveAreaM2": "84.99",
               "floor": "저",
@@ -3621,20 +3984,10 @@
               "moveInStatus": "negotiable",
               "priceWon": 3030000000,
               "tenantInPlace": null
-            },
-            {
-              "building": "106",
-              "description": null,
-              "detailUrl": "https://fin.land.naver.com/articles/2663581477",
-              "exclusiveAreaM2": "84.99",
-              "floor": "중",
-              "moveInStatus": "negotiable",
-              "priceWon": 3040000000,
-              "tenantInPlace": null
             }
           ],
           "lowestAskingPrice": {
-            "priceWon": 3025000000,
+            "priceWon": 3020000000,
             "scope": "all_profile_areas"
           },
           "lowestMoveInPrice": {
@@ -3642,7 +3995,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -3661,7 +4014,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "no_listings",
           "totalSaleCount": 0,
           "verifiedListingCount": 0
@@ -3677,7 +4030,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "no_listings",
           "totalSaleCount": 0,
           "verifiedListingCount": 0
@@ -3762,7 +4115,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -3842,7 +4195,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -3922,7 +4275,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -3998,7 +4351,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -4091,7 +4444,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 7
         },
@@ -4180,7 +4533,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 7
         }
@@ -4193,7 +4546,7 @@
             {
               "building": "102",
               "description": null,
-              "detailUrl": "https://fin.land.naver.com/articles/2664993190",
+              "detailUrl": "https://fin.land.naver.com/articles/2665298194",
               "exclusiveAreaM2": "78.50",
               "floor": "저",
               "moveInStatus": "unconfirmed",
@@ -4250,7 +4603,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -4259,7 +4612,7 @@
             {
               "building": "102",
               "description": null,
-              "detailUrl": "https://fin.land.naver.com/articles/2664993190",
+              "detailUrl": "https://fin.land.naver.com/articles/2665298194",
               "exclusiveAreaM2": "78.50",
               "floor": "저",
               "moveInStatus": "unconfirmed",
@@ -4316,7 +4669,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -4389,7 +4742,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -4460,7 +4813,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -4544,7 +4897,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 8
         },
@@ -4624,7 +4977,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 8
         }
@@ -4713,7 +5066,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -4798,7 +5151,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -4873,7 +5226,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -4944,7 +5297,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -4957,6 +5310,16 @@
             {
               "building": "807",
               "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665291994",
+              "exclusiveAreaM2": "63.76",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 3050000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "807",
+              "description": null,
               "detailUrl": "https://fin.land.naver.com/articles/2664254469",
               "exclusiveAreaM2": "63.76",
               "floor": "고",
@@ -4993,20 +5356,10 @@
               "moveInStatus": "negotiable",
               "priceWon": 3100000000,
               "tenantInPlace": null
-            },
-            {
-              "building": "808",
-              "description": null,
-              "detailUrl": "https://fin.land.naver.com/articles/2661656449",
-              "exclusiveAreaM2": "63.76",
-              "floor": "중",
-              "moveInStatus": "negotiable",
-              "priceWon": 3100000000,
-              "tenantInPlace": null
             }
           ],
           "lowestAskingPrice": {
-            "priceWon": 3090000000,
+            "priceWon": 3050000000,
             "scope": "all_profile_areas"
           },
           "lowestMoveInPrice": {
@@ -5014,7 +5367,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -5023,6 +5376,16 @@
             {
               "building": "807",
               "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665291994",
+              "exclusiveAreaM2": "63.76",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 3050000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "807",
+              "description": null,
               "detailUrl": "https://fin.land.naver.com/articles/2664254469",
               "exclusiveAreaM2": "63.76",
               "floor": "고",
@@ -5059,20 +5422,10 @@
               "moveInStatus": "negotiable",
               "priceWon": 3100000000,
               "tenantInPlace": null
-            },
-            {
-              "building": "808",
-              "description": null,
-              "detailUrl": "https://fin.land.naver.com/articles/2661656449",
-              "exclusiveAreaM2": "63.76",
-              "floor": "중",
-              "moveInStatus": "negotiable",
-              "priceWon": 3100000000,
-              "tenantInPlace": null
             }
           ],
           "lowestAskingPrice": {
-            "priceWon": 3090000000,
+            "priceWon": 3050000000,
             "scope": "all_profile_areas"
           },
           "lowestMoveInPrice": {
@@ -5080,7 +5433,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -5148,7 +5501,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -5214,7 +5567,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -5235,20 +5588,6 @@
             {
               "building": "812",
               "description": null,
-              "detailUrl": "https://fin.land.naver.com/articles/2661478385",
-              "exclusiveAreaM2": "84.73",
-              "floor": "저",
-              "moveInStatus": "date_specified",
-              "moveInTiming": {
-                "date": "2026-12-31",
-                "negotiable": true
-              },
-              "priceWon": 3600000000,
-              "tenantInPlace": null
-            },
-            {
-              "building": "812",
-              "description": null,
               "detailUrl": "https://fin.land.naver.com/articles/2663170567",
               "exclusiveAreaM2": "84.81",
               "floor": "저",
@@ -5275,6 +5614,16 @@
               "moveInStatus": "negotiable",
               "priceWon": 3600000000,
               "tenantInPlace": null
+            },
+            {
+              "building": "804",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664074506",
+              "exclusiveAreaM2": "84.81",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 3600000000,
+              "tenantInPlace": null
             }
           ],
           "lowestAskingPrice": {
@@ -5286,7 +5635,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -5305,20 +5654,6 @@
             {
               "building": "812",
               "description": null,
-              "detailUrl": "https://fin.land.naver.com/articles/2661478385",
-              "exclusiveAreaM2": "84.73",
-              "floor": "저",
-              "moveInStatus": "date_specified",
-              "moveInTiming": {
-                "date": "2026-12-31",
-                "negotiable": true
-              },
-              "priceWon": 3600000000,
-              "tenantInPlace": null
-            },
-            {
-              "building": "812",
-              "description": null,
               "detailUrl": "https://fin.land.naver.com/articles/2663170567",
               "exclusiveAreaM2": "84.81",
               "floor": "저",
@@ -5345,6 +5680,16 @@
               "moveInStatus": "negotiable",
               "priceWon": 3600000000,
               "tenantInPlace": null
+            },
+            {
+              "building": "804",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664074506",
+              "exclusiveAreaM2": "84.81",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 3600000000,
+              "tenantInPlace": null
             }
           ],
           "lowestAskingPrice": {
@@ -5356,7 +5701,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -5435,7 +5780,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -5510,7 +5855,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -5584,7 +5929,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -5654,7 +5999,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -5727,7 +6072,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 5
         },
@@ -5796,7 +6141,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 5
         }
@@ -5871,7 +6216,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -5942,7 +6287,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -6012,7 +6357,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -6078,7 +6423,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -6173,7 +6518,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -6264,7 +6609,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -6334,7 +6679,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -6400,7 +6745,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -6479,7 +6824,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -6554,7 +6899,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -6622,7 +6967,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -6688,7 +7033,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -6758,7 +7103,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -6824,7 +7169,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -6835,6 +7180,16 @@
         "current": {
           "listings": [
             {
+              "building": "101",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664051722",
+              "exclusiveAreaM2": "59.84",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1380000000,
+              "tenantInPlace": null
+            },
+            {
               "building": "102",
               "description": null,
               "detailUrl": "https://fin.land.naver.com/articles/2664414006",
@@ -6865,16 +7220,6 @@
               "tenantInPlace": null
             },
             {
-              "building": "101",
-              "description": null,
-              "detailUrl": "https://fin.land.naver.com/articles/2664051722",
-              "exclusiveAreaM2": "59.84",
-              "floor": "저",
-              "moveInStatus": "negotiable",
-              "priceWon": 1390000000,
-              "tenantInPlace": null
-            },
-            {
               "building": "102",
               "description": null,
               "detailUrl": "https://fin.land.naver.com/articles/2664268302",
@@ -6894,13 +7239,23 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
         "lastAttempt": {
           "listings": [
             {
+              "building": "101",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664051722",
+              "exclusiveAreaM2": "59.84",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 1380000000,
+              "tenantInPlace": null
+            },
+            {
               "building": "102",
               "description": null,
               "detailUrl": "https://fin.land.naver.com/articles/2664414006",
@@ -6931,16 +7286,6 @@
               "tenantInPlace": null
             },
             {
-              "building": "101",
-              "description": null,
-              "detailUrl": "https://fin.land.naver.com/articles/2664051722",
-              "exclusiveAreaM2": "59.84",
-              "floor": "저",
-              "moveInStatus": "negotiable",
-              "priceWon": 1390000000,
-              "tenantInPlace": null
-            },
-            {
               "building": "102",
               "description": null,
               "detailUrl": "https://fin.land.naver.com/articles/2664268302",
@@ -6960,7 +7305,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -7044,7 +7389,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -7124,7 +7469,299 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        }
+      }
+    },
+    "cc2ec4bd5f983": {
+      "59": {
+        "current": {
+          "listings": [
+            {
+              "building": "303",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664833133",
+              "exclusiveAreaM2": "59.88",
+              "floor": "고",
+              "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-10-10",
+                "negotiable": true
+              },
+              "priceWon": 2600000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "303",
+              "description": "입주 협의",
+              "detailUrl": "https://fin.land.naver.com/articles/2665297562",
+              "exclusiveAreaM2": "59.88",
+              "floor": "고",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 2600000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "303",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2663476959",
+              "exclusiveAreaM2": "59.88",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2649000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "307",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665216724",
+              "exclusiveAreaM2": "59.88",
+              "floor": "고",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 2650000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "304",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665156812",
+              "exclusiveAreaM2": "59.88",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2670000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 2600000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 2600000000,
+            "scope": "verified_top_ten",
+            "status": "advertised_immediate"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        },
+        "lastAttempt": {
+          "listings": [
+            {
+              "building": "303",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664833133",
+              "exclusiveAreaM2": "59.88",
+              "floor": "고",
+              "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-10-10",
+                "negotiable": true
+              },
+              "priceWon": 2600000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "303",
+              "description": "입주 협의",
+              "detailUrl": "https://fin.land.naver.com/articles/2665297562",
+              "exclusiveAreaM2": "59.88",
+              "floor": "고",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 2600000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "303",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2663476959",
+              "exclusiveAreaM2": "59.88",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2649000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "307",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665216724",
+              "exclusiveAreaM2": "59.88",
+              "floor": "고",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 2650000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "304",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665156812",
+              "exclusiveAreaM2": "59.88",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2670000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 2600000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 2600000000,
+            "scope": "verified_top_ten",
+            "status": "advertised_immediate"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        }
+      },
+      "84": {
+        "current": {
+          "listings": [
+            {
+              "building": "330",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665010878",
+              "exclusiveAreaM2": "84.95",
+              "floor": "저",
+              "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-01-15",
+                "negotiable": true
+              },
+              "priceWon": 2880000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "330",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665038191",
+              "exclusiveAreaM2": "84.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2880000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "330",
+              "description": "탁 트인 조망 · 입주 협의",
+              "detailUrl": "https://fin.land.naver.com/articles/2665273226",
+              "exclusiveAreaM2": "84.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2880000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "330",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665299819",
+              "exclusiveAreaM2": "84.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2880000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "312",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2662658978",
+              "exclusiveAreaM2": "84.83",
+              "floor": "고",
+              "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-08-05"
+              },
+              "priceWon": 2890000000,
+              "tenantInPlace": true
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 2880000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_ten",
+            "status": "unconfirmed"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        },
+        "lastAttempt": {
+          "listings": [
+            {
+              "building": "330",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665010878",
+              "exclusiveAreaM2": "84.95",
+              "floor": "저",
+              "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-01-15",
+                "negotiable": true
+              },
+              "priceWon": 2880000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "330",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665038191",
+              "exclusiveAreaM2": "84.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2880000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "330",
+              "description": "탁 트인 조망 · 입주 협의",
+              "detailUrl": "https://fin.land.naver.com/articles/2665273226",
+              "exclusiveAreaM2": "84.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2880000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "330",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665299819",
+              "exclusiveAreaM2": "84.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2880000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "312",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2662658978",
+              "exclusiveAreaM2": "84.83",
+              "floor": "고",
+              "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-08-05"
+              },
+              "priceWon": 2890000000,
+              "tenantInPlace": true
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 2880000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_ten",
+            "status": "unconfirmed"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -7205,7 +7842,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -7282,7 +7919,287 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        }
+      }
+    },
+    "cc5438c2bcd40": {
+      "59": {
+        "current": {
+          "listings": [
+            {
+              "building": "239",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664054083",
+              "exclusiveAreaM2": "59.99",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2845000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "237",
+              "description": "탁 트인 조망 · 조망 양호",
+              "detailUrl": "https://fin.land.naver.com/articles/2664920504",
+              "exclusiveAreaM2": "59.99",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 2849000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "237",
+              "description": "탁 트인 조망 · 조망 양호",
+              "detailUrl": "https://fin.land.naver.com/articles/2664922489",
+              "exclusiveAreaM2": "59.99",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 2849000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "239",
+              "description": "남향",
+              "detailUrl": "https://fin.land.naver.com/articles/2659394073",
+              "exclusiveAreaM2": "59.99",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2850000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "237",
+              "description": "채광 양호 · 산 조망 · 하천 조망",
+              "detailUrl": "https://fin.land.naver.com/articles/2661320798",
+              "exclusiveAreaM2": "59.99",
+              "floor": "저",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 2850000000,
+              "tenantInPlace": true
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 2845000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_ten",
+            "status": "unconfirmed"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        },
+        "lastAttempt": {
+          "listings": [
+            {
+              "building": "239",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664054083",
+              "exclusiveAreaM2": "59.99",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2845000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "237",
+              "description": "탁 트인 조망 · 조망 양호",
+              "detailUrl": "https://fin.land.naver.com/articles/2664920504",
+              "exclusiveAreaM2": "59.99",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 2849000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "237",
+              "description": "탁 트인 조망 · 조망 양호",
+              "detailUrl": "https://fin.land.naver.com/articles/2664922489",
+              "exclusiveAreaM2": "59.99",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 2849000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "239",
+              "description": "남향",
+              "detailUrl": "https://fin.land.naver.com/articles/2659394073",
+              "exclusiveAreaM2": "59.99",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2850000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "237",
+              "description": "채광 양호 · 산 조망 · 하천 조망",
+              "detailUrl": "https://fin.land.naver.com/articles/2661320798",
+              "exclusiveAreaM2": "59.99",
+              "floor": "저",
+              "moveInStatus": "tenant_in_place",
+              "priceWon": 2850000000,
+              "tenantInPlace": true
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 2845000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": null,
+            "scope": "verified_top_ten",
+            "status": "unconfirmed"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        }
+      },
+      "84": {
+        "current": {
+          "listings": [
+            {
+              "building": "250",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2663858948",
+              "exclusiveAreaM2": "84.99",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "priceWon": 3080000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "250",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2662901078",
+              "exclusiveAreaM2": "84.99",
+              "floor": "중",
+              "jeonseDepositWon": 1250000000,
+              "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-03",
+                "period": "중순"
+              },
+              "priceWon": 3090000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "252",
+              "description": "탁 트인 조망",
+              "detailUrl": "https://fin.land.naver.com/articles/2661300772",
+              "exclusiveAreaM2": "84.99",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 3100000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "252",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664130913",
+              "exclusiveAreaM2": "84.99",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 3100000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "252",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664760280",
+              "exclusiveAreaM2": "84.99",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 3100000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 3080000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 3100000000,
+            "scope": "verified_top_ten",
+            "status": "advertised_immediate"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        },
+        "lastAttempt": {
+          "listings": [
+            {
+              "building": "250",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2663858948",
+              "exclusiveAreaM2": "84.99",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "priceWon": 3080000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "250",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2662901078",
+              "exclusiveAreaM2": "84.99",
+              "floor": "중",
+              "jeonseDepositWon": 1250000000,
+              "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-03",
+                "period": "중순"
+              },
+              "priceWon": 3090000000,
+              "tenantInPlace": true
+            },
+            {
+              "building": "252",
+              "description": "탁 트인 조망",
+              "detailUrl": "https://fin.land.naver.com/articles/2661300772",
+              "exclusiveAreaM2": "84.99",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 3100000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "252",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664130913",
+              "exclusiveAreaM2": "84.99",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 3100000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "252",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664760280",
+              "exclusiveAreaM2": "84.99",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 3100000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 3080000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 3100000000,
+            "scope": "verified_top_ten",
+            "status": "advertised_immediate"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -7356,7 +8273,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -7426,7 +8343,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -7500,7 +8417,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -7570,7 +8487,7 @@
             "scope": "verified_top_ten",
             "status": "advertised_immediate"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -7648,7 +8565,7 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -7722,7 +8639,287 @@
             "scope": "verified_top_ten",
             "status": "unconfirmed"
           },
-          "observedAt": "2026-12-01T16:09:01.503530+09:00",
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        }
+      }
+    },
+    "ce954a2ecc7f6": {
+      "59": {
+        "current": {
+          "listings": [
+            {
+              "building": "317",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664469513",
+              "exclusiveAreaM2": "59.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2480000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "317",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664995714",
+              "exclusiveAreaM2": "59.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2480000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "317",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665031154",
+              "exclusiveAreaM2": "59.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2480000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "317",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665228875",
+              "exclusiveAreaM2": "59.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2480000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "317",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664175998",
+              "exclusiveAreaM2": "59.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2490000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 2480000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 2490000000,
+            "scope": "verified_top_ten",
+            "status": "advertised_immediate"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        },
+        "lastAttempt": {
+          "listings": [
+            {
+              "building": "317",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664469513",
+              "exclusiveAreaM2": "59.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2480000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "317",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664995714",
+              "exclusiveAreaM2": "59.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2480000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "317",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665031154",
+              "exclusiveAreaM2": "59.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2480000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "317",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665228875",
+              "exclusiveAreaM2": "59.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2480000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "317",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2664175998",
+              "exclusiveAreaM2": "59.95",
+              "floor": "저",
+              "moveInStatus": "negotiable",
+              "priceWon": 2490000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 2480000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 2490000000,
+            "scope": "verified_top_ten",
+            "status": "advertised_immediate"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        }
+      },
+      "84": {
+        "current": {
+          "listings": [
+            {
+              "building": "229",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665230123",
+              "exclusiveAreaM2": "84.90",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "priceWon": 2590000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "229",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665294589",
+              "exclusiveAreaM2": "84.90",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "priceWon": 2590000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "229",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2659143077",
+              "exclusiveAreaM2": "84.90",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2026-12",
+                "negotiable": true,
+                "period": "하순"
+              },
+              "priceWon": 2600000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "226",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2660484870",
+              "exclusiveAreaM2": "84.79",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 2600000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "225",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2662993480",
+              "exclusiveAreaM2": "84.90",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 2600000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 2590000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 2600000000,
+            "scope": "verified_top_ten",
+            "status": "advertised_immediate"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
+          "status": "ok",
+          "verifiedListingCount": 10
+        },
+        "lastAttempt": {
+          "listings": [
+            {
+              "building": "229",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665230123",
+              "exclusiveAreaM2": "84.90",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "priceWon": 2590000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "229",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2665294589",
+              "exclusiveAreaM2": "84.90",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "priceWon": 2590000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "229",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2659143077",
+              "exclusiveAreaM2": "84.90",
+              "floor": "중",
+              "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2026-12",
+                "negotiable": true,
+                "period": "하순"
+              },
+              "priceWon": 2600000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "226",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2660484870",
+              "exclusiveAreaM2": "84.79",
+              "floor": "저",
+              "moveInStatus": "advertised_immediate",
+              "priceWon": 2600000000,
+              "tenantInPlace": null
+            },
+            {
+              "building": "225",
+              "description": null,
+              "detailUrl": "https://fin.land.naver.com/articles/2662993480",
+              "exclusiveAreaM2": "84.90",
+              "floor": "고",
+              "moveInStatus": "negotiable",
+              "priceWon": 2600000000,
+              "tenantInPlace": null
+            }
+          ],
+          "lowestAskingPrice": {
+            "priceWon": 2590000000,
+            "scope": "all_profile_areas"
+          },
+          "lowestMoveInPrice": {
+            "priceWon": 2600000000,
+            "scope": "verified_top_ten",
+            "status": "advertised_immediate"
+          },
+          "observedAt": "2026-12-01T17:50:37.701130+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
