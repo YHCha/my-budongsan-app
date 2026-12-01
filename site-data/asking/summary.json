@@ -13,6 +13,11 @@
               "exclusiveAreaM2": "59.98",
               "floor": "중",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-02",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1300000000,
               "tenantInPlace": true
             },
@@ -23,6 +28,10 @@
               "exclusiveAreaM2": "59.98",
               "floor": "중",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-02-17",
+                "negotiable": true
+              },
               "priceWon": 1300000000,
               "tenantInPlace": true
             },
@@ -79,6 +88,11 @@
               "exclusiveAreaM2": "59.98",
               "floor": "중",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-02",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1300000000,
               "tenantInPlace": true
             },
@@ -89,6 +103,10 @@
               "exclusiveAreaM2": "59.98",
               "floor": "중",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-02-17",
+                "negotiable": true
+              },
               "priceWon": 1300000000,
               "tenantInPlace": true
             },
@@ -169,6 +187,10 @@
               "exclusiveAreaM2": "59.39",
               "floor": "저",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-09-15",
+                "negotiable": true
+              },
               "priceWon": 1250000000,
               "tenantInPlace": true
             },
@@ -189,6 +211,10 @@
               "exclusiveAreaM2": "59.39",
               "floor": 6,
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-01-29",
+                "negotiable": true
+              },
               "priceWon": 1320000000,
               "tenantInPlace": null
             }
@@ -235,6 +261,10 @@
               "exclusiveAreaM2": "59.39",
               "floor": "저",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-09-15",
+                "negotiable": true
+              },
               "priceWon": 1250000000,
               "tenantInPlace": true
             },
@@ -304,7 +334,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2662858577",
               "exclusiveAreaM2": "59.93",
               "floor": "고",
+              "jeonseDepositWon": 420000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-05",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1100000000,
               "tenantInPlace": true
             }
@@ -350,7 +386,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2662858577",
               "exclusiveAreaM2": "59.93",
               "floor": "고",
+              "jeonseDepositWon": 420000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-05",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1100000000,
               "tenantInPlace": true
             }
@@ -593,6 +635,11 @@
               "exclusiveAreaM2": "59.88",
               "floor": "저",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-05",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1320000000,
               "tenantInPlace": null
             }
@@ -659,6 +706,11 @@
               "exclusiveAreaM2": "59.88",
               "floor": "저",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-05",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1320000000,
               "tenantInPlace": null
             }
@@ -729,6 +781,11 @@
               "exclusiveAreaM2": "76.19",
               "floor": 12,
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-04",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": null
             }
@@ -795,6 +852,11 @@
               "exclusiveAreaM2": "76.19",
               "floor": 12,
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-04",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": null
             }
@@ -825,6 +887,10 @@
               "exclusiveAreaM2": "51.32",
               "floor": 6,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-03-14",
+                "negotiable": true
+              },
               "priceWon": 1400000000,
               "tenantInPlace": null
             },
@@ -854,7 +920,12 @@
               "detailUrl": "https://fin.land.naver.com/articles/2663682711",
               "exclusiveAreaM2": "51.32",
               "floor": 7,
+              "jeonseDepositWon": 330000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-06-18",
+                "negotiable": true
+              },
               "priceWon": 1480000000,
               "tenantInPlace": true
             },
@@ -865,6 +936,10 @@
               "exclusiveAreaM2": "51.32",
               "floor": 6,
               "moveInStatus": "unconfirmed",
+              "moveInTiming": {
+                "date": "2027-03",
+                "period": "중순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": null
             }
@@ -891,6 +966,10 @@
               "exclusiveAreaM2": "51.32",
               "floor": 6,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-03-14",
+                "negotiable": true
+              },
               "priceWon": 1400000000,
               "tenantInPlace": null
             },
@@ -920,7 +999,12 @@
               "detailUrl": "https://fin.land.naver.com/articles/2663682711",
               "exclusiveAreaM2": "51.32",
               "floor": 7,
+              "jeonseDepositWon": 330000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-06-18",
+                "negotiable": true
+              },
               "priceWon": 1480000000,
               "tenantInPlace": true
             },
@@ -931,6 +1015,10 @@
               "exclusiveAreaM2": "51.32",
               "floor": 6,
               "moveInStatus": "unconfirmed",
+              "moveInTiming": {
+                "date": "2027-03",
+                "period": "중순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": null
             }
@@ -1037,6 +1125,10 @@
               "exclusiveAreaM2": "59.87",
               "floor": "저",
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-12-15",
+                "negotiable": true
+              },
               "priceWon": 1330000000,
               "tenantInPlace": null
             },
@@ -1047,6 +1139,11 @@
               "exclusiveAreaM2": "59.98",
               "floor": "중",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-01",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1360000000,
               "tenantInPlace": null
             },
@@ -1057,6 +1154,10 @@
               "exclusiveAreaM2": "59.98",
               "floor": "저",
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-01-11",
+                "negotiable": true
+              },
               "priceWon": 1380000000,
               "tenantInPlace": null
             },
@@ -1067,6 +1168,11 @@
               "exclusiveAreaM2": "59.87",
               "floor": "저",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-03",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1380000000,
               "tenantInPlace": true
             },
@@ -1103,6 +1209,10 @@
               "exclusiveAreaM2": "59.87",
               "floor": "저",
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-12-15",
+                "negotiable": true
+              },
               "priceWon": 1330000000,
               "tenantInPlace": null
             },
@@ -1113,6 +1223,11 @@
               "exclusiveAreaM2": "59.98",
               "floor": "중",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-01",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1360000000,
               "tenantInPlace": null
             },
@@ -1123,6 +1238,10 @@
               "exclusiveAreaM2": "59.98",
               "floor": "저",
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-01-11",
+                "negotiable": true
+              },
               "priceWon": 1380000000,
               "tenantInPlace": null
             },
@@ -1133,6 +1252,11 @@
               "exclusiveAreaM2": "59.87",
               "floor": "저",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-03",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1380000000,
               "tenantInPlace": true
             },
@@ -1173,6 +1297,11 @@
               "exclusiveAreaM2": "59.88",
               "floor": "저",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2026-01",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1330000000,
               "tenantInPlace": null
             },
@@ -1193,6 +1322,11 @@
               "exclusiveAreaM2": "59.88",
               "floor": "저",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-05",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1360000000,
               "tenantInPlace": null
             },
@@ -1213,6 +1347,11 @@
               "exclusiveAreaM2": "59.88",
               "floor": 7,
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2026-12",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1380000000,
               "tenantInPlace": null
             }
@@ -1239,6 +1378,11 @@
               "exclusiveAreaM2": "59.88",
               "floor": "저",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2026-01",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1330000000,
               "tenantInPlace": null
             },
@@ -1259,6 +1403,11 @@
               "exclusiveAreaM2": "59.88",
               "floor": "저",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-05",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1360000000,
               "tenantInPlace": null
             },
@@ -1279,6 +1428,11 @@
               "exclusiveAreaM2": "59.88",
               "floor": 7,
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2026-12",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1380000000,
               "tenantInPlace": null
             }
@@ -1309,6 +1463,11 @@
               "exclusiveAreaM2": "59.96",
               "floor": 1,
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2026-09",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1100000000,
               "tenantInPlace": null
             },
@@ -1318,7 +1477,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2659654464",
               "exclusiveAreaM2": "59.98",
               "floor": "고",
+              "jeonseDepositWon": 360000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-01",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1150000000,
               "tenantInPlace": true
             },
@@ -1375,6 +1540,11 @@
               "exclusiveAreaM2": "59.96",
               "floor": 1,
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2026-09",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1100000000,
               "tenantInPlace": null
             },
@@ -1384,7 +1554,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2659654464",
               "exclusiveAreaM2": "59.98",
               "floor": "고",
+              "jeonseDepositWon": 360000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-01",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1150000000,
               "tenantInPlace": true
             },
@@ -1475,6 +1651,10 @@
               "exclusiveAreaM2": "59.97",
               "floor": "저",
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-12-28",
+                "negotiable": true
+              },
               "priceWon": 1310000000,
               "tenantInPlace": null
             },
@@ -1541,6 +1721,10 @@
               "exclusiveAreaM2": "59.97",
               "floor": "저",
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-12-28",
+                "negotiable": true
+              },
               "priceWon": 1310000000,
               "tenantInPlace": null
             },
@@ -1580,7 +1764,12 @@
               "detailUrl": "https://fin.land.naver.com/articles/2661870393",
               "exclusiveAreaM2": "71.65",
               "floor": "고",
+              "jeonseDepositWon": 490000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-06",
+                "period": "초순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             },
@@ -1590,7 +1779,12 @@
               "detailUrl": "https://fin.land.naver.com/articles/2664152648",
               "exclusiveAreaM2": "71.65",
               "floor": "중",
+              "jeonseDepositWon": 400000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-05-30",
+                "negotiable": true
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             },
@@ -1626,7 +1820,12 @@
               "detailUrl": "https://fin.land.naver.com/articles/2661870393",
               "exclusiveAreaM2": "71.65",
               "floor": "고",
+              "jeonseDepositWon": 490000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-06",
+                "period": "초순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             },
@@ -1636,7 +1835,12 @@
               "detailUrl": "https://fin.land.naver.com/articles/2664152648",
               "exclusiveAreaM2": "71.65",
               "floor": "중",
+              "jeonseDepositWon": 400000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-05-30",
+                "negotiable": true
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             },
@@ -1687,6 +1891,11 @@
               "exclusiveAreaM2": "59.88",
               "floor": "저",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2026-12",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1350000000,
               "tenantInPlace": null
             },
@@ -1697,6 +1906,10 @@
               "exclusiveAreaM2": "59.88",
               "floor": 2,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-01-01",
+                "negotiable": true
+              },
               "priceWon": 1380000000,
               "tenantInPlace": null
             },
@@ -1707,6 +1920,11 @@
               "exclusiveAreaM2": "59.88",
               "floor": "중",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-12",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1400000000,
               "tenantInPlace": null
             },
@@ -1753,6 +1971,11 @@
               "exclusiveAreaM2": "59.88",
               "floor": "저",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2026-12",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1350000000,
               "tenantInPlace": null
             },
@@ -1763,6 +1986,10 @@
               "exclusiveAreaM2": "59.88",
               "floor": 2,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-01-01",
+                "negotiable": true
+              },
               "priceWon": 1380000000,
               "tenantInPlace": null
             },
@@ -1773,6 +2000,11 @@
               "exclusiveAreaM2": "59.88",
               "floor": "중",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-12",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1400000000,
               "tenantInPlace": null
             },
@@ -1823,6 +2055,10 @@
               "exclusiveAreaM2": "51.32",
               "floor": "저",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-10-21",
+                "negotiable": true
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             },
@@ -1889,6 +2125,10 @@
               "exclusiveAreaM2": "51.32",
               "floor": "저",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-10-21",
+                "negotiable": true
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             },
@@ -1969,6 +2209,10 @@
               "exclusiveAreaM2": "59.32",
               "floor": 11,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-02-28",
+                "negotiable": true
+              },
               "priceWon": 1740000000,
               "tenantInPlace": null
             },
@@ -1978,7 +2222,12 @@
               "detailUrl": "https://fin.land.naver.com/articles/2663320130",
               "exclusiveAreaM2": "59.32",
               "floor": 14,
+              "jeonseDepositWon": 439000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-03",
+                "period": "중순"
+              },
               "priceWon": 1750000000,
               "tenantInPlace": true
             },
@@ -1989,6 +2238,10 @@
               "exclusiveAreaM2": "59.32",
               "floor": 21,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2026-12-15",
+                "negotiable": true
+              },
               "priceWon": 1800000000,
               "tenantInPlace": null
             }
@@ -2035,6 +2288,10 @@
               "exclusiveAreaM2": "59.32",
               "floor": 11,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-02-28",
+                "negotiable": true
+              },
               "priceWon": 1740000000,
               "tenantInPlace": null
             },
@@ -2044,7 +2301,12 @@
               "detailUrl": "https://fin.land.naver.com/articles/2663320130",
               "exclusiveAreaM2": "59.32",
               "floor": 14,
+              "jeonseDepositWon": 439000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-03",
+                "period": "중순"
+              },
               "priceWon": 1750000000,
               "tenantInPlace": true
             },
@@ -2055,6 +2317,10 @@
               "exclusiveAreaM2": "59.32",
               "floor": 21,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2026-12-15",
+                "negotiable": true
+              },
               "priceWon": 1800000000,
               "tenantInPlace": null
             }
@@ -2085,6 +2351,11 @@
               "exclusiveAreaM2": "74.36",
               "floor": "저",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2026-10",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1480000000,
               "tenantInPlace": null
             },
@@ -2095,6 +2366,10 @@
               "exclusiveAreaM2": "74.36",
               "floor": "중",
               "moveInStatus": "unconfirmed",
+              "moveInTiming": {
+                "date": "2027-04",
+                "period": "하순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": null
             },
@@ -2105,6 +2380,10 @@
               "exclusiveAreaM2": "74.36",
               "floor": "중",
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2026-10-30",
+                "negotiable": true
+              },
               "priceWon": 1500000000,
               "tenantInPlace": null
             },
@@ -2125,6 +2404,10 @@
               "exclusiveAreaM2": "74.36",
               "floor": "중",
               "moveInStatus": "unconfirmed",
+              "moveInTiming": {
+                "date": "2027-03",
+                "period": "하순"
+              },
               "priceWon": 1580000000,
               "tenantInPlace": null
             }
@@ -2151,6 +2434,11 @@
               "exclusiveAreaM2": "74.36",
               "floor": "저",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2026-10",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1480000000,
               "tenantInPlace": null
             },
@@ -2161,6 +2449,10 @@
               "exclusiveAreaM2": "74.36",
               "floor": "중",
               "moveInStatus": "unconfirmed",
+              "moveInTiming": {
+                "date": "2027-04",
+                "period": "하순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": null
             },
@@ -2171,6 +2463,10 @@
               "exclusiveAreaM2": "74.36",
               "floor": "중",
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2026-10-30",
+                "negotiable": true
+              },
               "priceWon": 1500000000,
               "tenantInPlace": null
             },
@@ -2191,6 +2487,10 @@
               "exclusiveAreaM2": "74.36",
               "floor": "중",
               "moveInStatus": "unconfirmed",
+              "moveInTiming": {
+                "date": "2027-03",
+                "period": "하순"
+              },
               "priceWon": 1580000000,
               "tenantInPlace": null
             }
@@ -2221,6 +2521,10 @@
               "exclusiveAreaM2": "59.76",
               "floor": 10,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-02-06",
+                "negotiable": true
+              },
               "priceWon": 1390000000,
               "tenantInPlace": true
             },
@@ -2241,6 +2545,11 @@
               "exclusiveAreaM2": "59.76",
               "floor": 6,
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-01",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1400000000,
               "tenantInPlace": null
             },
@@ -2250,7 +2559,11 @@
               "detailUrl": "https://fin.land.naver.com/articles/2659255055",
               "exclusiveAreaM2": "59.76",
               "floor": 1,
+              "jeonseDepositWon": 390000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-01-17"
+              },
               "priceWon": 1400000000,
               "tenantInPlace": true
             },
@@ -2261,6 +2574,10 @@
               "exclusiveAreaM2": "59.76",
               "floor": 2,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-01-10",
+                "negotiable": true
+              },
               "priceWon": 1400000000,
               "tenantInPlace": null
             }
@@ -2287,6 +2604,10 @@
               "exclusiveAreaM2": "59.76",
               "floor": 10,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-02-06",
+                "negotiable": true
+              },
               "priceWon": 1390000000,
               "tenantInPlace": true
             },
@@ -2307,6 +2628,11 @@
               "exclusiveAreaM2": "59.76",
               "floor": 6,
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-01",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1400000000,
               "tenantInPlace": null
             },
@@ -2316,7 +2642,11 @@
               "detailUrl": "https://fin.land.naver.com/articles/2659255055",
               "exclusiveAreaM2": "59.76",
               "floor": 1,
+              "jeonseDepositWon": 390000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-01-17"
+              },
               "priceWon": 1400000000,
               "tenantInPlace": true
             },
@@ -2327,6 +2657,10 @@
               "exclusiveAreaM2": "59.76",
               "floor": 2,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-01-10",
+                "negotiable": true
+              },
               "priceWon": 1400000000,
               "tenantInPlace": null
             }
@@ -2393,6 +2727,11 @@
               "exclusiveAreaM2": "59.98",
               "floor": "고",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2028-01",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1280000000,
               "tenantInPlace": null
             },
@@ -2403,6 +2742,10 @@
               "exclusiveAreaM2": "59.98",
               "floor": "저",
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2028-01-01",
+                "negotiable": true
+              },
               "priceWon": 1280000000,
               "tenantInPlace": null
             },
@@ -2413,6 +2756,11 @@
               "exclusiveAreaM2": "59.98",
               "floor": "고",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-11",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1300000000,
               "tenantInPlace": true
             },
@@ -2459,6 +2807,11 @@
               "exclusiveAreaM2": "59.98",
               "floor": "고",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2028-01",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1280000000,
               "tenantInPlace": null
             },
@@ -2469,6 +2822,10 @@
               "exclusiveAreaM2": "59.98",
               "floor": "저",
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2028-01-01",
+                "negotiable": true
+              },
               "priceWon": 1280000000,
               "tenantInPlace": null
             },
@@ -2479,6 +2836,11 @@
               "exclusiveAreaM2": "59.98",
               "floor": "고",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-11",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1300000000,
               "tenantInPlace": true
             },
@@ -2539,6 +2901,11 @@
               "exclusiveAreaM2": "79.88",
               "floor": "저",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-03",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1400000000,
               "tenantInPlace": null
             },
@@ -2549,6 +2916,11 @@
               "exclusiveAreaM2": "79.88",
               "floor": 6,
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-01",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1400000000,
               "tenantInPlace": null
             },
@@ -2605,6 +2977,11 @@
               "exclusiveAreaM2": "79.88",
               "floor": "저",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-03",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1400000000,
               "tenantInPlace": null
             },
@@ -2615,6 +2992,11 @@
               "exclusiveAreaM2": "79.88",
               "floor": 6,
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-01",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1400000000,
               "tenantInPlace": null
             },
@@ -2664,7 +3046,14 @@
               "detailUrl": "https://fin.land.naver.com/articles/2660146221",
               "exclusiveAreaM2": "59.92",
               "floor": "저",
+              "jeonseDepositWon": 280000000,
+              "leaseEnd": "2027-08-11",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-08",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1300000000,
               "tenantInPlace": true
             },
@@ -2675,6 +3064,11 @@
               "exclusiveAreaM2": "59.92",
               "floor": "고",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2026-11",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1330000000,
               "tenantInPlace": null
             },
@@ -2684,7 +3078,12 @@
               "detailUrl": "https://fin.land.naver.com/articles/2662559687",
               "exclusiveAreaM2": "59.92",
               "floor": 19,
+              "jeonseDepositWon": 430000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-05-20",
+                "negotiable": true
+              },
               "priceWon": 1350000000,
               "tenantInPlace": true
             },
@@ -2704,7 +3103,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2662713906",
               "exclusiveAreaM2": "59.92",
               "floor": "중",
+              "jeonseDepositWon": 370000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-03",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1400000000,
               "tenantInPlace": true
             }
@@ -2730,7 +3135,14 @@
               "detailUrl": "https://fin.land.naver.com/articles/2660146221",
               "exclusiveAreaM2": "59.92",
               "floor": "저",
+              "jeonseDepositWon": 280000000,
+              "leaseEnd": "2027-08-11",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-08",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1300000000,
               "tenantInPlace": true
             },
@@ -2741,6 +3153,11 @@
               "exclusiveAreaM2": "59.92",
               "floor": "고",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2026-11",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1330000000,
               "tenantInPlace": null
             },
@@ -2750,7 +3167,12 @@
               "detailUrl": "https://fin.land.naver.com/articles/2662559687",
               "exclusiveAreaM2": "59.92",
               "floor": 19,
+              "jeonseDepositWon": 430000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-05-20",
+                "negotiable": true
+              },
               "priceWon": 1350000000,
               "tenantInPlace": true
             },
@@ -2770,7 +3192,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2662713906",
               "exclusiveAreaM2": "59.92",
               "floor": "중",
+              "jeonseDepositWon": 370000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-03",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1400000000,
               "tenantInPlace": true
             }
@@ -2800,7 +3228,12 @@
               "detailUrl": "https://fin.land.naver.com/articles/2663039693",
               "exclusiveAreaM2": "51.13",
               "floor": "저",
+              "jeonseDepositWon": 550000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-08-31",
+                "negotiable": true
+              },
               "priceWon": 1400000000,
               "tenantInPlace": true
             },
@@ -2810,7 +3243,12 @@
               "detailUrl": "https://fin.land.naver.com/articles/2664960039",
               "exclusiveAreaM2": "51.13",
               "floor": "저",
+              "jeonseDepositWon": 550000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-08-31",
+                "negotiable": true
+              },
               "priceWon": 1400000000,
               "tenantInPlace": true
             },
@@ -2821,6 +3259,10 @@
               "exclusiveAreaM2": "51.16",
               "floor": 1,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2026-10-30",
+                "negotiable": true
+              },
               "priceWon": 1420000000,
               "tenantInPlace": null
             },
@@ -2866,7 +3308,12 @@
               "detailUrl": "https://fin.land.naver.com/articles/2663039693",
               "exclusiveAreaM2": "51.13",
               "floor": "저",
+              "jeonseDepositWon": 550000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-08-31",
+                "negotiable": true
+              },
               "priceWon": 1400000000,
               "tenantInPlace": true
             },
@@ -2876,7 +3323,12 @@
               "detailUrl": "https://fin.land.naver.com/articles/2664960039",
               "exclusiveAreaM2": "51.13",
               "floor": "저",
+              "jeonseDepositWon": 550000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-08-31",
+                "negotiable": true
+              },
               "priceWon": 1400000000,
               "tenantInPlace": true
             },
@@ -2887,6 +3339,10 @@
               "exclusiveAreaM2": "51.16",
               "floor": 1,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2026-10-30",
+                "negotiable": true
+              },
               "priceWon": 1420000000,
               "tenantInPlace": null
             },
@@ -2936,7 +3392,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2659357925",
               "exclusiveAreaM2": "35.10",
               "floor": 2,
+              "jeonseDepositWon": 270000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-11",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1200000000,
               "tenantInPlace": true
             },
@@ -2946,7 +3408,11 @@
               "detailUrl": "https://fin.land.naver.com/articles/2662706455",
               "exclusiveAreaM2": "35.10",
               "floor": 10,
+              "jeonseDepositWon": 304500000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-06-10"
+              },
               "priceWon": 1200000000,
               "tenantInPlace": true
             },
@@ -2957,6 +3423,9 @@
               "exclusiveAreaM2": "35.10",
               "floor": 5,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-01-28"
+              },
               "priceWon": 1230000000,
               "tenantInPlace": null
             },
@@ -2976,7 +3445,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2663309255",
               "exclusiveAreaM2": "35.10",
               "floor": 3,
+              "jeonseDepositWon": 310000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-03",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1250000000,
               "tenantInPlace": true
             }
@@ -3002,7 +3477,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2659357925",
               "exclusiveAreaM2": "35.10",
               "floor": 2,
+              "jeonseDepositWon": 270000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-11",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1200000000,
               "tenantInPlace": true
             },
@@ -3012,7 +3493,11 @@
               "detailUrl": "https://fin.land.naver.com/articles/2662706455",
               "exclusiveAreaM2": "35.10",
               "floor": 10,
+              "jeonseDepositWon": 304500000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2028-06-10"
+              },
               "priceWon": 1200000000,
               "tenantInPlace": true
             },
@@ -3023,6 +3508,9 @@
               "exclusiveAreaM2": "35.10",
               "floor": 5,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-01-28"
+              },
               "priceWon": 1230000000,
               "tenantInPlace": null
             },
@@ -3042,7 +3530,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2663309255",
               "exclusiveAreaM2": "35.10",
               "floor": 3,
+              "jeonseDepositWon": 310000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-03",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1250000000,
               "tenantInPlace": true
             }
@@ -3103,6 +3597,11 @@
               "exclusiveAreaM2": "59.98",
               "floor": "저",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-03",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1300000000,
               "tenantInPlace": null
             },
@@ -3169,6 +3668,11 @@
               "exclusiveAreaM2": "59.98",
               "floor": "저",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-03",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1300000000,
               "tenantInPlace": null
             },
@@ -3219,6 +3723,11 @@
               "exclusiveAreaM2": "55.42",
               "floor": "고",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-09",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1490000000,
               "tenantInPlace": true
             },
@@ -3248,7 +3757,11 @@
               "detailUrl": "https://fin.land.naver.com/articles/2663827752",
               "exclusiveAreaM2": "55.42",
               "floor": "고",
+              "jeonseDepositWon": 440000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-09-09"
+              },
               "priceWon": 1490000000,
               "tenantInPlace": true
             }
@@ -3285,6 +3798,11 @@
               "exclusiveAreaM2": "55.42",
               "floor": "고",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-09",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1490000000,
               "tenantInPlace": true
             },
@@ -3314,7 +3832,11 @@
               "detailUrl": "https://fin.land.naver.com/articles/2663827752",
               "exclusiveAreaM2": "55.42",
               "floor": "고",
+              "jeonseDepositWon": 440000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-09-09"
+              },
               "priceWon": 1490000000,
               "tenantInPlace": true
             }
@@ -3365,6 +3887,10 @@
               "exclusiveAreaM2": "75.02",
               "floor": 23,
               "moveInStatus": "unconfirmed",
+              "moveInTiming": {
+                "date": "2027-02",
+                "period": "중순"
+              },
               "priceWon": 1570000000,
               "tenantInPlace": null
             },
@@ -3431,6 +3957,10 @@
               "exclusiveAreaM2": "75.02",
               "floor": 23,
               "moveInStatus": "unconfirmed",
+              "moveInTiming": {
+                "date": "2027-02",
+                "period": "중순"
+              },
               "priceWon": 1570000000,
               "tenantInPlace": null
             },
@@ -3481,6 +4011,9 @@
               "exclusiveAreaM2": "59.55",
               "floor": 11,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-05-08"
+              },
               "priceWon": 1400000000,
               "tenantInPlace": null
             },
@@ -3547,6 +4080,9 @@
               "exclusiveAreaM2": "59.55",
               "floor": 11,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-05-08"
+              },
               "priceWon": 1400000000,
               "tenantInPlace": null
             },
@@ -3647,6 +4183,11 @@
               "exclusiveAreaM2": "84.91",
               "floor": "중",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-03",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1450000000,
               "tenantInPlace": null
             },
@@ -3713,6 +4254,11 @@
               "exclusiveAreaM2": "84.91",
               "floor": "중",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-03",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1450000000,
               "tenantInPlace": null
             },
@@ -3752,7 +4298,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2662167576",
               "exclusiveAreaM2": "50.10",
               "floor": 9,
+              "jeonseDepositWon": 365000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-05",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             },
@@ -3762,7 +4314,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2662902129",
               "exclusiveAreaM2": "50.10",
               "floor": 1,
+              "jeonseDepositWon": 345000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-03",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             },
@@ -3772,7 +4330,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2664113658",
               "exclusiveAreaM2": "50.10",
               "floor": "고",
+              "jeonseDepositWon": 400000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-03",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             },
@@ -3782,7 +4346,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2664183858",
               "exclusiveAreaM2": "50.10",
               "floor": 9,
+              "jeonseDepositWon": 365000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-05",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             },
@@ -3792,7 +4362,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2664207906",
               "exclusiveAreaM2": "50.10",
               "floor": 15,
+              "jeonseDepositWon": 400000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-05",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             }
@@ -3818,7 +4394,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2662167576",
               "exclusiveAreaM2": "50.10",
               "floor": 9,
+              "jeonseDepositWon": 365000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-05",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             },
@@ -3828,7 +4410,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2662902129",
               "exclusiveAreaM2": "50.10",
               "floor": 1,
+              "jeonseDepositWon": 345000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-03",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             },
@@ -3838,7 +4426,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2664113658",
               "exclusiveAreaM2": "50.10",
               "floor": "고",
+              "jeonseDepositWon": 400000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-03",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             },
@@ -3848,7 +4442,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2664183858",
               "exclusiveAreaM2": "50.10",
               "floor": 9,
+              "jeonseDepositWon": 365000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-05",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             },
@@ -3858,7 +4458,13 @@
               "detailUrl": "https://fin.land.naver.com/articles/2664207906",
               "exclusiveAreaM2": "50.10",
               "floor": 15,
+              "jeonseDepositWon": 400000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-05",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             }
@@ -4106,7 +4712,11 @@
               "detailUrl": "https://fin.land.naver.com/articles/2664592000",
               "exclusiveAreaM2": "59.79",
               "floor": "중",
+              "jeonseDepositWon": 600000000,
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-10-19"
+              },
               "priceWon": 1290000000,
               "tenantInPlace": true
             },
@@ -4117,6 +4727,11 @@
               "exclusiveAreaM2": "59.65",
               "floor": "저",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-09",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1290000000,
               "tenantInPlace": null
             },
@@ -4137,6 +4752,11 @@
               "exclusiveAreaM2": "59.79",
               "floor": "고",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-08",
+                "negotiable": true,
+                "period": "하순"
+              },
               "priceWon": 1300000000,
               "tenantInPlace": null
             }
@@ -4177,6 +4797,11 @@
               "exclusiveAreaM2": "59.99",
               "floor": "고",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-09",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": null
             },
@@ -4187,6 +4812,11 @@
               "exclusiveAreaM2": "59.99",
               "floor": "고",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-03",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1530000000,
               "tenantInPlace": null
             },
@@ -4196,6 +4826,7 @@
               "detailUrl": "https://fin.land.naver.com/articles/2663577587",
               "exclusiveAreaM2": "59.99",
               "floor": "중",
+              "jeonseDepositWon": 440000000,
               "moveInStatus": "tenant_in_place",
               "priceWon": 1530000000,
               "tenantInPlace": true
@@ -4243,6 +4874,11 @@
               "exclusiveAreaM2": "59.99",
               "floor": "고",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-09",
+                "negotiable": true,
+                "period": "중순"
+              },
               "priceWon": 1500000000,
               "tenantInPlace": null
             },
@@ -4253,6 +4889,11 @@
               "exclusiveAreaM2": "59.99",
               "floor": "고",
               "moveInStatus": "negotiable",
+              "moveInTiming": {
+                "date": "2027-03",
+                "negotiable": true,
+                "period": "초순"
+              },
               "priceWon": 1530000000,
               "tenantInPlace": null
             },
@@ -4262,6 +4903,7 @@
               "detailUrl": "https://fin.land.naver.com/articles/2663577587",
               "exclusiveAreaM2": "59.99",
               "floor": "중",
+              "jeonseDepositWon": 440000000,
               "moveInStatus": "tenant_in_place",
               "priceWon": 1530000000,
               "tenantInPlace": true
@@ -4313,6 +4955,10 @@
               "exclusiveAreaM2": "51.32",
               "floor": "저",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-10-21",
+                "negotiable": true
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             },
@@ -4379,6 +5025,10 @@
               "exclusiveAreaM2": "51.32",
               "floor": "저",
               "moveInStatus": "tenant_in_place",
+              "moveInTiming": {
+                "date": "2027-10-21",
+                "negotiable": true
+              },
               "priceWon": 1500000000,
               "tenantInPlace": true
             },
@@ -4479,6 +5129,10 @@
               "exclusiveAreaM2": "59.90",
               "floor": "중",
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-07-15",
+                "negotiable": true
+              },
               "priceWon": 1520000000,
               "tenantInPlace": null
             }
@@ -4545,6 +5199,10 @@
               "exclusiveAreaM2": "59.90",
               "floor": "중",
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-07-15",
+                "negotiable": true
+              },
               "priceWon": 1520000000,
               "tenantInPlace": null
             }
@@ -4575,6 +5233,10 @@
               "exclusiveAreaM2": "76.19",
               "floor": 6,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-03-22",
+                "negotiable": true
+              },
               "priceWon": 1500000000,
               "tenantInPlace": null
             },
@@ -4605,6 +5267,10 @@
               "exclusiveAreaM2": "76.19",
               "floor": 13,
               "moveInStatus": "unconfirmed",
+              "moveInTiming": {
+                "date": "2027-02",
+                "period": "하순"
+              },
               "priceWon": 1530000000,
               "tenantInPlace": null
             },
@@ -4641,6 +5307,10 @@
               "exclusiveAreaM2": "76.19",
               "floor": 6,
               "moveInStatus": "date_specified",
+              "moveInTiming": {
+                "date": "2027-03-22",
+                "negotiable": true
+              },
               "priceWon": 1500000000,
               "tenantInPlace": null
             },
@@ -4671,6 +5341,10 @@
               "exclusiveAreaM2": "76.19",
               "floor": 13,
               "moveInStatus": "unconfirmed",
+              "moveInTiming": {
+                "date": "2027-02",
+                "period": "하순"
+              },
               "priceWon": 1530000000,
               "tenantInPlace": null
             },
