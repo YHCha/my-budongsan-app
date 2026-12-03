@@ -9,7 +9,7 @@ on:
         default: backfill
   push:
     branches: [main]
-    paths: ['.github/workflows/collect-molit-rights.yml']
+    paths: ['.github/workflows/collect-molit-rights.yml', 'scripts/collect_rights.py', 'tests/test_collect_rights.py', 'site-data/rights-supplements.json']
   schedule:
     - cron: '11 23 * * *'
 
