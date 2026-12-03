@@ -1,0 +1,41 @@
+name: Collect MOLIT apartment rights
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Collection scope
+        type: choice
+        options: [backfill, daily]
+        default: backfill
+  push:
+    branches: [main]
+    paths: ['.github/workflows/collect-molit-rights.yml']
+  schedule:
+    - cron: '11 23 * * *'
+
+permissions:
+  contents: write
+concurrency:
+  group: molit-apartment-rights
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: rights-archive
+          path: rights-archive-worktree
+          sparse-checkout: rights
+      - name: Test parser, cancellation and coverage
+        run: python3 -m unittest discover -s tests -p test_collect_rights.py -v
+      - name: Collect and checkpoint district-months
+        env:
+          MOLIT_SERVICE_KEY: ${{ secrets.MOLIT_SERVICE_KEY }}
+          MODE: ${{ inputs.mode || (github.event_name == 'push' && 'backfill' || 'daily') }}
+        run: python3 scripts/collect_rights.py --archive-worktree rights-archive-worktree --mode "$MODE" --publish
