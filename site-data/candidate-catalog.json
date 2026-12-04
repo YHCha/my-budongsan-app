@@ -4414,7 +4414,7 @@
       "id": "c0ad32b48a2f7",
       "code": "11200",
       "n": "옥수파크힐스101동~116동",
-      "label": "e편한세상옥수파크힐스 · 101~116동",
+      "label": "e편한세상옥수파크힐스",
       "region": "옥수",
       "role": "goal",
       "tier": "core",
@@ -4427,9 +4427,20 @@
           "lo": 59,
           "hi": 60,
           "exactAreas": [
+            59.59,
+            59.77,
             59.78,
             59.88,
             59.91
+          ]
+        },
+        {
+          "id": "76",
+          "label": "76㎡급",
+          "lo": 76,
+          "hi": 77,
+          "exactAreas": [
+            76.66
           ]
         },
         {
@@ -4441,7 +4452,36 @@
             84.3,
             84.51,
             84.64,
-            84.92
+            84.92,
+            84.96
+          ]
+        },
+        {
+          "id": "107",
+          "label": "107㎡급",
+          "lo": 107,
+          "hi": 108,
+          "exactAreas": [
+            107.99
+          ]
+        },
+        {
+          "id": "115",
+          "label": "115㎡급",
+          "lo": 115,
+          "hi": 116,
+          "exactAreas": [
+            115.1,
+            115.9
+          ]
+        },
+        {
+          "id": "118",
+          "label": "118㎡급",
+          "lo": 118,
+          "hi": 119,
+          "exactAreas": [
+            118.95
           ]
         }
       ],
@@ -4466,20 +4506,27 @@
       "permit": "매수 시점 지정 여부·필지·허가 조건 확인 필요",
       "residency": "입주 가능일·실거주 및 세금 요건은 매수 시점 별도 확인",
       "officialSources": [],
-      "managementNote": "국토부 101~116동 거래 식별명 기준. 다른 동 구역의 거래와 세대수를 임의 합산하지 않음.",
+      "managementNote": "국토부 101~116동과 117~125동의 매매 신고를 한 단지로 집계합니다.",
       "propertySource": {
         "label": "국토부 상세 API 일일 검증 결과 · 단지명/면적/지번",
         "checkedAt": "2026-11-05",
         "url": "https://github.com/YHCha/my-budongsan-app/blob/main/site-data/analysis.json"
       },
-      "naverLinkScope": "통합 단지정보 · 거래는101~116동 기준",
       "naverLinkSource": {
         "label": "KB 공개 주택형의 네이버 단지코드 · 단지명/지역/주소 대조",
         "url": "https://kbland.kr/se/c/31563",
         "checkedAt": "2026-11-16",
         "kbName": "e편한세상옥수파크힐스",
         "address": "서울특별시 성동구 매봉길 50"
-      }
+      },
+      "saleAliases": [
+        "옥수파크힐스117동~125동"
+      ],
+      "rightsAliases": [
+        "옥수파크힐스117동~125동",
+        "옥수파크힐스"
+      ],
+      "saleHistoryStart": "2016-11"
     },
     {
       "id": "c410da1c0bbc7",
