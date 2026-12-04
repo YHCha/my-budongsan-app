@@ -5779,6 +5779,3851 @@
         }
       ],
       "note": "파크리오와 나란히 보는 신천동 재건축 비교. 장미1차 매매만 집계합니다."
+    },
+    {
+      "id": "c498afad80361",
+      "code": "11740",
+      "n": "올림픽파크포레온",
+      "label": "올림픽파크포레온",
+      "region": "둔촌",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "둔촌동",
+        "lots": [
+          "633"
+        ],
+        "sequences": [
+          "11740-5273"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "올림픽파크포레온"
+      ],
+      "publicLots": [
+        "633"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "29",
+          "label": "29㎡급",
+          "lo": 29,
+          "hi": 30,
+          "exactAreas": [
+            29.97
+          ]
+        },
+        {
+          "id": "39",
+          "label": "39㎡급",
+          "lo": 39,
+          "hi": 40,
+          "exactAreas": [
+            39.95
+          ]
+        },
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.96,
+            59.98,
+            59.99
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.98,
+            84.99
+          ]
+        },
+        {
+          "id": "95",
+          "label": "95㎡급",
+          "lo": 95,
+          "hi": 96,
+          "exactAreas": [
+            95.97
+          ]
+        },
+        {
+          "id": "109",
+          "label": "109㎡급",
+          "lo": 109,
+          "hi": 110,
+          "exactAreas": [
+            109.98
+          ]
+        },
+        {
+          "id": "134",
+          "label": "134㎡급",
+          "lo": 134,
+          "hi": 135,
+          "exactAreas": [
+            134.97
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2025.12.16",
+        "총세대수": 12032,
+        "세대당주차대수비율": 1.48,
+        "용적률내용": 273,
+        "건폐율내용": 18,
+        "신주소": "서울특별시 강동구 양재대로 1300"
+      },
+      "mapQuery": "서울특별시 강동구 양재대로 1300",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/724555",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [],
+      "kbId": 724555,
+      "naverId": 155817,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/724555",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "c6e5bbf8d070e",
+      "code": "11710",
+      "n": "헬리오시티",
+      "label": "헬리오시티",
+      "region": "가락",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "가락동",
+        "lots": [
+          "913"
+        ],
+        "sequences": [
+          "11710-8865"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [
+        "송파 헬리오시티"
+      ],
+      "officialNames": [
+        "헬리오시티"
+      ],
+      "publicLots": [
+        "913"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "39",
+          "label": "39㎡급",
+          "lo": 39,
+          "hi": 40,
+          "exactAreas": [
+            39.1,
+            39.12,
+            39.17,
+            39.86
+          ]
+        },
+        {
+          "id": "40",
+          "label": "40㎡급",
+          "lo": 40,
+          "hi": 41,
+          "exactAreas": [
+            40.09
+          ]
+        },
+        {
+          "id": "49",
+          "label": "49㎡급",
+          "lo": 49,
+          "hi": 50,
+          "exactAreas": [
+            49.19,
+            49.21,
+            49.26,
+            49.29,
+            49.32
+          ]
+        },
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.96
+          ]
+        },
+        {
+          "id": "72",
+          "label": "72㎡급",
+          "lo": 72,
+          "hi": 73,
+          "exactAreas": [
+            72.52
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.1,
+            84.94,
+            84.95,
+            84.96,
+            84.97,
+            84.98,
+            84.99
+          ]
+        },
+        {
+          "id": "99",
+          "label": "99㎡급",
+          "lo": 99,
+          "hi": 100,
+          "exactAreas": [
+            99.06,
+            99.6
+          ]
+        },
+        {
+          "id": "107",
+          "label": "107㎡급",
+          "lo": 107,
+          "hi": 108,
+          "exactAreas": [
+            107.97
+          ]
+        },
+        {
+          "id": "108",
+          "label": "108㎡급",
+          "lo": 108,
+          "hi": 109,
+          "exactAreas": [
+            108.72
+          ]
+        },
+        {
+          "id": "109",
+          "label": "109㎡급",
+          "lo": 109,
+          "hi": 110,
+          "exactAreas": [
+            109.73,
+            109.87
+          ]
+        },
+        {
+          "id": "110",
+          "label": "110㎡급",
+          "lo": 110,
+          "hi": 111,
+          "exactAreas": [
+            110.1,
+            110.17,
+            110.44,
+            110.66
+          ]
+        },
+        {
+          "id": "126",
+          "label": "126㎡급",
+          "lo": 126,
+          "hi": 127,
+          "exactAreas": [
+            126.35
+          ]
+        },
+        {
+          "id": "130",
+          "label": "130㎡급",
+          "lo": 130,
+          "hi": 131,
+          "exactAreas": [
+            130.06
+          ]
+        },
+        {
+          "id": "150",
+          "label": "150㎡급",
+          "lo": 150,
+          "hi": 151,
+          "exactAreas": [
+            150.09,
+            150.21
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2018.12.28",
+        "총세대수": 9510,
+        "세대당주차대수비율": 1.32,
+        "용적률내용": 285,
+        "건폐율내용": 19,
+        "신주소": "서울특별시 송파구 송파대로 345"
+      },
+      "mapQuery": "서울특별시 송파구 송파대로 345",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/32148",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [
+        39.1,
+        39.12,
+        39.17,
+        39.86,
+        40.09,
+        49.19,
+        49.21,
+        49.26,
+        49.29,
+        49.32,
+        59.96,
+        72.52,
+        84.1,
+        84.94,
+        84.95,
+        84.96,
+        84.97,
+        84.98,
+        84.99,
+        99.06,
+        99.6,
+        107.97,
+        108.72,
+        109.73,
+        109.87,
+        110.1,
+        110.17,
+        110.44,
+        110.66,
+        126.35,
+        130.06,
+        150.09,
+        150.21
+      ],
+      "kbId": 32148,
+      "naverId": 111515,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/32148",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "c2e6ec348dfbe",
+      "code": "11710",
+      "n": "올림픽선수기자촌1단지",
+      "label": "올림픽선수기자촌",
+      "region": "방이",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "83",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "방이동",
+        "lots": [
+          "89"
+        ],
+        "sequences": [
+          "11710-102",
+          "11710-5714",
+          "11710-5715"
+        ]
+      },
+      "saleAliases": [
+        "올림픽선수기자촌2단지",
+        "올림픽선수기자촌3단지"
+      ],
+      "rightsAliases": [
+        "올림픽선수기자촌2단지",
+        "올림픽선수기자촌3단지"
+      ],
+      "officialNames": [
+        "올림픽선수기자촌1단지",
+        "올림픽선수기자촌2단지",
+        "올림픽선수기자촌3단지"
+      ],
+      "publicLots": [
+        "89"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "62",
+          "label": "62㎡급",
+          "lo": 62,
+          "hi": 63,
+          "exactAreas": [
+            62.19
+          ]
+        },
+        {
+          "id": "83",
+          "label": "83㎡급",
+          "lo": 83,
+          "hi": 84,
+          "exactAreas": [
+            83.06
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.58
+          ]
+        },
+        {
+          "id": "100",
+          "label": "100㎡급",
+          "lo": 100,
+          "hi": 101,
+          "exactAreas": [
+            100.31,
+            100.82
+          ]
+        },
+        {
+          "id": "121",
+          "label": "121㎡급",
+          "lo": 121,
+          "hi": 122,
+          "exactAreas": [
+            121.23
+          ]
+        },
+        {
+          "id": "126",
+          "label": "126㎡급",
+          "lo": 126,
+          "hi": 127,
+          "exactAreas": [
+            126.18
+          ]
+        },
+        {
+          "id": "131",
+          "label": "131㎡급",
+          "lo": 131,
+          "hi": 132,
+          "exactAreas": [
+            131.76
+          ]
+        },
+        {
+          "id": "135",
+          "label": "135㎡급",
+          "lo": 135,
+          "hi": 136,
+          "exactAreas": [
+            135.99
+          ]
+        },
+        {
+          "id": "148",
+          "label": "148㎡급",
+          "lo": 148,
+          "hi": 149,
+          "exactAreas": [
+            148.77
+          ]
+        },
+        {
+          "id": "163",
+          "label": "163㎡급",
+          "lo": 163,
+          "hi": 164,
+          "exactAreas": [
+            163.44
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "1988.06.14",
+        "총세대수": 5540,
+        "세대당주차대수비율": 1,
+        "용적률내용": 137,
+        "건폐율내용": 12,
+        "신주소": "서울특별시 송파구 양재대로 1218"
+      },
+      "mapQuery": "서울특별시 송파구 양재대로 1218",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/1940",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [],
+      "managementNote": "같은 지번의 국토부 신고명 올림픽선수기자촌1단지, 올림픽선수기자촌2단지, 올림픽선수기자촌3단지을 한 후보로 집계합니다.",
+      "kbId": 1940,
+      "naverId": 634,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/1940",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "ce59279329cf8",
+      "code": "11710",
+      "n": "올림픽훼밀리타운",
+      "label": "올림픽훼밀리타운",
+      "region": "문정",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "84",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "문정동",
+        "lots": [
+          "150"
+        ],
+        "sequences": [
+          "11710-89"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "올림픽훼밀리타운"
+      ],
+      "publicLots": [
+        "150"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.705,
+            84.751
+          ]
+        },
+        {
+          "id": "117",
+          "label": "117㎡급",
+          "lo": 117,
+          "hi": 118,
+          "exactAreas": [
+            117.585
+          ]
+        },
+        {
+          "id": "136",
+          "label": "136㎡급",
+          "lo": 136,
+          "hi": 137,
+          "exactAreas": [
+            136.325
+          ]
+        },
+        {
+          "id": "158",
+          "label": "158㎡급",
+          "lo": 158,
+          "hi": 159,
+          "exactAreas": [
+            158.705
+          ]
+        },
+        {
+          "id": "192",
+          "label": "192㎡급",
+          "lo": 192,
+          "hi": 193,
+          "exactAreas": [
+            192.235
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "1988.12.21",
+        "총세대수": 4494,
+        "세대당주차대수비율": 1,
+        "용적률내용": 194,
+        "건폐율내용": 0,
+        "신주소": "서울특별시 송파구 중대로 24"
+      },
+      "mapQuery": "서울특별시 송파구 중대로 24",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/1985",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [],
+      "kbId": 1985,
+      "naverId": 610,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/1985",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "c92b313145fde",
+      "code": "11650",
+      "n": "래미안원베일리",
+      "label": "래미안원베일리",
+      "region": "반포",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "반포동",
+        "lots": [
+          "1"
+        ],
+        "sequences": [
+          "11650-5126"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [
+        "래미안 원베일리"
+      ],
+      "officialNames": [
+        "래미안원베일리"
+      ],
+      "publicLots": [
+        "1"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.96
+          ]
+        },
+        {
+          "id": "74",
+          "label": "74㎡급",
+          "lo": 74,
+          "hi": 75,
+          "exactAreas": [
+            74.92
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.93,
+            84.95,
+            84.96,
+            84.97,
+            84.98
+          ]
+        },
+        {
+          "id": "101",
+          "label": "101㎡급",
+          "lo": 101,
+          "hi": 102,
+          "exactAreas": [
+            101.94,
+            101.96,
+            101.97,
+            101.99
+          ]
+        },
+        {
+          "id": "116",
+          "label": "116㎡급",
+          "lo": 116,
+          "hi": 117,
+          "exactAreas": [
+            116.93,
+            116.95,
+            116.97
+          ]
+        },
+        {
+          "id": "133",
+          "label": "133㎡급",
+          "lo": 133,
+          "hi": 134,
+          "exactAreas": [
+            133.91
+          ]
+        },
+        {
+          "id": "168",
+          "label": "168㎡급",
+          "lo": 168,
+          "hi": 169,
+          "exactAreas": [
+            168.87,
+            168.93
+          ]
+        },
+        {
+          "id": "175",
+          "label": "175㎡급",
+          "lo": 175,
+          "hi": 176,
+          "exactAreas": [
+            175.853
+          ]
+        },
+        {
+          "id": "200",
+          "label": "200㎡급",
+          "lo": 200,
+          "hi": 201,
+          "exactAreas": [
+            200.93
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2023.08.30",
+        "총세대수": 2990,
+        "세대당주차대수비율": 1.82,
+        "용적률내용": 299,
+        "건폐율내용": 19,
+        "신주소": "서울특별시 서초구 반포대로 333"
+      },
+      "mapQuery": "서울특별시 서초구 반포대로 333",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/381587",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [
+        59.96,
+        74.92,
+        84.93,
+        84.95,
+        84.96,
+        84.97,
+        84.98,
+        101.94,
+        101.96,
+        101.97,
+        101.99,
+        116.93,
+        116.95,
+        116.97,
+        133.91,
+        175.853,
+        200.93
+      ],
+      "kbId": 381587,
+      "naverId": 142155,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/381587",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "c5e9e594263ed",
+      "code": "11650",
+      "n": "반포자이",
+      "label": "반포자이",
+      "region": "반포",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "반포동",
+        "lots": [
+          "20-43"
+        ],
+        "sequences": [
+          "11650-3500"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [
+        "반포자이아파트"
+      ],
+      "officialNames": [
+        "반포자이"
+      ],
+      "publicLots": [
+        "20-43"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.98
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.943,
+            84.982,
+            84.984,
+            84.998
+          ]
+        },
+        {
+          "id": "116",
+          "label": "116㎡급",
+          "lo": 116,
+          "hi": 117,
+          "exactAreas": [
+            116.705
+          ]
+        },
+        {
+          "id": "132",
+          "label": "132㎡급",
+          "lo": 132,
+          "hi": 133,
+          "exactAreas": [
+            132.179,
+            132.439
+          ]
+        },
+        {
+          "id": "165",
+          "label": "165㎡급",
+          "lo": 165,
+          "hi": 166,
+          "exactAreas": [
+            165.052,
+            165.446
+          ]
+        },
+        {
+          "id": "194",
+          "label": "194㎡급",
+          "lo": 194,
+          "hi": 195,
+          "exactAreas": [
+            194.515
+          ]
+        },
+        {
+          "id": "216",
+          "label": "216㎡급",
+          "lo": 216,
+          "hi": 217,
+          "exactAreas": [
+            216.49
+          ]
+        },
+        {
+          "id": "244",
+          "label": "244㎡급",
+          "lo": 244,
+          "hi": 245,
+          "exactAreas": [
+            244.543,
+            244.628,
+            244.972
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2009.03.13",
+        "총세대수": 3410,
+        "세대당주차대수비율": 1.78,
+        "용적률내용": 270,
+        "건폐율내용": 13,
+        "신주소": "서울특별시 서초구 신반포로 270"
+      },
+      "mapQuery": "서울특별시 서초구 신반포로 270",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/15891",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [
+        59.98,
+        84.943,
+        84.982,
+        84.984,
+        84.998,
+        116.705,
+        132.179,
+        132.439,
+        165.052,
+        165.446,
+        194.515,
+        216.49,
+        244.543,
+        244.628,
+        244.972
+      ],
+      "kbId": 15891,
+      "naverId": 22853,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/15891",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "cf33cd7b45d0f",
+      "code": "11650",
+      "n": "아크로리버파크",
+      "label": "아크로리버파크",
+      "region": "반포",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "반포동",
+        "lots": [
+          "2-12"
+        ],
+        "sequences": [
+          "11650-4440"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [
+        "아크로리버 파크"
+      ],
+      "officialNames": [
+        "아크로리버파크"
+      ],
+      "publicLots": [
+        "2-12"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.9,
+            59.95,
+            59.97,
+            59.98
+          ]
+        },
+        {
+          "id": "78",
+          "label": "78㎡급",
+          "lo": 78,
+          "hi": 79,
+          "exactAreas": [
+            78.68
+          ]
+        },
+        {
+          "id": "79",
+          "label": "79㎡급",
+          "lo": 79,
+          "hi": 80,
+          "exactAreas": [
+            79.24,
+            79.2412
+          ]
+        },
+        {
+          "id": "80",
+          "label": "80㎡급",
+          "lo": 80,
+          "hi": 81,
+          "exactAreas": [
+            80.22,
+            80.25
+          ]
+        },
+        {
+          "id": "82",
+          "label": "82㎡급",
+          "lo": 82,
+          "hi": 83,
+          "exactAreas": [
+            82.0024
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.94,
+            84.95,
+            84.97,
+            84.98,
+            84.99
+          ]
+        },
+        {
+          "id": "94",
+          "label": "94㎡급",
+          "lo": 94,
+          "hi": 95,
+          "exactAreas": [
+            94.97
+          ]
+        },
+        {
+          "id": "112",
+          "label": "112㎡급",
+          "lo": 112,
+          "hi": 113,
+          "exactAreas": [
+            112.91,
+            112.93,
+            112.96,
+            112.97,
+            112.98,
+            112.99
+          ]
+        },
+        {
+          "id": "114",
+          "label": "114㎡급",
+          "lo": 114,
+          "hi": 115,
+          "exactAreas": [
+            114.0
+          ]
+        },
+        {
+          "id": "129",
+          "label": "129㎡급",
+          "lo": 129,
+          "hi": 130,
+          "exactAreas": [
+            129.92,
+            129.95,
+            129.96,
+            129.97
+          ]
+        },
+        {
+          "id": "154",
+          "label": "154㎡급",
+          "lo": 154,
+          "hi": 155,
+          "exactAreas": [
+            154.97
+          ]
+        },
+        {
+          "id": "164",
+          "label": "164㎡급",
+          "lo": 164,
+          "hi": 165,
+          "exactAreas": [
+            164.39
+          ]
+        },
+        {
+          "id": "168",
+          "label": "168㎡급",
+          "lo": 168,
+          "hi": 169,
+          "exactAreas": [
+            168.66,
+            168.96
+          ]
+        },
+        {
+          "id": "178",
+          "label": "178㎡급",
+          "lo": 178,
+          "hi": 179,
+          "exactAreas": [
+            178.94
+          ]
+        },
+        {
+          "id": "234",
+          "label": "234㎡급",
+          "lo": 234,
+          "hi": 235,
+          "exactAreas": [
+            234.8,
+            234.91
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2016.08.30",
+        "총세대수": 1612,
+        "세대당주차대수비율": 1.84,
+        "용적률내용": 299,
+        "건폐율내용": 19,
+        "신주소": "서울특별시 서초구 신반포로15길 19"
+      },
+      "mapQuery": "서울특별시 서초구 신반포로15길 19",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/28770",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [
+        59.9,
+        59.95,
+        59.97,
+        59.98,
+        78.68,
+        79.24,
+        79.2412,
+        80.22,
+        80.25,
+        82.0024,
+        84.94,
+        84.95,
+        84.97,
+        84.98,
+        84.99,
+        94.97,
+        112.91,
+        112.93,
+        112.96,
+        112.97,
+        112.98,
+        112.99,
+        114.0,
+        129.92,
+        129.95,
+        129.96,
+        129.97,
+        154.97,
+        164.39,
+        168.66,
+        168.96,
+        178.94,
+        234.91
+      ],
+      "kbId": 28770,
+      "naverId": 107613,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/28770",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "cf523d3343fad",
+      "code": "11650",
+      "n": "래미안퍼스티지",
+      "label": "래미안퍼스티지",
+      "region": "반포",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "반포동",
+        "lots": [
+          "18-1"
+        ],
+        "sequences": [
+          "11650-3559"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "래미안퍼스티지"
+      ],
+      "publicLots": [
+        "18-1"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "57",
+          "label": "57㎡급",
+          "lo": 57,
+          "hi": 58,
+          "exactAreas": [
+            57.36
+          ]
+        },
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.89,
+            59.96
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.76,
+            84.85,
+            84.93
+          ]
+        },
+        {
+          "id": "113",
+          "label": "113㎡급",
+          "lo": 113,
+          "hi": 114,
+          "exactAreas": [
+            113.14
+          ]
+        },
+        {
+          "id": "114",
+          "label": "114㎡급",
+          "lo": 114,
+          "hi": 115,
+          "exactAreas": [
+            114.0
+          ]
+        },
+        {
+          "id": "115",
+          "label": "115㎡급",
+          "lo": 115,
+          "hi": 116,
+          "exactAreas": [
+            115.65
+          ]
+        },
+        {
+          "id": "117",
+          "label": "117㎡급",
+          "lo": 117,
+          "hi": 118,
+          "exactAreas": [
+            117.12
+          ]
+        },
+        {
+          "id": "135",
+          "label": "135㎡급",
+          "lo": 135,
+          "hi": 136,
+          "exactAreas": [
+            135.92
+          ]
+        },
+        {
+          "id": "168",
+          "label": "168㎡급",
+          "lo": 168,
+          "hi": 169,
+          "exactAreas": [
+            168.65
+          ]
+        },
+        {
+          "id": "169",
+          "label": "169㎡급",
+          "lo": 169,
+          "hi": 170,
+          "exactAreas": [
+            169.31
+          ]
+        },
+        {
+          "id": "198",
+          "label": "198㎡급",
+          "lo": 198,
+          "hi": 199,
+          "exactAreas": [
+            198.04,
+            198.22
+          ]
+        },
+        {
+          "id": "222",
+          "label": "222㎡급",
+          "lo": 222,
+          "hi": 223,
+          "exactAreas": [
+            222.76
+          ]
+        },
+        {
+          "id": "413",
+          "label": "413㎡급",
+          "lo": 413,
+          "hi": 414,
+          "exactAreas": [
+            413.82
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2009.07.14",
+        "총세대수": 2444,
+        "세대당주차대수비율": 1.78,
+        "용적률내용": 269,
+        "건폐율내용": 12,
+        "신주소": "서울특별시 서초구 반포대로 275"
+      },
+      "mapQuery": "서울특별시 서초구 반포대로 275",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/21363",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [
+        57.36,
+        59.89,
+        59.96,
+        84.76,
+        84.85,
+        84.93,
+        113.14,
+        114.0,
+        115.65,
+        117.12,
+        135.92,
+        169.31,
+        198.04,
+        198.22,
+        222.76,
+        413.82
+      ],
+      "kbId": 21363,
+      "naverId": 23759,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/21363",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "c278346e8eb55",
+      "code": "11680",
+      "n": "개포자이프레지던스",
+      "label": "개포자이프레지던스",
+      "region": "개포",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "개포동",
+        "lots": [
+          "1284"
+        ],
+        "sequences": [
+          "11680-5235"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "개포자이프레지던스"
+      ],
+      "publicLots": [
+        "1284"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "45",
+          "label": "45㎡급",
+          "lo": 45,
+          "hi": 46,
+          "exactAreas": [
+            45.8769
+          ]
+        },
+        {
+          "id": "49",
+          "label": "49㎡급",
+          "lo": 49,
+          "hi": 50,
+          "exactAreas": [
+            49.9528
+          ]
+        },
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.9751
+          ]
+        },
+        {
+          "id": "78",
+          "label": "78㎡급",
+          "lo": 78,
+          "hi": 79,
+          "exactAreas": [
+            78.7747
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.5978
+          ]
+        },
+        {
+          "id": "102",
+          "label": "102㎡급",
+          "lo": 102,
+          "hi": 103,
+          "exactAreas": [
+            102.7636
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2023.02.28",
+        "총세대수": 3375,
+        "세대당주차대수비율": 1.78,
+        "용적률내용": 249,
+        "건폐율내용": 20,
+        "신주소": "서울특별시 강남구 삼성로 14"
+      },
+      "mapQuery": "서울특별시 강남구 삼성로 14",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/48042",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [],
+      "kbId": 48042,
+      "naverId": 128527,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/48042",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "c06374a9070a6",
+      "code": "11680",
+      "n": "래미안블레스티지",
+      "label": "래미안블레스티지",
+      "region": "개포",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "개포동",
+        "lots": [
+          "1280"
+        ],
+        "sequences": [
+          "11680-4800"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "래미안블레스티지"
+      ],
+      "publicLots": [
+        "1280"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "49",
+          "label": "49㎡급",
+          "lo": 49,
+          "hi": 50,
+          "exactAreas": [
+            49.909
+          ]
+        },
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.837,
+            59.888,
+            59.897,
+            59.967
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.94,
+            84.943,
+            84.95
+          ]
+        },
+        {
+          "id": "99",
+          "label": "99㎡급",
+          "lo": 99,
+          "hi": 100,
+          "exactAreas": [
+            99.967,
+            99.991
+          ]
+        },
+        {
+          "id": "113",
+          "label": "113㎡급",
+          "lo": 113,
+          "hi": 114,
+          "exactAreas": [
+            113.808,
+            113.96
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2019.02.26",
+        "총세대수": 1957,
+        "세대당주차대수비율": 1.61,
+        "용적률내용": 249,
+        "건폐율내용": 18,
+        "신주소": "서울특별시 강남구 선릉로 8"
+      },
+      "mapQuery": "서울특별시 강남구 선릉로 8",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/32909",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [],
+      "kbId": 32909,
+      "naverId": 112228,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/32909",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "ccfa96a46c229",
+      "code": "11680",
+      "n": "개포래미안포레스트",
+      "label": "개포래미안포레스트",
+      "region": "개포",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "개포동",
+        "lots": [
+          "1282"
+        ],
+        "sequences": [
+          "11680-4929"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "개포래미안포레스트"
+      ],
+      "publicLots": [
+        "1282"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "49",
+          "label": "49㎡급",
+          "lo": 49,
+          "hi": 50,
+          "exactAreas": [
+            49.92
+          ]
+        },
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.92,
+            59.96
+          ]
+        },
+        {
+          "id": "74",
+          "label": "74㎡급",
+          "lo": 74,
+          "hi": 75,
+          "exactAreas": [
+            74.66
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.83,
+            84.86
+          ]
+        },
+        {
+          "id": "96",
+          "label": "96㎡급",
+          "lo": 96,
+          "hi": 97,
+          "exactAreas": [
+            96.93
+          ]
+        },
+        {
+          "id": "102",
+          "label": "102㎡급",
+          "lo": 102,
+          "hi": 103,
+          "exactAreas": [
+            102.32
+          ]
+        },
+        {
+          "id": "112",
+          "label": "112㎡급",
+          "lo": 112,
+          "hi": 113,
+          "exactAreas": [
+            112.97
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2020.09.28",
+        "총세대수": 2296,
+        "세대당주차대수비율": 1.72,
+        "용적률내용": 249,
+        "건폐율내용": 21,
+        "신주소": "서울특별시 강남구 개포로 264"
+      },
+      "mapQuery": "서울특별시 강남구 개포로 264",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/39203",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [],
+      "kbId": 39203,
+      "naverId": 119219,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/39203",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "cdd38b3472556",
+      "code": "11740",
+      "n": "고덕그라시움",
+      "label": "고덕그라시움",
+      "region": "고덕",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "고덕동",
+        "lots": [
+          "693"
+        ],
+        "sequences": [
+          "11740-4628"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "고덕그라시움"
+      ],
+      "publicLots": [
+        "693"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.028,
+            59.052,
+            59.508,
+            59.785
+          ]
+        },
+        {
+          "id": "73",
+          "label": "73㎡급",
+          "lo": 73,
+          "hi": 74,
+          "exactAreas": [
+            73.566,
+            73.873
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.046,
+            84.24,
+            84.244,
+            84.3
+          ]
+        },
+        {
+          "id": "97",
+          "label": "97㎡급",
+          "lo": 97,
+          "hi": 98,
+          "exactAreas": [
+            97.784
+          ]
+        },
+        {
+          "id": "113",
+          "label": "113㎡급",
+          "lo": 113,
+          "hi": 114,
+          "exactAreas": [
+            113.192
+          ]
+        },
+        {
+          "id": "175",
+          "label": "175㎡급",
+          "lo": 175,
+          "hi": 176,
+          "exactAreas": [
+            175.299
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2019.09.27",
+        "총세대수": 4932,
+        "세대당주차대수비율": 1.45,
+        "용적률내용": 249,
+        "건폐율내용": 20,
+        "신주소": "서울특별시 강동구 고덕로 0"
+      },
+      "mapQuery": "서울특별시 강동구 고덕로 0",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/34391",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [],
+      "kbId": 34391,
+      "naverId": 113907,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/34391",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "cae5ab55ad43b",
+      "code": "11740",
+      "n": "고덕아르테온",
+      "label": "고덕아르테온",
+      "region": "고덕·상일",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "상일동",
+        "lots": [
+          "519"
+        ],
+        "sequences": [
+          "11740-4692"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "고덕아르테온"
+      ],
+      "publicLots": [
+        "519"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.83,
+            59.96,
+            59.98
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.93,
+            84.95,
+            84.97
+          ]
+        },
+        {
+          "id": "114",
+          "label": "114㎡급",
+          "lo": 114,
+          "hi": 115,
+          "exactAreas": [
+            114.86
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2020.02.26",
+        "총세대수": 4066,
+        "세대당주차대수비율": 1.57,
+        "용적률내용": 249,
+        "건폐율내용": 19,
+        "신주소": "서울특별시 강동구 고덕로 360"
+      },
+      "mapQuery": "서울특별시 강동구 고덕로 360",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/39634",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [],
+      "kbId": 39634,
+      "naverId": 119341,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/39634",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "c85ebd0c90085",
+      "code": "11440",
+      "n": "마포래미안푸르지오1단지",
+      "label": "마포래미안푸르지오",
+      "region": "아현",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "아현동",
+        "lots": [
+          "777"
+        ],
+        "sequences": [
+          "11440-5406",
+          "11440-5407",
+          "11440-5408",
+          "11440-5410"
+        ]
+      },
+      "saleAliases": [
+        "마포래미안푸르지오2단지",
+        "마포래미안푸르지오3단지",
+        "마포래미안푸르지오4단지"
+      ],
+      "rightsAliases": [
+        "마포래미안푸르지오2단지",
+        "마포래미안푸르지오3단지",
+        "마포래미안푸르지오4단지"
+      ],
+      "officialNames": [
+        "마포래미안푸르지오1단지",
+        "마포래미안푸르지오2단지",
+        "마포래미안푸르지오3단지",
+        "마포래미안푸르지오4단지"
+      ],
+      "publicLots": [
+        "777"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.9236,
+            59.9452,
+            59.9656,
+            59.9796
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.3884,
+            84.5978,
+            84.8919
+          ]
+        },
+        {
+          "id": "114",
+          "label": "114㎡급",
+          "lo": 114,
+          "hi": 115,
+          "exactAreas": [
+            114.588,
+            114.7267
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2014.09.26",
+        "총세대수": 3885,
+        "세대당주차대수비율": 1.17,
+        "용적률내용": 259,
+        "건폐율내용": 20,
+        "신주소": "서울특별시 마포구 마포대로 195"
+      },
+      "mapQuery": "서울특별시 마포구 마포대로 195",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/26415",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [],
+      "managementNote": "같은 지번의 국토부 신고명 마포래미안푸르지오1단지, 마포래미안푸르지오2단지, 마포래미안푸르지오3단지, 마포래미안푸르지오4단지을 한 후보로 집계합니다.",
+      "kbId": 26415,
+      "naverId": 104917,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/26415",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "c6bbce026a116",
+      "code": "11440",
+      "n": "마포프레스티지자이",
+      "label": "마포프레스티지자이",
+      "region": "염리",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "염리동",
+        "lots": [
+          "532"
+        ],
+        "sequences": [
+          "11440-5977"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "마포프레스티지자이"
+      ],
+      "publicLots": [
+        "532"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.7848,
+            59.8397,
+            59.8772,
+            59.8981,
+            59.9286
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.9422,
+            84.9654
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2021.12.30",
+        "총세대수": 1694,
+        "세대당주차대수비율": 1.18,
+        "용적률내용": 251,
+        "건폐율내용": 19,
+        "신주소": "서울특별시 마포구 대흥로24길 24"
+      },
+      "mapQuery": "서울특별시 마포구 대흥로24길 24",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/40986",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [],
+      "kbId": 40986,
+      "naverId": 121608,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/40986",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "cf03dae73ccc5",
+      "code": "11200",
+      "n": "센트라스",
+      "label": "센트라스",
+      "region": "왕십리",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "하왕십리동",
+        "lots": [
+          "1070"
+        ],
+        "sequences": [
+          "11200-3120"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [
+        "왕십리뉴타운3구역 센트라스1,2차"
+      ],
+      "officialNames": [
+        "센트라스"
+      ],
+      "publicLots": [
+        "1070"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "29",
+          "label": "29㎡급",
+          "lo": 29,
+          "hi": 30,
+          "exactAreas": [
+            29.16
+          ]
+        },
+        {
+          "id": "31",
+          "label": "31㎡급",
+          "lo": 31,
+          "hi": 32,
+          "exactAreas": [
+            31.01
+          ]
+        },
+        {
+          "id": "32",
+          "label": "32㎡급",
+          "lo": 32,
+          "hi": 33,
+          "exactAreas": [
+            32.53
+          ]
+        },
+        {
+          "id": "40",
+          "label": "40㎡급",
+          "lo": 40,
+          "hi": 41,
+          "exactAreas": [
+            40.94
+          ]
+        },
+        {
+          "id": "44",
+          "label": "44㎡급",
+          "lo": 44,
+          "hi": 45,
+          "exactAreas": [
+            44.52
+          ]
+        },
+        {
+          "id": "49",
+          "label": "49㎡급",
+          "lo": 49,
+          "hi": 50,
+          "exactAreas": [
+            49.15
+          ]
+        },
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.59,
+            59.66,
+            59.9,
+            59.93,
+            59.94,
+            59.95,
+            59.99
+          ]
+        },
+        {
+          "id": "83",
+          "label": "83㎡급",
+          "lo": 83,
+          "hi": 84,
+          "exactAreas": [
+            83.45
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.77,
+            84.89,
+            84.95,
+            84.96,
+            84.98,
+            84.99
+          ]
+        },
+        {
+          "id": "87",
+          "label": "87㎡급",
+          "lo": 87,
+          "hi": 88,
+          "exactAreas": [
+            87.66
+          ]
+        },
+        {
+          "id": "88",
+          "label": "88㎡급",
+          "lo": 88,
+          "hi": 89,
+          "exactAreas": [
+            88.7
+          ]
+        },
+        {
+          "id": "109",
+          "label": "109㎡급",
+          "lo": 109,
+          "hi": 110,
+          "exactAreas": [
+            109.97
+          ]
+        },
+        {
+          "id": "110",
+          "label": "110㎡급",
+          "lo": 110,
+          "hi": 111,
+          "exactAreas": [
+            110.25
+          ]
+        },
+        {
+          "id": "111",
+          "label": "111㎡급",
+          "lo": 111,
+          "hi": 112,
+          "exactAreas": [
+            111.04
+          ]
+        },
+        {
+          "id": "115",
+          "label": "115㎡급",
+          "lo": 115,
+          "hi": 116,
+          "exactAreas": [
+            115.99
+          ]
+        },
+        {
+          "id": "116",
+          "label": "116㎡급",
+          "lo": 116,
+          "hi": 117,
+          "exactAreas": [
+            116.2,
+            116.66
+          ]
+        },
+        {
+          "id": "149",
+          "label": "149㎡급",
+          "lo": 149,
+          "hi": 150,
+          "exactAreas": [
+            149.73
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2016.11.29",
+        "총세대수": 2529,
+        "세대당주차대수비율": 1.2,
+        "용적률내용": 312,
+        "건폐율내용": 39,
+        "신주소": "서울특별시 성동구 왕십리로 410"
+      },
+      "mapQuery": "서울특별시 성동구 왕십리로 410",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/30573",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [
+        29.16,
+        31.01,
+        32.53,
+        40.94,
+        44.52,
+        49.15,
+        59.59,
+        59.66,
+        59.9,
+        59.93,
+        59.94,
+        59.95,
+        59.99,
+        83.45,
+        84.77,
+        84.89,
+        84.95,
+        84.96,
+        84.98,
+        84.99,
+        87.66,
+        88.7,
+        109.97,
+        110.25,
+        111.04,
+        115.99,
+        116.2,
+        116.66,
+        149.73
+      ],
+      "kbId": 30573,
+      "naverId": 109910,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/30573",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "c4f001509fcf9",
+      "code": "11710",
+      "n": "주공아파트 5단지",
+      "label": "잠실주공5단지",
+      "region": "잠실",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "76",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "잠실동",
+        "lots": [
+          "27"
+        ],
+        "sequences": [
+          "11710-164"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "주공아파트 5단지"
+      ],
+      "publicLots": [
+        "27"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "76",
+          "label": "76㎡급",
+          "lo": 76,
+          "hi": 77,
+          "exactAreas": [
+            76.5
+          ]
+        },
+        {
+          "id": "81",
+          "label": "81㎡급",
+          "lo": 81,
+          "hi": 82,
+          "exactAreas": [
+            81.75
+          ]
+        },
+        {
+          "id": "82",
+          "label": "82㎡급",
+          "lo": 82,
+          "hi": 83,
+          "exactAreas": [
+            82.51,
+            82.61
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "1978.04.15",
+        "총세대수": 3930,
+        "세대당주차대수비율": 0.61,
+        "용적률내용": 138,
+        "건폐율내용": 0,
+        "신주소": "서울특별시 송파구 송파대로 567"
+      },
+      "mapQuery": "서울특별시 송파구 송파대로 567",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/2000",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [],
+      "kbId": 2000,
+      "naverId": 639,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/2000",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "ce51fefc972f3",
+      "code": "11710",
+      "n": "잠실 래미안아이파크",
+      "label": "잠실래미안아이파크",
+      "region": "신천",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "신천동"
+      },
+      "saleAliases": [],
+      "rightsAliases": [
+        "잠실래미안아이파크"
+      ],
+      "officialNames": [
+        "잠실 래미안아이파크",
+        "잠실래미안아이파크"
+      ],
+      "publicLots": [
+        "20-4"
+      ],
+      "identitySource": "rights",
+      "profiles": [
+        {
+          "id": "43",
+          "label": "43㎡급",
+          "lo": 43,
+          "hi": 44,
+          "exactAreas": [
+            43.73
+          ]
+        },
+        {
+          "id": "56",
+          "label": "56㎡급",
+          "lo": 56,
+          "hi": 57,
+          "exactAreas": [
+            56.0736
+          ]
+        },
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.46,
+            59.47
+          ]
+        },
+        {
+          "id": "74",
+          "label": "74㎡급",
+          "lo": 74,
+          "hi": 75,
+          "exactAreas": [
+            74.92,
+            74.96
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.88,
+            84.96,
+            84.99
+          ]
+        },
+        {
+          "id": "104",
+          "label": "104㎡급",
+          "lo": 104,
+          "hi": 105,
+          "exactAreas": [
+            104.24,
+            104.32
+          ]
+        },
+        {
+          "id": "118",
+          "label": "118㎡급",
+          "lo": 118,
+          "hi": 119,
+          "exactAreas": [
+            118.0,
+            118.91
+          ]
+        },
+        {
+          "id": "129",
+          "label": "129㎡급",
+          "lo": 129,
+          "hi": 130,
+          "exactAreas": [
+            129.96,
+            129.97
+          ]
+        },
+        {
+          "id": "157",
+          "label": "157㎡급",
+          "lo": 157,
+          "hi": 158,
+          "exactAreas": [
+            157.91,
+            157.92
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2025.12.01",
+        "총세대수": 2678,
+        "세대당주차대수비율": 1.82,
+        "용적률내용": 0,
+        "건폐율내용": 0,
+        "신주소": "서울특별시 송파구 올림픽로 393"
+      },
+      "mapQuery": "서울특별시 송파구 올림픽로 393",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/1306363",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [
+        43.73,
+        56.0736,
+        59.46,
+        59.47,
+        74.92,
+        74.96,
+        84.88,
+        84.96,
+        84.99,
+        104.24,
+        104.32,
+        118.0,
+        118.91,
+        129.96,
+        129.97,
+        157.91,
+        157.92
+      ],
+      "kbId": 1306363,
+      "naverId": 180737,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/1306363",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "cd010b784b556",
+      "code": "11710",
+      "n": "잠실 르엘",
+      "label": "잠실르엘",
+      "region": "신천",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "신천동"
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "잠실 르엘"
+      ],
+      "publicLots": [
+        "17-6"
+      ],
+      "identitySource": "rights",
+      "profiles": [
+        {
+          "id": "45",
+          "label": "45㎡급",
+          "lo": 45,
+          "hi": 46,
+          "exactAreas": [
+            45.967
+          ]
+        },
+        {
+          "id": "51",
+          "label": "51㎡급",
+          "lo": 51,
+          "hi": 52,
+          "exactAreas": [
+            51.9095
+          ]
+        },
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.8151,
+            59.8759
+          ]
+        },
+        {
+          "id": "74",
+          "label": "74㎡급",
+          "lo": 74,
+          "hi": 75,
+          "exactAreas": [
+            74.2804,
+            74.3753
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.8135,
+            84.8333,
+            84.8335,
+            84.876
+          ]
+        },
+        {
+          "id": "95",
+          "label": "95㎡급",
+          "lo": 95,
+          "hi": 96,
+          "exactAreas": [
+            95.0758
+          ]
+        },
+        {
+          "id": "106",
+          "label": "106㎡급",
+          "lo": 106,
+          "hi": 107,
+          "exactAreas": [
+            106.8233
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2026.01.01",
+        "총세대수": 1865,
+        "세대당주차대수비율": 1.52,
+        "용적률내용": 299,
+        "건폐율내용": 17,
+        "신주소": "서울특별시 송파구 올림픽로 333"
+      },
+      "mapQuery": "서울특별시 송파구 올림픽로 333",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/2103378",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [
+        45.967,
+        51.9095,
+        59.8151,
+        59.8759,
+        74.2804,
+        74.3753,
+        84.8135,
+        84.8333,
+        84.8335,
+        84.876,
+        95.0758,
+        106.8233
+      ],
+      "kbId": 2103378,
+      "naverId": 184857,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/2103378",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "cd3af31246419",
+      "code": "11200",
+      "n": "서울숲리버뷰자이",
+      "label": "서울숲리버뷰자이",
+      "region": "행당",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "행당동",
+        "lots": [
+          "380"
+        ],
+        "sequences": [
+          "11200-3173"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [
+        "서울 숲 리버뷰 자이"
+      ],
+      "officialNames": [
+        "서울숲리버뷰자이"
+      ],
+      "publicLots": [
+        "380"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.87,
+            59.97
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.0,
+            84.9,
+            84.95,
+            84.96,
+            84.98
+          ]
+        },
+        {
+          "id": "108",
+          "label": "108㎡급",
+          "lo": 108,
+          "hi": 109,
+          "exactAreas": [
+            108.82,
+            108.93
+          ]
+        },
+        {
+          "id": "109",
+          "label": "109㎡급",
+          "lo": 109,
+          "hi": 110,
+          "exactAreas": [
+            109.1106
+          ]
+        },
+        {
+          "id": "128",
+          "label": "128㎡급",
+          "lo": 128,
+          "hi": 129,
+          "exactAreas": [
+            128.52
+          ]
+        },
+        {
+          "id": "130",
+          "label": "130㎡급",
+          "lo": 130,
+          "hi": 131,
+          "exactAreas": [
+            130.69
+          ]
+        },
+        {
+          "id": "169",
+          "label": "169㎡급",
+          "lo": 169,
+          "hi": 170,
+          "exactAreas": [
+            169.144
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2018.06.22",
+        "총세대수": 1034,
+        "세대당주차대수비율": 1.31,
+        "용적률내용": 280,
+        "건폐율내용": 19,
+        "신주소": "서울특별시 성동구 고산자로2길 65"
+      },
+      "mapQuery": "서울특별시 성동구 고산자로2길 65",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/31867",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [
+        59.87,
+        59.97,
+        84.0,
+        84.9,
+        84.95,
+        84.96,
+        84.98,
+        108.82,
+        108.93,
+        109.1106,
+        128.52,
+        130.69,
+        169.144
+      ],
+      "kbId": 31867,
+      "naverId": 111258,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/31867",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "c6264600795f6",
+      "code": "11200",
+      "n": "라체르보 푸르지오 써밋",
+      "label": "라체르보푸르지오써밋",
+      "region": "행당",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "행당동"
+      },
+      "saleAliases": [],
+      "rightsAliases": [
+        "라체르보푸르지오써밋"
+      ],
+      "officialNames": [
+        "라체르보 푸르지오 써밋",
+        "라체르보푸르지오써밋"
+      ],
+      "publicLots": [
+        "128",
+        "128-1"
+      ],
+      "identitySource": "rights",
+      "profiles": [
+        {
+          "id": "45",
+          "label": "45㎡급",
+          "lo": 45,
+          "hi": 46,
+          "exactAreas": [
+            45.7233
+          ]
+        },
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.7267,
+            59.766,
+            59.9398
+          ]
+        },
+        {
+          "id": "65",
+          "label": "65㎡급",
+          "lo": 65,
+          "hi": 66,
+          "exactAreas": [
+            65.9129
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.7769,
+            84.8852
+          ]
+        }
+      ],
+      "fields": {
+        "신주소": "서울특별시 성동구 행당동 128"
+      },
+      "mapQuery": "서울특별시 성동구 행당동 128",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [
+        45.7233,
+        59.7267,
+        59.766,
+        59.9398,
+        65.9129,
+        84.7769,
+        84.8852
+      ]
+    },
+    {
+      "id": "cef44b08ec602",
+      "code": "11200",
+      "n": "서울숲더샵",
+      "label": "서울숲더샵",
+      "region": "행당",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "84",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "행당동",
+        "lots": [
+          "377"
+        ],
+        "sequences": [
+          "11200-3031"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "서울숲더샵"
+      ],
+      "publicLots": [
+        "377"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "60",
+          "label": "60㎡급",
+          "lo": 60,
+          "hi": 61,
+          "exactAreas": [
+            60.75
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.06,
+            84.18
+          ]
+        },
+        {
+          "id": "92",
+          "label": "92㎡급",
+          "lo": 92,
+          "hi": 93,
+          "exactAreas": [
+            92.08,
+            92.24
+          ]
+        },
+        {
+          "id": "101",
+          "label": "101㎡급",
+          "lo": 101,
+          "hi": 102,
+          "exactAreas": [
+            101.45
+          ]
+        },
+        {
+          "id": "114",
+          "label": "114㎡급",
+          "lo": 114,
+          "hi": 115,
+          "exactAreas": [
+            114.4,
+            114.55
+          ]
+        },
+        {
+          "id": "150",
+          "label": "150㎡급",
+          "lo": 150,
+          "hi": 151,
+          "exactAreas": [
+            150.2
+          ]
+        },
+        {
+          "id": "175",
+          "label": "175㎡급",
+          "lo": 175,
+          "hi": 176,
+          "exactAreas": [
+            175.84
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2014.09.16",
+        "총세대수": 495,
+        "세대당주차대수비율": 1.89,
+        "용적률내용": 392,
+        "건폐율내용": 34,
+        "신주소": "서울특별시 성동구 왕십리로 241"
+      },
+      "mapQuery": "서울특별시 성동구 왕십리로 241",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/24965",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [
+        60.75,
+        84.06,
+        84.18,
+        92.08,
+        92.24,
+        101.45,
+        114.4,
+        114.55,
+        150.2,
+        175.84
+      ],
+      "kbId": 24965,
+      "naverId": 103112,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/24965",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "c3a457bae4494",
+      "code": "11590",
+      "n": "아크로리버하임",
+      "label": "아크로리버하임",
+      "region": "흑석",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "흑석동",
+        "lots": [
+          "341"
+        ],
+        "sequences": [
+          "11590-4876"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "아크로리버하임"
+      ],
+      "publicLots": [
+        "341"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.9154
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.7536,
+            84.9184
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2019.12.24",
+        "총세대수": 1073,
+        "세대당주차대수비율": 1.22,
+        "용적률내용": 205,
+        "건폐율내용": 30,
+        "신주소": "서울특별시 동작구 현충로 52"
+      },
+      "mapQuery": "서울특별시 동작구 현충로 52",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/33803",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [],
+      "kbId": 33803,
+      "naverId": 113292,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/33803",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "ce9506ccce4ca",
+      "code": "11110",
+      "n": "경희궁자이(2단지)",
+      "label": "경희궁자이 2단지",
+      "region": "교남",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "홍파동",
+        "lots": [
+          "199"
+        ],
+        "sequences": [
+          "11110-2445"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "경희궁자이(2단지)"
+      ],
+      "publicLots": [
+        "199"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.8547
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.614,
+            84.8359,
+            84.9071,
+            84.9443
+          ]
+        },
+        {
+          "id": "138",
+          "label": "138㎡급",
+          "lo": 138,
+          "hi": 139,
+          "exactAreas": [
+            138.6533
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "2017.02.24",
+        "총세대수": 1148,
+        "세대당주차대수비율": 1.21,
+        "용적률내용": 252,
+        "건폐율내용": 24,
+        "신주소": "서울특별시 종로구 홍파동 199"
+      },
+      "mapQuery": "서울특별시 종로구 홍파동 199",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/36262",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [],
+      "kbId": 36262
+    },
+    {
+      "id": "c3a67a7d0836a",
+      "code": "11680",
+      "n": "한보미도맨션1",
+      "label": "한보미도맨션",
+      "region": "대치",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "84",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "대치동",
+        "lots": [
+          "511"
+        ],
+        "sequences": [
+          "11680-222",
+          "11680-481"
+        ]
+      },
+      "saleAliases": [
+        "한보미도맨션2"
+      ],
+      "rightsAliases": [
+        "한보미도맨션2"
+      ],
+      "officialNames": [
+        "한보미도맨션1",
+        "한보미도맨션2"
+      ],
+      "publicLots": [
+        "511"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.48,
+            84.96
+          ]
+        },
+        {
+          "id": "115",
+          "label": "115㎡급",
+          "lo": 115,
+          "hi": 116,
+          "exactAreas": [
+            115.05
+          ]
+        },
+        {
+          "id": "126",
+          "label": "126㎡급",
+          "lo": 126,
+          "hi": 127,
+          "exactAreas": [
+            126.33
+          ]
+        },
+        {
+          "id": "128",
+          "label": "128㎡급",
+          "lo": 128,
+          "hi": 129,
+          "exactAreas": [
+            128.01
+          ]
+        },
+        {
+          "id": "159",
+          "label": "159㎡급",
+          "lo": 159,
+          "hi": 160,
+          "exactAreas": [
+            159.15
+          ]
+        },
+        {
+          "id": "191",
+          "label": "191㎡급",
+          "lo": 191,
+          "hi": 192,
+          "exactAreas": [
+            191.07
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "1983.11.28",
+        "총세대수": 2436,
+        "세대당주차대수비율": 1.19,
+        "용적률내용": 179,
+        "건폐율내용": 15,
+        "신주소": "서울특별시 강남구 삼성로 150"
+      },
+      "mapQuery": "서울특별시 강남구 삼성로 150",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/345179",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [],
+      "managementNote": "같은 지번의 국토부 신고명 한보미도맨션1, 한보미도맨션2을 한 후보로 집계합니다.",
+      "kbId": 345179,
+      "naverId": 105,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/345179",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "caec22db4ef6d",
+      "code": "11470",
+      "n": "목동신시가지7",
+      "label": "목동신시가지7단지",
+      "region": "목동",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "53",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "목동",
+        "lots": [
+          "925"
+        ],
+        "sequences": [
+          "11470-23"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "목동신시가지7"
+      ],
+      "publicLots": [
+        "925"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "53",
+          "label": "53㎡급",
+          "lo": 53,
+          "hi": 54,
+          "exactAreas": [
+            53.88
+          ]
+        },
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.39
+          ]
+        },
+        {
+          "id": "64",
+          "label": "64㎡급",
+          "lo": 64,
+          "hi": 65,
+          "exactAreas": [
+            64.4
+          ]
+        },
+        {
+          "id": "66",
+          "label": "66㎡급",
+          "lo": 66,
+          "hi": 67,
+          "exactAreas": [
+            66.6
+          ]
+        },
+        {
+          "id": "74",
+          "label": "74㎡급",
+          "lo": 74,
+          "hi": 75,
+          "exactAreas": [
+            74.12
+          ]
+        },
+        {
+          "id": "89",
+          "label": "89㎡급",
+          "lo": 89,
+          "hi": 90,
+          "exactAreas": [
+            89.05
+          ]
+        },
+        {
+          "id": "101",
+          "label": "101㎡급",
+          "lo": 101,
+          "hi": 102,
+          "exactAreas": [
+            101.2
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "1986.10.06",
+        "총세대수": 2550,
+        "세대당주차대수비율": 1.14,
+        "용적률내용": 125,
+        "건폐율내용": 11,
+        "신주소": "서울특별시 양천구 목동로 212"
+      },
+      "mapQuery": "서울특별시 양천구 목동로 212",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/338097",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [],
+      "kbId": 338097,
+      "naverId": 659,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/338097",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "c55644e4ea2b6",
+      "code": "11560",
+      "n": "시범",
+      "label": "시범아파트",
+      "region": "여의도",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "60",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "여의도동",
+        "lots": [
+          "50"
+        ],
+        "sequences": [
+          "11560-20"
+        ]
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "시범"
+      ],
+      "publicLots": [
+        "50"
+      ],
+      "identitySource": "sale",
+      "profiles": [
+        {
+          "id": "60",
+          "label": "60㎡급",
+          "lo": 60,
+          "hi": 61,
+          "exactAreas": [
+            60.96
+          ]
+        },
+        {
+          "id": "79",
+          "label": "79㎡급",
+          "lo": 79,
+          "hi": 80,
+          "exactAreas": [
+            79.24
+          ]
+        },
+        {
+          "id": "118",
+          "label": "118㎡급",
+          "lo": 118,
+          "hi": 119,
+          "exactAreas": [
+            118.12
+          ]
+        },
+        {
+          "id": "156",
+          "label": "156㎡급",
+          "lo": 156,
+          "hi": 157,
+          "exactAreas": [
+            156.99
+          ]
+        }
+      ],
+      "fields": {
+        "준공년월일": "1971.12.21",
+        "총세대수": 1584,
+        "세대당주차대수비율": 0,
+        "용적률내용": 0,
+        "건폐율내용": 0,
+        "신주소": "서울특별시 영등포구 63로 45"
+      },
+      "mapQuery": "서울특별시 영등포구 63로 45",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "title": "KB 공개 단지와 주택형",
+          "url": "https://kbland.kr/se/c/2171",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [],
+      "kbId": 2171,
+      "naverId": 749,
+      "naverLinkSource": {
+        "label": "KB 공개 주택형의 네이버 단지 코드",
+        "url": "https://kbland.kr/se/c/2171",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "c1d3ca21a79ef",
+      "code": "11650",
+      "n": "디에이치 방배",
+      "label": "디에이치방배",
+      "region": "방배",
+      "role": "goal",
+      "tier": "extended",
+      "status": "watch",
+      "focus": "59",
+      "landmark": true,
+      "saleHistoryStart": "2020-01",
+      "saleIdentity": {
+        "dong": "방배동"
+      },
+      "saleAliases": [],
+      "rightsAliases": [],
+      "officialNames": [
+        "디에이치 방배"
+      ],
+      "publicLots": [
+        "946-8"
+      ],
+      "identitySource": "rights",
+      "profiles": [
+        {
+          "id": "59",
+          "label": "59㎡급",
+          "lo": 59,
+          "hi": 60,
+          "exactAreas": [
+            59.86
+          ]
+        },
+        {
+          "id": "84",
+          "label": "84㎡급",
+          "lo": 84,
+          "hi": 85,
+          "exactAreas": [
+            84.98
+          ]
+        },
+        {
+          "id": "101",
+          "label": "101㎡급",
+          "lo": 101,
+          "hi": 102,
+          "exactAreas": [
+            101.9
+          ]
+        },
+        {
+          "id": "143",
+          "label": "143㎡급",
+          "lo": 143,
+          "hi": 144,
+          "exactAreas": [
+            143.3
+          ]
+        }
+      ],
+      "fields": {
+        "신주소": "서울특별시 서초구 방배동 946-8"
+      },
+      "mapQuery": "서울특별시 서초구 방배동 946-8",
+      "officialSources": [
+        {
+          "title": "국토부 단지명·지번·면적 확인 실행",
+          "url": "https://github.com/YHCha/my-budongsan-app/actions/runs/47268353686",
+          "checkedAt": "2026-12-04"
+        }
+      ],
+      "typeVerification": "국토부 일반 매매·분양입주권 신고 자료에서 관측한 면적을 거래 유형과 구분해 연결",
+      "rightsEvidenceAreas": [
+        59.86,
+        84.98,
+        101.9,
+        143.3
+      ]
     }
   ],
   "groups": [

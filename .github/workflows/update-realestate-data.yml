@@ -13,6 +13,7 @@ on:
       - 'tests/test_site_transactions.py'
       - 'scripts/build_analysis_feed.py'
       - 'tests/test_analysis_feed.py'
+      - 'tests/test_landmarks.py'
       - 'site-data/candidate-catalog.json'
       - 'site-data/seed-market.json.gz'
       - 'site-data/seed-transactions.csv.gz'
@@ -35,10 +36,6 @@ jobs:
           python-version: '3.12'
       - name: Verify full-month replacement and cancellations
         run: python -m unittest discover -s tests -v
-      - name: Collect recent months and pending targeted history
-        env:
-          MOLIT_SERVICE_KEY: ${{ secrets.MOLIT_SERVICE_KEY }}
-        run: python scripts/update_site_transactions.py
       - name: Load verified historical archive
         uses: actions/checkout@v4
         with:
@@ -46,6 +43,10 @@ jobs:
           path: archive-source
           fetch-depth: 1
           persist-credentials: false
+      - name: Collect recent months and pending targeted history
+        env:
+          MOLIT_SERVICE_KEY: ${{ secrets.MOLIT_SERVICE_KEY }}
+        run: python scripts/update_site_transactions.py --archive-manifest archive-source/archive/manifest.json
       - name: Build compatible expanded analysis feed
         run: python scripts/build_analysis_feed.py --archive-dir archive-source/archive --archive-commit "$(git -C archive-source rev-parse HEAD)"
       - name: Commit only a fully validated successful collection

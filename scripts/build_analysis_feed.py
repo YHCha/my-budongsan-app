@@ -10,7 +10,7 @@ import os
 from pathlib import Path
 
 import archive_transactions as archive
-from update_site_transactions import COLS, CollectionError, KST, cancelled, norm, normalize, load_previous, include_aliases, source_name
+from update_site_transactions import COLS, CollectionError, KST, cancelled, norm, normalize, load_previous, include_aliases, source_name, sale_identity_matches, observed_profiles
 
 ROOT = Path(__file__).resolve().parents[1]
 MAX_FEED = 20 * 1024 * 1024
@@ -23,6 +23,7 @@ def build(directory, data_dir, archive_commit=''):
     canonical = dict(targets)
     include_aliases(targets, catalog['candidates'])
     history = {(c['region'], c['month'], c['name']) for c in meta.get('targetHistoryCoverage', [])}
+    identities = {(c['code'], c['n']): c['saleIdentity'] for c in catalog['candidates'] if c.get('saleIdentity')}
     coverage = {(c['region'], c['month']) for c in meta.get('automaticCoverage', [])}
     refreshed = {(t['code'], norm(t['n'])) for t in meta.get('trackedTargets', [])}
     if not refreshed:  # Older feed: infer only observed names, never assume new targets were refreshed.
@@ -39,6 +40,8 @@ def build(directory, data_dir, archive_commit=''):
             name = targets.get(target)
             if ((code, norm(name)) in refreshed and (code, month) in coverage) or (code, month, name) in history:
                 continue
+            if not sale_identity_matches(item, identities.get((code, name))):
+                continue
             row = normalize(item, code, month, targets, entry['checkedAt'][:10])
             if row and row['거래일'] <= cutoff:
                 row['출처'] = '국토부 상세 API 아카이브 · 확인 '+entry['checkedAt'][:10]+source_name(row,item)
@@ -49,6 +52,14 @@ def build(directory, data_dir, archive_commit=''):
                      or (r['지역코드'], r['거래일'][:7].replace('-',''), r['단지명']) in history)
                 and (r['지역코드'], norm(r['단지명'])) in refreshed)
     rows.sort(key=lambda r:(r['거래일'], r['지역코드'], r['단지명'], float(r['전용면적']), int(r['거래금액(만원)'])))
+    observed = {}
+    for row in rows:
+        key = (row['지역코드'], row['단지명'])
+        observed.setdefault(key, set()).add(float(row['전용면적']))
+    for candidate in catalog['candidates']:
+        if candidate.get('landmark'):
+            areas = observed.get((candidate['code'], candidate['n']), ())
+            candidate['profiles'] = observed_profiles(candidate['profiles'], areas)
     stream = io.StringIO(newline='')
     writer = csv.DictWriter(stream, fieldnames=COLS, lineterminator='\n')
     writer.writeheader(); writer.writerows(rows)

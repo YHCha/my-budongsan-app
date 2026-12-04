@@ -78,6 +78,48 @@ def months(start, cutoff):
         yield current.strftime('%Y%m')
         current = date(current.year + current.month // 12, current.month % 12 + 1, 1)
 
+def sale_identity_matches(item, identity):
+    if not identity:
+        return True
+    if norm(item.get('umdNm')) != norm(identity['dong']):
+        return False
+    lots = identity.get('lots', ())
+    sequences = identity.get('sequences', ())
+    if not lots and not sequences:
+        return True
+    lot = clean(item.get('jibun')).replace(' ', '')
+    return lot in lots or clean(item.get('aptSeq')) in sequences
+
+def historical_jobs(candidates, cutoff, refresh_start, verified, archived):
+    result = {}
+    recent_start = refresh_start.replace('-', '')
+    for c in candidates:
+        start = c.get('saleHistoryStart')
+        if not start:
+            continue
+        code, name = c['code'], c['n']
+        for month in months(start, cutoff):
+            if month >= recent_start:
+                break
+            if (code, month, name) in verified or (c.get('landmark') and f'{code}/{month}' in archived):
+                continue
+            result.setdefault((code, month), set()).add(name)
+    return result
+
+def observed_profiles(profiles, areas):
+    result = [{**profile, 'exactAreas': list(profile['exactAreas'])} for profile in profiles]
+    for area in sorted(set(areas)):
+        profile = next((p for p in result if p['lo'] <= area < p['hi']), None)
+        if profile is None:
+            band = int(area)
+            profile = {'id': str(band), 'label': f'{band}㎡급', 'lo': band, 'hi': band + 1, 'exactAreas': []}
+            result.append(profile)
+        if area not in profile['exactAreas']:
+            profile['exactAreas'].append(area)
+    for profile in result:
+        profile['exactAreas'].sort()
+    return sorted(result, key=lambda p: p['lo'])
+
 def fetch_page(key, code, month, page, per_page=5000):
     query = urlencode({'serviceKey': unquote(key), 'LAWD_CD': code, 'DEAL_YMD': month,
                        'pageNo': page, 'numOfRows': per_page})
@@ -203,6 +245,7 @@ def load_previous(directory):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--refresh-start', default='2025-01')
+    parser.add_argument('--archive-manifest', type=Path)
     parser.add_argument('--data-dir', type=Path, default=ROOT/'site-data')
     options = parser.parse_args()
     key = os.environ.get('MOLIT_SERVICE_KEY', '').strip()
@@ -220,15 +263,15 @@ def main():
     include_aliases(targets, candidates)
     verified_history = {(entry['region'], entry['month'], entry['name']): entry
                         for entry in seed.get('targetHistoryCoverage', [])}
-    historical = {}
+    archived = set()
+    if options.archive_manifest:
+        archive_meta = json.loads(options.archive_manifest.read_text(encoding='utf-8'))
+        archived = set(archive_meta['partitions'])
+    historical = historical_jobs(candidates, cutoff, options.refresh_start, verified_history, archived)
+    identities = {(c['code'], c['n']): c['saleIdentity'] for c in candidates if c.get('saleIdentity')}
     for candidate in candidates:
-        if not candidate.get('saleHistoryStart'):
-            continue
-        code, name = candidate['code'], candidate['n']
-        extra_ranges.pop((code, norm(name)), None)
-        for month in months(candidate['saleHistoryStart'], cutoff):
-            if month < options.refresh_start.replace('-', '') and (code, month, name) not in verified_history:
-                historical.setdefault((code, month), set()).add(name)
+        if candidate.get('saleHistoryStart'):
+            extra_ranges.pop((candidate['code'], norm(candidate['n'])), None)
     recent = [(code, month) for code in sorted({code for code, _ in canonical})
               for month in months(options.refresh_start, cutoff)]
     jobs = recent + sorted(historical)
@@ -236,7 +279,8 @@ def main():
     def collect(job):
         code, month = job
         items = fetch_month(key, code, month)
-        normalized = [normalize(item,code,month,targets,today.isoformat()) for item in items]
+        normalized = [normalize(item,code,month,targets,today.isoformat()) for item in items
+                      if sale_identity_matches(item, identities.get((code, targets.get((code, norm(item.get('aptNm')))))))]
         normalized = [r for r in normalized if r and r['거래일'] <= cutoff.isoformat()]
         normalized = [r for r in normalized
                       if (r['지역코드'], norm(r['단지명'])) not in extra_ranges
