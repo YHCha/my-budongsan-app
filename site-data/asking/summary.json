@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:30:11.519081+09:00",
+  "generatedAt": "2026-12-04T18:36:26.009474+09:00",
   "schemaVersion": 1,
   "targets": {
     "3ec00bc7e1b2": {
@@ -967,7 +967,7 @@
             "stopReason": "found",
             "unknownCount": 23
           },
-          "observedAt": "2026-12-04T18:25:33.828792+09:00",
+          "observedAt": "2026-12-04T18:32:10.774137+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -1052,7 +1052,7 @@
             "stopReason": "found",
             "unknownCount": 23
           },
-          "observedAt": "2026-12-04T18:25:33.828792+09:00",
+          "observedAt": "2026-12-04T18:32:10.774137+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
@@ -1139,7 +1139,7 @@
             "stopReason": "found",
             "unknownCount": 16
           },
-          "observedAt": "2026-12-04T18:25:33.828792+09:00",
+          "observedAt": "2026-12-04T18:32:10.774137+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         },
@@ -1224,7 +1224,7 @@
             "stopReason": "found",
             "unknownCount": 16
           },
-          "observedAt": "2026-12-04T18:25:33.828792+09:00",
+          "observedAt": "2026-12-04T18:32:10.774137+09:00",
           "status": "ok",
           "verifiedListingCount": 10
         }
