@@ -10,7 +10,7 @@ import os
 from pathlib import Path
 
 import archive_transactions as archive
-from update_site_transactions import COLS, CollectionError, KST, cancelled, norm, normalize, load_previous
+from update_site_transactions import COLS, CollectionError, KST, cancelled, norm, normalize, load_previous, include_aliases, source_name
 
 ROOT = Path(__file__).resolve().parents[1]
 MAX_FEED = 20 * 1024 * 1024
@@ -20,28 +20,33 @@ def build(directory, data_dir, archive_commit=''):
     catalog = json.loads((data_dir/'candidate-catalog.json').read_text(encoding='utf-8'))
     meta, current = load_previous(data_dir)
     targets = {(c['code'], norm(c['n'])): c['n'] for c in catalog['candidates'] if c.get('n') and c.get('code')}
+    canonical = dict(targets)
+    include_aliases(targets, catalog['candidates'])
+    history = {(c['region'], c['month'], c['name']) for c in meta.get('targetHistoryCoverage', [])}
     coverage = {(c['region'], c['month']) for c in meta.get('automaticCoverage', [])}
     refreshed = {(t['code'], norm(t['n'])) for t in meta.get('trackedTargets', [])}
     if not refreshed:  # Older feed: infer only observed names, never assume new targets were refreshed.
         refreshed = {(r['지역코드'], norm(r['단지명'])) for r in current}
     cutoff = meta['contractCutoff']
     rows = [r for r in current if r['거래일'] < archive.START+'-01'
-            and (r['지역코드'], norm(r['단지명'])) in targets]
+            and (r['지역코드'], norm(r['단지명'])) in canonical]
     # Each archived partition replaces the historical month multiset; no deduplication.
     for key, entry in sorted(manifest['partitions'].items()):
         code, month = key.split('/')
         payload = json.loads(gzip.decompress((directory/(key+'.json.gz')).read_bytes()))
         for item in payload['records']:
             target = (code, norm(item.get('aptNm')))
-            if target in refreshed and (code, month) in coverage:
+            name = targets.get(target)
+            if ((code, norm(name)) in refreshed and (code, month) in coverage) or (code, month, name) in history:
                 continue
             row = normalize(item, code, month, targets, entry['checkedAt'][:10])
             if row and row['거래일'] <= cutoff:
-                row['출처'] = '국토부 상세 API 아카이브 · 확인 '+entry['checkedAt'][:10]
+                row['출처'] = '국토부 상세 API 아카이브 · 확인 '+entry['checkedAt'][:10]+source_name(row,item)
                 rows.append(row)
     rows.extend(r for r in current if r['거래일'] >= archive.START+'-01'
-                and (r['지역코드'], norm(r['단지명'])) in targets
-                and (r['지역코드'], r['거래일'][:7].replace('-','')) in coverage
+                and (r['지역코드'], norm(r['단지명'])) in canonical
+                and ((r['지역코드'], r['거래일'][:7].replace('-','')) in coverage
+                     or (r['지역코드'], r['거래일'][:7].replace('-',''), r['단지명']) in history)
                 and (r['지역코드'], norm(r['단지명'])) in refreshed)
     rows.sort(key=lambda r:(r['거래일'], r['지역코드'], r['단지명'], float(r['전용면적']), int(r['거래금액(만원)'])))
     stream = io.StringIO(newline='')
