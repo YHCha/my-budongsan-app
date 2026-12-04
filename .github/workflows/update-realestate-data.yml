@@ -1,61 +1,60 @@
-name: Update MOLIT Apartment Data
-
+name: Verify landmark transaction identities
 on:
   workflow_dispatch:
-  schedule:
-    # Every day at 07:17 Asia/Seoul (22:17 UTC the previous day).
-    - cron: '17 22 * * *'
   push:
-    branches: [main]
-    paths:
-      - '.github/workflows/update-realestate-data.yml'
-      - 'scripts/update_site_transactions.py'
-      - 'tests/test_site_transactions.py'
-      - 'scripts/build_analysis_feed.py'
-      - 'tests/test_analysis_feed.py'
-      - 'site-data/candidate-catalog.json'
-      - 'site-data/seed-market.json.gz'
-      - 'site-data/seed-transactions.csv.gz'
-
+    branches: ['codex/landmark-identity-v1']
+    paths: ['.github/workflows/update-realestate-data.yml']
 permissions:
-  contents: write
-
-concurrency:
-  group: molit-site-transactions
-  cancel-in-progress: false
-
+  contents: read
 jobs:
-  update-data:
+  identities:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
-      - name: Verify full-month replacement and cancellations
-        run: python -m unittest discover -s tests -v
-      - name: Collect recent months and pending targeted history
+          persist-credentials: false
+      - name: Read official sales and rights evidence
         env:
           MOLIT_SERVICE_KEY: ${{ secrets.MOLIT_SERVICE_KEY }}
-        run: python scripts/update_site_transactions.py
-      - name: Load verified historical archive
-        uses: actions/checkout@v4
-        with:
-          ref: transaction-archive
-          path: archive-source
-          fetch-depth: 1
-          persist-credentials: false
-      - name: Build compatible expanded analysis feed
-        run: python scripts/build_analysis_feed.py --archive-dir archive-source/archive --archive-commit "$(git -C archive-source rev-parse HEAD)"
-      - name: Commit only a fully validated successful collection
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site-data/latest.json site-data/analysis.json
-          if git diff --cached --quiet; then
-            echo 'No data changes.'
-          else
-            git commit -m 'Update validated Site transaction bundle'
-            git push
-          fi
+          python3 - <<'PY'
+          import json, os, sys
+          from collections import Counter, defaultdict
+          from concurrent.futures import ThreadPoolExecutor
+          from urllib.parse import urlencode, unquote
+          from urllib.request import urlopen
+          from xml.etree import ElementTree as ET
+          sys.path.insert(0,'scripts')
+          from update_site_transactions import fetch_month, norm
+          roster=json.loads("[[\"둔촌\",\"올림픽파크포레온\",\"59\",\"11740\",\"둔촌동\",\"올림픽파크포레온\"],[\"가락\",\"헬리오시티\",\"59\",\"11710\",\"가락동\",\"헬리오시티\"],[\"방이\",\"올림픽선수기자촌\",\"83\",\"11710\",\"방이동\",\"올림픽선수기자촌|올림픽선수촌\"],[\"문정\",\"올림픽훼밀리타운\",\"84\",\"11710\",\"문정동\",\"올림픽훼밀리|훼밀리타운|올림픽패밀리\"],[\"반포\",\"래미안원베일리\",\"59\",\"11650\",\"반포동\",\"원베일리\"],[\"반포\",\"반포자이\",\"59\",\"11650\",\"반포동\",\"반포자이\"],[\"반포\",\"아크로리버파크\",\"59\",\"11650\",\"반포동\",\"아크로리버파크\"],[\"반포\",\"래미안퍼스티지\",\"59\",\"11650\",\"반포동\",\"퍼스티지\"],[\"개포\",\"개포자이프레지던스\",\"59\",\"11680\",\"개포동\",\"프레지던스\"],[\"개포\",\"래미안블레스티지\",\"59\",\"11680\",\"개포동\",\"블레스티지\"],[\"개포\",\"개포래미안포레스트\",\"59\",\"11680\",\"개포동\",\"개포래미안포레스트|래미안포레스트\"],[\"고덕\",\"고덕그라시움\",\"59\",\"11740\",\"고덕동\",\"그라시움\"],[\"고덕·상일\",\"고덕아르테온\",\"59\",\"11740\",\"상일동\",\"아르테온\"],[\"아현\",\"마포래미안푸르지오\",\"59\",\"11440\",\"아현동\",\"래미안푸르지오\"],[\"염리\",\"마포프레스티지자이\",\"59\",\"11440\",\"염리동\",\"프레스티지자이\"],[\"왕십리\",\"센트라스\",\"59\",\"11200\",\"하왕십리동\",\"센트라스\"],[\"잠실\",\"잠실주공5단지\",\"76\",\"11710\",\"잠실동\",\"주공아파트5단지|주공5단지|주공5|잠실주공5\"],[\"신천\",\"잠실래미안아이파크\",\"59\",\"11710\",\"신천동\",\"잠실래미안아이파크|래미안아이파크\"],[\"신천\",\"잠실르엘\",\"59\",\"11710\",\"신천동\",\"잠실르엘|르엘\"],[\"행당\",\"서울숲리버뷰자이\",\"59\",\"11200\",\"행당동\",\"리버뷰자이\"],[\"행당\",\"라체르보푸르지오써밋\",\"59\",\"11200\",\"행당동\",\"라체르보\"],[\"행당\",\"서울숲더샵\",\"84\",\"11200\",\"행당동\",\"서울숲더샵|서울숲TheSharp\"],[\"흑석\",\"아크로리버하임\",\"59\",\"11590\",\"흑석동\",\"리버하임\"],[\"교남\",\"경희궁자이 2단지\",\"59\",\"11110\",\"홍파동\",\"경희궁자이|경희궁자이2단지\"],[\"대치\",\"한보미도맨션\",\"84\",\"11680\",\"대치동\",\"한보미도|미도맨션|한보미도맨션\"],[\"목동\",\"목동신시가지7단지\",\"small\",\"11470\",\"목동\",\"목동신시가지7|목동7단지|신시가지7\"],[\"여의도\",\"시범아파트\",\"small\",\"11560\",\"여의도동\",\"시범아파트|시범\"],[\"방배\",\"디에이치방배\",\"59\",\"11650\",\"방배동\",\"디에이치방배\"]]")
+          key=unquote(os.environ['MOLIT_SERVICE_KEY'])
+          jobs=[(code,ym) for code in sorted({x[3] for x in roster}) for ym in ('202612','202611','202610','202608','202606','202603','202511','202405','202310','202110')]
+          def sales(job):
+           code,ym=job
+           return code,fetch_month(key,code,ym)
+          data=defaultdict(list)
+          with ThreadPoolExecutor(max_workers=4) as pool:
+           for code,rows in pool.map(sales,jobs): data[code].extend(rows)
+          def rights(code,ym):
+           url='https://apis.data.go.kr/1613000/RTMSDataSvcSilvTrade/getRTMSDataSvcSilvTrade'
+           q=urlencode({'serviceKey':key,'LAWD_CD':code,'DEAL_YMD':ym,'numOfRows':1000,'pageNo':1})
+           try:
+            with urlopen(url+'?'+q,timeout=25) as r: root=ET.fromstring(r.read())
+           except Exception as e: raise RuntimeError(type(e).__name__) from None
+           return [{f.tag:(f.text or '').strip() for f in x} for x in root.findall('./body/items/item')]
+          other=defaultdict(list)
+          for code in ('11710','11650','11200'):
+           for ym in ('202611','202610','202608','202606','202603','202511','202405'): other[code].extend(rights(code,ym))
+          for region,label,focus,code,dong,pattern in roster:
+           scope=[]
+           for mode,db in [('sale',data),('rights',other)]:
+            hits=defaultdict(Counter)
+            for row in db[code]:
+             name=row.get('aptNm',''); place=row.get('umdNm','')
+             if not any(norm(t) in norm(name) for t in pattern.split('|')): continue
+             k=(name,place,row.get('jibun',''),row.get('aptSeq',''))
+             hits[k][row.get('excluUseAr','')]+=1
+            scope.append([mode,[{'n':n,'dong':d,'lot':j,'seq':s,'areas':dict(a)} for (n,d,j,s),a in sorted(hits.items())]])
+           print('LANDMARK '+json.dumps({'label':label,'matches':scope},ensure_ascii=False))
+          PY
