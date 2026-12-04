@@ -34,17 +34,36 @@ EXTRA_TARGETS = {
 }
 # Verified catalog extends collection; existing 23 UI metadata entries are retained.
 CATALOG_PATH = ROOT/'site-data/candidate-catalog.json'
-if CATALOG_PATH.exists():
-    for candidate in json.loads(CATALOG_PATH.read_text(encoding='utf-8'))['candidates']:
-        if candidate.get('n') and candidate.get('code') and candidate.get('profiles'):
-            EXTRA_TARGETS[(candidate['code'], candidate['n'])] = tuple(
-                (p['lo'], p['hi']) for p in candidate['profiles'])
+def catalog_candidates():
+    if not CATALOG_PATH.exists():
+        return []
+    return json.loads(CATALOG_PATH.read_text(encoding='utf-8'))['candidates']
+
+for candidate in catalog_candidates():
+    if candidate.get('n') and candidate.get('code') and candidate.get('profiles'):
+        EXTRA_TARGETS[(candidate['code'], candidate['n'])] = tuple(
+            (p['lo'], p['hi']) for p in candidate['profiles'])
 
 class CollectionError(RuntimeError):
     pass
 
 def norm(value):
     return re.sub(r'[^0-9A-Za-z가-힣]', '', value or '').lower()
+
+def include_aliases(targets, candidates):
+    for candidate in candidates:
+        for alias in candidate.get('saleAliases', []):
+            key = (candidate['code'], norm(alias))
+            name = candidate['n']
+            if key in targets and targets[key] != name:
+                raise CollectionError(f'Ambiguous sale alias: {key}')
+            targets[key] = name
+
+def source_name(row, item):
+    name = item.get('aptNm', '').strip()
+    if name and norm(name) != norm(row['단지명']):
+        return ' · 신고 단지명 ' + name
+    return ''
 
 def clean(value):
     value = str(value or '').strip()
@@ -117,11 +136,13 @@ def normalize(item, code, month, targets, as_of):
             raise ValueError()
     except (KeyError, ValueError, TypeError):
         raise CollectionError(f'{code} {month}: invalid target record') from None
-    return dict(zip(COLS, [code, targets[key], day.isoformat(), item['excluUseAr'], str(floor), str(amount),
+    row = dict(zip(COLS, [code, targets[key], day.isoformat(), item['excluUseAr'], str(floor), str(amount),
         item.get('umdNm',''), item.get('jibun',''), item.get('aptDong',''), item.get('rgstDate',''),
         item.get('dealingGbn') or item.get('reqGbn') or '미기재',
         item.get('cancelDealDay',''), item.get('cdealDay',''), item.get('cdealType',''),
         item.get('buyerGbn',''), item.get('slerGbn',''), f'국토부 상세 API · GitHub 자동수집 {as_of}']))
+    row['출처'] += source_name(row, item)
+    return row
 
 def replace_months(old, fresh, covered):
     for code, month in covered:
@@ -194,7 +215,23 @@ def main():
     extra_ranges = {(code, norm(name)): ranges for (code, name), ranges in EXTRA_TARGETS.items()
                     if (code, norm(name)) not in targets}
     targets.update({(code, norm(name)): name for code, name in EXTRA_TARGETS})
-    jobs = [(code, month) for code in sorted({code for code, _ in targets}) for month in months(options.refresh_start, cutoff)]
+    canonical = dict(targets)
+    candidates = catalog_candidates()
+    include_aliases(targets, candidates)
+    verified_history = {(entry['region'], entry['month'], entry['name']): entry
+                        for entry in seed.get('targetHistoryCoverage', [])}
+    historical = {}
+    for candidate in candidates:
+        if not candidate.get('saleHistoryStart'):
+            continue
+        code, name = candidate['code'], candidate['n']
+        extra_ranges.pop((code, norm(name)), None)
+        for month in months(candidate['saleHistoryStart'], cutoff):
+            if month < options.refresh_start.replace('-', '') and (code, month, name) not in verified_history:
+                historical.setdefault((code, month), set()).add(name)
+    recent = [(code, month) for code in sorted({code for code, _ in canonical})
+              for month in months(options.refresh_start, cutoff)]
+    jobs = recent + sorted(historical)
     fresh, coverage = [], []
     def collect(job):
         code, month = job
@@ -205,15 +242,24 @@ def main():
                       if (r['지역코드'], norm(r['단지명'])) not in extra_ranges
                       or any(lo <= float(r['전용면적']) < hi for lo, hi in
                              extra_ranges[(r['지역코드'], norm(r['단지명']))])]
+        if (code, month) in historical:
+            normalized = [r for r in normalized if r['단지명'] in historical[(code, month)]]
         print(f'{code} {month}: total {len(items)}, target {len(normalized)}', flush=True)
         return normalized, {'region':code,'month':month,'apiTotalRows':len(items),'targetRows':len(normalized)}
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         for records, info in pool.map(collect, jobs):
             fresh.extend(records)
             coverage.append(info)
-    rows = replace_months(old, fresh, set(jobs))
+    previous = [row for row in old if row['단지명'] not in historical.get(
+        (row['지역코드'], row['거래일'][:7].replace('-', '')), ())]
+    rows = replace_months(previous, fresh, set(recent))
+    for entry in coverage:
+        code, month = entry['region'], entry['month']
+        for name in historical.get((code, month), ()):
+            verified_history[(code, month, name)] = {'region': code, 'month': month, 'name': name}
     meta = summarize(seed, rows, today.isoformat(), cutoff, coverage)
-    meta['trackedTargets'] = [{'code': code, 'n': name} for (code, _), name in sorted(targets.items())]
+    meta['targetHistoryCoverage'] = list(verified_history.values())
+    meta['trackedTargets'] = [{'code': code, 'n': name} for (code, _), name in sorted(canonical.items())]
     if meta['includedRows'] < seed['includedRows'] * .85:
         raise CollectionError('More than 15% of valid records disappeared; retaining previous publication')
     bundle = bundle_data(meta, rows)
