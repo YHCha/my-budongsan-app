@@ -2,6 +2,8 @@ import importlib.util
 import json
 from pathlib import Path
 import unittest
+from unittest.mock import patch
+from io import BytesIO, StringIO
 from datetime import date
 
 spec = importlib.util.spec_from_file_location('updater', Path(__file__).resolve().parents[1]/'scripts/update_site_transactions.py')
@@ -9,6 +11,25 @@ m = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(m)
 
 class RefreshTests(unittest.TestCase):
+    def test_retry_transient_errors_without_secrets(self):
+        errors = [m.HTTPError("secret", 503, "secret", {"Retry-After": "9"}, None),
+                  m.URLError(TimeoutError("secret")), BytesIO(b"<bad>"),
+                  BytesIO(b"<r><resultCode>00</resultCode><totalCount>0</totalCount></r>")]
+        with patch.object(m, "urlopen", side_effect=errors), patch.object(m.time, "sleep") as sleep, patch("sys.stdout", new_callable=StringIO) as log:
+            self.assertEqual(m.site_page("secret", "11110", "202612", 1), (0, []))
+            self.assertEqual([c.args[0] for c in sleep.call_args_list], [9, 5, 12])
+            for text in ("HTTP 503", "TimeoutError", "XML parse"):
+                self.assertIn(text, log.getvalue())
+            self.assertNotIn("secret", log.getvalue())
+
+    def test_stop_on_auth_or_retry_exhaustion(self):
+        for error, count in [(m.HTTPError("secret", 403, "secret", {}, None), 1), (TimeoutError("secret"), 6)]:
+            with patch.object(m, "urlopen", side_effect=error) as request, patch.object(m.time, "sleep"), patch("sys.stdout"):
+                with self.assertRaises(m.CollectionError) as caught:
+                    m.site_page("secret", "11110", "202612", 1)
+                self.assertNotIn("secret", str(caught.exception))
+                self.assertEqual(request.call_count, count)
+
     def row(self, **overrides):
         row = dict.fromkeys(m.COLS, '')
         row.update({'지역코드':'41135','단지명':'산운마을11단지(판교포레라움)','거래일':'2026-09-01','전용면적':'51.16','층':'1','거래금액(만원)':'142000'})

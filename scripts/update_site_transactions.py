@@ -15,6 +15,8 @@ import time
 from datetime import date, datetime, timedelta, timezone
 from urllib.parse import urlencode, unquote
 from urllib.request import urlopen
+from urllib.error import HTTPError, URLError
+from http.client import HTTPException
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -120,10 +122,12 @@ def observed_profiles(profiles, areas):
         profile['exactAreas'].sort()
     return sorted(result, key=lambda p: p['lo'])
 
-def fetch_page(key, code, month, page, per_page=5000):
+def fetch_page(key, code, month, page, per_page=5000, *, delays=(1, 2)):
     query = urlencode({'serviceKey': unquote(key), 'LAWD_CD': code, 'DEAL_YMD': month,
                        'pageNo': page, 'numOfRows': per_page})
-    for attempt in range(3):
+    label = f"{code} {month} page {page}"
+    for attempt in range(len(delays) + 1):
+        wait = 0
         try:
             with urlopen(API + '?' + query, timeout=45) as response:
                 root = ET.fromstring(response.read())
@@ -136,12 +140,34 @@ def fetch_page(key, code, month, page, per_page=5000):
             return int(total), items
         except CollectionError:
             raise
-        except Exception:
-            if attempt == 2:
-                raise CollectionError(f'{code} {month} page {page}: network/XML failure') from None
-            time.sleep(2 ** attempt)
+        except HTTPError as exc:
+            reason = f"HTTP {exc.code}"
+            retry_after = (exc.headers or {}).get("Retry-After", "")
+            exc.close()
+            if exc.code not in (408, 429, 500, 502, 503, 504):
+                raise CollectionError(f"{label}: {reason}") from None
+            if retry_after.isdigit() and len(retry_after) < 10:
+                wait = int(retry_after)
+                if wait > 120:
+                    raise CollectionError(f"{label}: {reason}, long Retry-After") from None
+        except ET.ParseError as exc:
+            reason = f"XML parse error {exc.code}"
+        except URLError as exc:
+            reason = f"URL error ({type(exc.reason).__name__})"
+        except (OSError, HTTPException) as exc:
+            reason = type(exc).__name__
+        except Exception as exc:
+            raise CollectionError(f"{label}: unexpected {type(exc).__name__}") from None
+        if attempt == len(delays):
+            raise CollectionError(f"{label}: {reason} after {attempt + 1} attempts")
+        delay = max(wait, delays[attempt])
+        print(f"{label}: {reason}, attempt {attempt + 1}, retry in {delay}s", flush=True)
+        time.sleep(delay)
 
-def fetch_month(key, code, month, fetcher=fetch_page):
+def site_page(*args):
+    return fetch_page(*args, delays=(2, 5, 12, 30, 60))
+
+def fetch_month(key, code, month, fetcher=site_page):
     total, rows = fetcher(key, code, month, 1)
     fingerprint = lambda chunk: hashlib.sha256(json.dumps(chunk, sort_keys=True).encode()).hexdigest()
     seen, page = {fingerprint(rows)}, 1
