@@ -13,7 +13,9 @@ from update_site_transactions import CollectionError, KST, fetch_month, fetch_pa
 
 LEGACY_REGIONS = ('11170', '11680', '11710', '41131', '41135', '41597')
 PRE_SUJI_REGIONS = ('11170', '11680', '11710', '41131', '41133', '41135', '41597')
-REGIONS = tuple(sorted((*PRE_SUJI_REGIONS, '41465')))
+PRE_SEOUL_REGIONS = tuple(sorted((*PRE_SUJI_REGIONS, '41465')))
+REGIONS = tuple(sorted((*PRE_SEOUL_REGIONS, '11110', '11200', '11440', '11470',
+                        '11560', '11590', '11650', '11740')))
 START = '2020-01'
 MAX_PARTITION = 8 * 1024 * 1024
 MAX_ARCHIVE = 200 * 1024 * 1024
@@ -86,7 +88,7 @@ def load(directory):
             raise CollectionError('Archive manifest missing')
         return {'schemaVersion': 1, 'startMonth': START, 'regions': list(REGIONS), 'partitions': {}}
     manifest = json.loads(path.read_text(encoding='utf-8'))
-    supported_regions = (LEGACY_REGIONS, PRE_SUJI_REGIONS, REGIONS)
+    supported_regions = (LEGACY_REGIONS, PRE_SUJI_REGIONS, PRE_SEOUL_REGIONS, REGIONS)
     if (manifest.get('schemaVersion') != 1
             or manifest.get('startMonth') != START
             or manifest.get('regions') not in [list(regions) for regions in supported_regions]):

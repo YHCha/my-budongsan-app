@@ -34,7 +34,7 @@ class ArchiveTests(unittest.TestCase):
 
     def test_planner_backfill_recent_and_oldest_audit(self):
         jobs = a.plan({}, date(2026, 10, 30))
-        self.assertEqual(len(jobs), 60)
+        self.assertEqual(len(jobs), 108)
         self.assertIn(('41133', '202610'), jobs)
         self.assertIn(('41465', '202610'), jobs)
         self.assertIn(('11170', '202001'), jobs)
@@ -85,7 +85,7 @@ class ArchiveTests(unittest.TestCase):
             path = directory/'manifest.json'
             manifest = json.loads(path.read_text())
             entries = manifest['partitions'].copy()
-            for regions in (a.LEGACY_REGIONS, a.PRE_SUJI_REGIONS):
+            for regions in (a.LEGACY_REGIONS, a.PRE_SUJI_REGIONS, a.PRE_SEOUL_REGIONS):
                 with self.subTest(regions=regions):
                     manifest['regions'] = list(regions)
                     path.write_bytes(a.encoded(manifest))
@@ -144,9 +144,9 @@ class ArchiveTests(unittest.TestCase):
             def checkpoint():
                 checkpoints.append(a.load(directory)['completedPartitions'])
             result = a.full_backfill(directory, cutoff, collect, checkpoint=checkpoint)
-            self.assertEqual(checkpoints, [153, 228, 303, 378, 453, 528, 603, 656])
+            self.assertEqual(checkpoints, list(range(153, 1312, 75)) + [1312])
             self.assertEqual(calls, all_jobs[78:])
-            self.assertEqual(len(calls), 578)
+            self.assertEqual(len(calls), 1234)
             self.assertTrue(result['backfillComplete'])
             for key, entry in old.items():
                 self.assertEqual(result['partitions'][key], entry)
@@ -179,7 +179,7 @@ class ArchiveTests(unittest.TestCase):
                 return [self.historic_item(code, month)]
             result = a.full_backfill(directory, cutoff, resume, 50, checkpoint)
             self.assertEqual(resumed, a.missing_jobs({}, cutoff)[50:])
-            self.assertEqual(published, [50, 80])
+            self.assertEqual(published, [50, 100, 150, 160])
             self.assertTrue(result['backfillComplete'])
 
     def test_failed_checkpoint_stops_before_any_next_batch(self):

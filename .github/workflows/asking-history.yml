@@ -1,0 +1,27 @@
+name: Build public asking history
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['site-data/asking/summary.json', 'scripts/build_asking_history.py']
+permissions:
+  contents: write
+concurrency:
+  group: asking-history
+  cancel-in-progress: false
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: |
+          python3 scripts/build_asking_history.py
+          git add site-data/asking/history.json
+          git diff --cached --quiet && exit 0
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh daily asking history"
+          git pull --rebase origin main
+          git push origin HEAD:main
