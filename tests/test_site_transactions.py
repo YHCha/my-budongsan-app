@@ -30,6 +30,19 @@ class RefreshTests(unittest.TestCase):
                 self.assertNotIn("secret", str(caught.exception))
                 self.assertEqual(request.call_count, count)
 
+    def test_archive_freshness_and_oldest_audit(self):
+        jobs = [('11170', month) for month in ('202501','202502','202503','202506','202507','202512')]
+        seed = dict(asOf='2025-12-14', trackedTargets=[dict(code='11170', n='A')],
+                    automaticCoverage=[dict(region=c, month=t) for c,t in jobs])
+        archive = {'11170/'+month: dict(checkedAt='2025-12-'+day+'T08:00:00+09:00')
+                   for month,day in [('202501','13'),('202503','15'),('202507','15'),('202512','16')]}
+        reads, kept = m.reuse_plan(jobs, date(2025,12,15), seed, {('11170','a'): 'A'}, archive)
+        self.assertEqual(set(reads), {jobs[2], jobs[5]})
+        self.assertEqual(set(kept), {jobs[1], jobs[3]})
+        self.assertEqual(kept[jobs[1]]['checkedOn'], '2025-12-14')
+        self.assertFalse(m.reuse_plan(jobs, date(2025,12,15), seed, {}, archive)[1])
+        self.assertEqual(m.reuse_plan(jobs, date(2026,2,1), seed, {('11170','a')}, archive), ({}, {}))
+
     def row(self, **overrides):
         row = dict.fromkeys(m.COLS, '')
         row.update({'지역코드':'41135','단지명':'산운마을11단지(판교포레라움)','거래일':'2026-09-01','전용면적':'51.16','층':'1','거래금액(만원)':'142000'})

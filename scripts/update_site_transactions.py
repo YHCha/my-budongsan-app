@@ -213,11 +213,13 @@ def normalize(item, code, month, targets, as_of):
     return row
 
 def replace_months(old, fresh, covered):
-    for code, month in covered:
-        if any(r['지역코드'] == code and r['거래일'][:7].replace('-','') == month for r in old):
-            if not any(r['지역코드'] == code and r['거래일'][:7].replace('-','') == month for r in fresh):
-                raise CollectionError(f'{code} {month}: all prior target records disappeared')
-    retained = [r for r in old if (r['지역코드'], r['거래일'][:7].replace('-','')) not in covered]
+    def partition(row):
+        return row['지역코드'], row['거래일'][:7].replace('-', '')
+    missing = ({partition(r) for r in old} & covered) - {partition(r) for r in fresh}
+    if missing:
+        code, month = min(missing)
+        raise CollectionError(f'{code} {month}: all prior target records disappeared')
+    retained = [r for r in old if partition(r) not in covered]
     return sorted(retained + fresh, key=lambda r:(r['거래일'],r['단지명'],float(r['전용면적']),int(r['거래금액(만원)'])))
 
 def summarize(seed, rows, as_of, cutoff, coverage):
@@ -240,7 +242,7 @@ def summarize(seed, rows, as_of, cutoff, coverage):
                 cancelledRows=len(rows)-len(valid), kbAsOf=seed.get('kbAsOf', seed['asOf']),
                 source='국토부 상세 API → GitHub 매일 자동수집 · 2025년 이전은 기존 보존 자료',
                 autoUpdated=True, automaticCoverage=coverage, baselineAsOf='2026-10-21',
-                note='해제 제외·직거래 포함. 2025년부터 지역·월 전체 재조회, 동일 조건의 별도 계약 보존. 최근 30일은 신고 지연으로 불완전. KB시세·호가는 자동갱신 대상 아님.')
+                note='해제 제외·직거래 포함. 최근 6개월 매일 확인, 이전 월은 검증 자료 재사용 및 순환 점검, 동일 조건의 별도 계약 보존. 최근 30일은 신고 지연으로 불완전. KB시세·호가는 자동갱신 대상 아님.')
     meta['baselineReconciliation'] = meta.pop('reconciliation', meta.get('baselineReconciliation', {}))
     meta['collectorCodeCommit'] = os.environ.get('GITHUB_SHA', '')
     meta['collectionRunUrl'] = ('https://github.com/' + os.environ['GITHUB_REPOSITORY'] + '/actions/runs/' + os.environ['GITHUB_RUN_ID']) if os.environ.get('GITHUB_RUN_ID') else None
@@ -268,6 +270,38 @@ def load_previous(directory):
     text = gzip.decompress((directory/'seed-transactions.csv.gz').read_bytes()).decode('utf-8-sig')
     return meta, list(csv.DictReader(io.StringIO(text)))
 
+def reuse_plan(recent, cutoff, seed, canonical, entries):
+    """Return archive reads and retained coverage. All other jobs require live API."""
+    today = cutoff + timedelta(days=1)
+    first = date(cutoff.year + (cutoff.month - 6) // 12, (cutoff.month - 6) % 12 + 1, 1)
+    tracked = {(t['code'], norm(t['n'])) for t in seed.get('trackedTargets', [])}
+    changed = {code for code, _ in tracked.symmetric_difference(canonical)}
+    prior = {(e['region'], e['month']): e for e in seed.get('automaticCoverage', [])}
+    reads, retained, oldest = {}, {}, {}
+    for job in recent:
+        code, month = job
+        entry = entries.get('/'.join(job))
+        checked = datetime.fromisoformat(entry['checkedAt']).astimezone(KST).date() if entry else None
+        if checked and checked > today:
+            raise CollectionError('Archive date exceeds collection date')
+        if month >= first.strftime('%Y%m'):
+            if checked == today:
+                reads[job] = checked.isoformat()
+            continue
+        prev = prior.get(job) if code not in changed else None
+        previous = date.fromisoformat(prev.get('checkedOn', seed['asOf'])) if prev else None
+        if checked and (not previous or checked > previous) and (today - checked).days < 30:
+            reads[job] = checked.isoformat()
+        elif previous and 0 <= (today - previous).days < 30:
+            retained[job] = dict(prev, checkedOn=previous.isoformat())
+            if previous < today:
+                oldest[code] = min(oldest.get(code, (previous, job)), (previous, job))
+    # Audit one older partition per region, even outside the archive footprint.
+    for _, job in oldest.values():
+        del retained[job]
+    return reads, retained
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--refresh-start', default='2025-01')
@@ -291,7 +325,8 @@ def main():
                         for entry in seed.get('targetHistoryCoverage', [])}
     archived = set()
     if options.archive_manifest:
-        archive_meta = json.loads(options.archive_manifest.read_text(encoding='utf-8'))
+        from archive_transactions import load
+        archive_meta = load(options.archive_manifest.parent)
         archived = set(archive_meta['partitions'])
     historical = historical_jobs(candidates, cutoff, options.refresh_start, verified_history, archived)
     identities = {(c['code'], c['n']): c['saleIdentity'] for c in candidates if c.get('saleIdentity')}
@@ -300,12 +335,27 @@ def main():
             extra_ranges.pop((candidate['code'], norm(candidate['n'])), None)
     recent = [(code, month) for code in sorted({code for code, _ in canonical})
               for month in months(options.refresh_start, cutoff)]
-    jobs = recent + sorted(historical)
-    fresh, coverage = [], []
+    # Invalidate filtered rows when aliases, identities or tracked areas change.
+    mapping = hashlib.sha256(json.dumps([candidates, sorted(EXTRA_TARGETS.items())],
+                                        sort_keys=True).encode()).hexdigest()
+    reads, retained = {}, {}
+    if options.archive_manifest:
+        reads, retained = reuse_plan(recent, cutoff, seed, canonical, archive_meta['partitions'])
+        if seed.get('mappingHash', mapping) != mapping:
+            retained.clear()
+    refresh = [job for job in recent if job not in retained]
+    jobs = refresh + sorted(historical)
+    print(f"Site partitions: API {len(jobs)-len(reads)}, archive {len(reads)}, retained {len(retained)}", flush=True)
+    fresh, coverage = [], list(retained.values())
     def collect(job):
         code, month = job
-        items = fetch_month(key, code, month)
-        normalized = [normalize(item,code,month,targets,today.isoformat()) for item in items
+        checked = reads.get(job, today.isoformat())
+        if job in reads:
+            path = options.archive_manifest.parent / code / (month + '.json.gz')
+            items = json.loads(gzip.decompress(path.read_bytes()))['records']
+        else:
+            items = fetch_month(key, code, month)
+        normalized = [normalize(item,code,month,targets,checked) for item in items
                       if sale_identity_matches(item, identities.get((code, targets.get((code, norm(item.get('aptNm')))))))]
         normalized = [r for r in normalized if r and r['거래일'] <= cutoff.isoformat()]
         normalized = [r for r in normalized
@@ -315,19 +365,22 @@ def main():
         if (code, month) in historical:
             normalized = [r for r in normalized if r['단지명'] in historical[(code, month)]]
         print(f'{code} {month}: total {len(items)}, target {len(normalized)}', flush=True)
-        return normalized, {'region':code,'month':month,'apiTotalRows':len(items),'targetRows':len(normalized)}
+        return normalized, {'region':code,'month':month,'apiTotalRows':len(items),'targetRows':len(normalized), 'checkedOn':checked,
+                            'via':'archive' if job in reads else 'api'}
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         for records, info in pool.map(collect, jobs):
             fresh.extend(records)
             coverage.append(info)
     previous = [row for row in old if row['단지명'] not in historical.get(
         (row['지역코드'], row['거래일'][:7].replace('-', '')), ())]
-    rows = replace_months(previous, fresh, set(recent))
+    rows = replace_months(previous, fresh, set(refresh))
+    coverage.sort(key=lambda e: (e['region'], e['month']))
     for entry in coverage:
         code, month = entry['region'], entry['month']
         for name in historical.get((code, month), ()):
             verified_history[(code, month, name)] = {'region': code, 'month': month, 'name': name}
     meta = summarize(seed, rows, today.isoformat(), cutoff, coverage)
+    meta['mappingHash'] = mapping
     meta['targetHistoryCoverage'] = list(verified_history.values())
     meta['trackedTargets'] = [{'code': code, 'n': name} for (code, _), name in sorted(canonical.items())]
     if meta['includedRows'] < seed['includedRows'] * .85:
