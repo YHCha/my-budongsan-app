@@ -14,7 +14,7 @@ on:
         options: ['75', '50', '100']
         default: '75'
   schedule:
-    - cron: '47 22 * * *'
+    - cron: '0 19 * * *'
   push:
     branches: [main]
     paths:

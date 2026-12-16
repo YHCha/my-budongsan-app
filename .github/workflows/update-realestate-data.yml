@@ -3,8 +3,8 @@ name: Update MOLIT Apartment Data
 on:
   workflow_dispatch:
   schedule:
-    # Every day at 08:47 Asia/Seoul (23:47 UTC the previous day).
-    - cron: '47 23 * * *'
+    # Every day at 05:00 Asia/Seoul (20:00 UTC the previous day).
+    - cron: '0 20 * * *'
   push:
     branches: [main]
     paths:
