@@ -3,6 +3,7 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 import gzip
+from http.client import IncompleteRead
 import json
 import os
 from pathlib import Path
@@ -118,7 +119,7 @@ class Collector:
                     raise QuotaReached("API returned HTTP 429") from None
                 if error.code < 500 or attempt == 2:
                     raise RuntimeError(f"HTTP {error.code}") from None
-            except (URLError, TimeoutError, ET.ParseError) as error:
+            except (URLError, TimeoutError, ConnectionError, IncompleteRead, ET.ParseError) as error:
                 if attempt == 2:
                     raise RuntimeError(type(error).__name__) from None
             sleep(2 ** attempt)
