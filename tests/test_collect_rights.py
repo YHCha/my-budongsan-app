@@ -1,4 +1,6 @@
 import unittest
+from unittest.mock import patch
+from http.client import RemoteDisconnected, IncompleteRead
 import xml.etree.ElementTree as ET
 from datetime import date
 from pathlib import Path
@@ -6,7 +8,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 
-from collect_rights import build_feed, parse_page, plan, trade
+from collect_rights import Collector, build_feed, parse_page, plan, trade
 
 ROW = dict(aptNm="디에이치 퍼스티어 아이파크", umdNm="개포동", dealYear="2026",
            dealMonth="7", dealDay="16", dealAmount="373,000", excluUseAr="84.9956",
@@ -14,6 +16,22 @@ ROW = dict(aptNm="디에이치 퍼스티어 아이파크", umdNm="개포동", de
 
 
 class RightsTests(unittest.TestCase):
+    @patch("collect_rights.sleep")
+    @patch("collect_rights.urlopen")
+    def test_transient_disconnect_retries(self, urlopen, sleep):
+        response = urlopen.return_value.__enter__.return_value
+        response.read.return_value = b"<response><header><resultCode>000</resultCode></header><body><totalCount>0</totalCount></body></response>"
+        urlopen.side_effect = [RemoteDisconnected("closed"), IncompleteRead(b""), urlopen.return_value]
+        self.assertEqual(Collector("test").page("11680", "202612", 1), (0, []))
+        self.assertEqual(urlopen.call_count, 3)
+
+    @patch("collect_rights.sleep")
+    @patch("collect_rights.urlopen", side_effect=RemoteDisconnected("closed"))
+    def test_exhausted_disconnect_becomes_partition_failure(self, urlopen, sleep):
+        with self.assertRaisesRegex(RuntimeError, "RemoteDisconnected"):
+            Collector("test").fetch(("11680", "202612"))
+        self.assertEqual(urlopen.call_count, 3)
+
     def test_official_record_and_cancellation(self):
         row = trade(ROW, "11680", "202607")
         self.assertEqual((row["kind"], row["price"], row["area"], row["cancelled"]),
