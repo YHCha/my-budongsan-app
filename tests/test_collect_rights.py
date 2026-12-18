@@ -30,7 +30,49 @@ class RightsTests(unittest.TestCase):
     def test_exhausted_disconnect_becomes_partition_failure(self, urlopen, sleep):
         with self.assertRaisesRegex(RuntimeError, "RemoteDisconnected"):
             Collector("test").fetch(("11680", "202612"))
-        self.assertEqual(urlopen.call_count, 3)
+        self.assertEqual(urlopen.call_count, 6)
+
+    @patch("collect_rights.sleep")
+    def test_final_pass_and_checkpoint(self, sleep):
+        import tempfile, os
+        import collect_rights as m
+        from io import StringIO
+        jobs = [("11680","202607"), ("11680","202608")]
+        for recovered in (True, False):
+            outcomes = [m.TransientFailure("timeout"), [], [] if recovered else m.TransientFailure("timeout")]
+            with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, MOLIT_SERVICE_KEY="test"), \
+                    patch.object(sys, "argv", ["test","--archive-worktree",tmp,"--mode","backfill","--publish"]), \
+                    patch.object(m, "plan", return_value=jobs), patch.object(m,"publish") as publish, \
+                    patch.object(m,"load_targets",return_value=[dict(code="11680")]), \
+                    patch.object(m,"build_feed",return_value=dict(coverage={},targets={})), \
+                    patch.object(m.ThreadPoolExecutor,"submit") as submit, patch("sys.stdout",new_callable=StringIO) as log:
+                from concurrent.futures import Future
+                def schedule(fn,job,final):
+                    f=Future()
+                    result=outcomes.pop(0)
+                    if isinstance(result,Exception):
+                        f.set_exception(result)
+                    else:
+                        f.set_result(result)
+                    return f
+                submit.side_effect=schedule
+                if recovered:
+                    m.main()
+                else:
+                    with self.assertRaises(SystemExit):
+                        m.main()
+                    self.assertIn("::warning::",log.getvalue())
+                self.assertEqual([c.args[1:] for c in submit.call_args_list],
+                                 [(jobs[0],False),(jobs[1],False),(jobs[0],True)])
+                self.assertEqual(publish.call_count,2 if recovered else 1)
+                self.assertTrue((Path(tmp)/"rights/raw/11680/202608.json.gz").exists())
+
+    @patch("collect_rights.sleep")
+    @patch("collect_rights.urlopen", side_effect=RemoteDisconnected("closed"))
+    def test_single_final_attempt(self, urlopen, sleep):
+        with self.assertRaises(RuntimeError):
+            Collector("test").fetch(("11680","202612"), final=True)
+        self.assertEqual(urlopen.call_count, 1)
 
     def test_official_record_and_cancellation(self):
         row = trade(ROW, "11680", "202607")

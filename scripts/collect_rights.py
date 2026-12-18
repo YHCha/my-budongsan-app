@@ -86,6 +86,19 @@ def trade(row, region, month):
             "cancelDate": cancel_day or None}
 
 
+class TransientFailure(RuntimeError):
+    pass
+
+
+def batches(jobs, retry):
+    for start in range(0, len(jobs), 96):
+        yield jobs[start:start + 96], False
+    if retry:
+        sleep(15)
+        for start in range(0, len(retry), 96):
+            yield retry[start:start + 96], True
+
+
 class Collector:
     def __init__(self, key):
         self.key = key
@@ -94,10 +107,11 @@ class Collector:
         self.last = 0
         self.calls = 0
 
-    def page(self, region, month, page_number):
+    def page(self, region, month, page_number, final=False):
         query = urlencode({"serviceKey": self.key, "LAWD_CD": region, "DEAL_YMD": month,
                            "pageNo": page_number, "numOfRows": 1000})
-        for attempt in range(3):
+        delays = () if final else (2, 5, 12, 30, 60)
+        for attempt in range(len(delays) + 1):
             with self.lock:
                 if self.quota.is_set():
                     raise QuotaReached("API quota reached")
@@ -114,22 +128,26 @@ class Collector:
                 self.quota.set()
                 raise
             except HTTPError as error:
+                error.close()
                 if error.code == 429:
                     self.quota.set()
                     raise QuotaReached("API returned HTTP 429") from None
-                if error.code < 500 or attempt == 2:
+                if error.code < 500 and error.code != 408:
                     raise RuntimeError(f"HTTP {error.code}") from None
-            except (URLError, TimeoutError, ConnectionError, IncompleteRead, ET.ParseError) as error:
-                if attempt == 2:
-                    raise RuntimeError(type(error).__name__) from None
-            sleep(2 ** attempt)
+                reason = f"HTTP {error.code}"
+            except (OSError, IncompleteRead, ET.ParseError) as error:
+                reason = type(error.reason).__name__ if isinstance(error, URLError) else type(error).__name__
+            if attempt == len(delays):
+                raise TransientFailure(reason)
+            print(f"{region}/{month} page {page_number}: {reason}, retry in {delays[attempt]}s", flush=True)
+            sleep(delays[attempt])
 
-    def fetch(self, job):
+    def fetch(self, job, final=False):
         region, month = job
         rows = []
         total = None
         for number in range(1, 101):
-            page_total, page_rows = self.page(region, month, number)
+            page_total, page_rows = self.page(region, month, number, final)
             total = page_total if total is None else total
             if page_total != total or len(rows) + len(page_rows) > total or (not page_rows and len(rows) < total):
                 raise RuntimeError("page count mismatch")
@@ -259,15 +277,24 @@ def main():
     collector = Collector(key)
     stop = False
     failures = 0
+    retry = []
     with ThreadPoolExecutor(max_workers=5) as pool:
-        for start in range(0, len(jobs), 96):
-            pending = {job: pool.submit(collector.fetch, job) for job in jobs[start:start + 96]}
+        for batch, final in batches(jobs, retry):
+            pending = {job: pool.submit(collector.fetch, job, final) for job in batch}
             succeeded = 0
             for (region, month), task in pending.items():
                 try:
                     records = task.result()
                 except QuotaReached:
                     stop = True
+                    continue
+                except TransientFailure as error:
+                    if final:
+                        print(f"::warning::{region}/{month}: {error}; refresh incomplete, prior data retained")
+                        failures += 1
+                    else:
+                        retry.append((region, month))
+                        print(f"{region}/{month}: {error}; queued for final pass")
                     continue
                 except (RuntimeError, ValueError, KeyError) as error:
                     print(f"{region}/{month}: {error}", flush=True)
@@ -303,6 +330,8 @@ def main():
             if stop:
                 print("API quota reached; the next run resumes the unfinished months.", flush=True)
                 break
+    if retry and not stop:
+        print(f"Final pass: {len(retry)} district-months attempted")
     if failures:
         parser.exit(1, f"{failures} month(s) need retry; successful checkpoints were retained.\n")
     if stop:
