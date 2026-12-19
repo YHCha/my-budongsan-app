@@ -65,7 +65,7 @@ def build(directory, data_dir, archive_commit=''):
     writer.writeheader(); writer.writerows(rows)
     text = stream.getvalue()
     bundle = {'schemaVersion':1,'asOf':meta['asOf'],'contractCutoff':cutoff,'generatedAt':datetime.now(KST).isoformat(),
-              'catalog':catalog,'transactionsCsv':text,'csvSha256':hashlib.sha256(text.encode()).hexdigest(),
+              'pendingRefresh':meta.get('pendingRefresh', []), 'catalog':catalog,'transactionsCsv':text,'csvSha256':hashlib.sha256(text.encode()).hexdigest(),
               'rawRows':len(rows),'includedRows':sum(not cancelled(r) for r in rows),
               'cancelledRows':sum(cancelled(r) for r in rows),
               'archive':{'commit':archive_commit,'completedPartitions':manifest['completedPartitions'],
@@ -73,7 +73,7 @@ def build(directory, data_dir, archive_commit=''):
                          'checkedAtMin':min(e['checkedAt'] for e in manifest['partitions'].values()),
                          'checkedAtMax':max(e['checkedAt'] for e in manifest['partitions'].values())},
               'refreshedTargets':len(refreshed),'collectionRunUrl':meta.get('collectionRunUrl'),
-              'note':'해제 원자료 보존·분석 제외, 직거래 포함, 별도 계약 중복제거 없음. 2020년부터 아카이브, 2025년부터 일일 전체월 갱신 우선. 최근 30일 신고 지연. KB·호가 별도.'}
+              'note':'해제 원자료 보존·분석 제외, 직거래 포함, 별도 계약 중복제거 없음. 2020년부터 아카이브, 최근 6개월 일일 확인, 과거 자료 순환 점검. 최근 30일 신고 지연. KB·호가 별도.'}
     # Every focal candidate must have its exact observed focus type. No fabricated zero series.
     for candidate in catalog['candidates']:
         if candidate['tier'] != 'core': continue

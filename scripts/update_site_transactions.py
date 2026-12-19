@@ -122,14 +122,26 @@ def observed_profiles(profiles, areas):
         profile['exactAreas'].sort()
     return sorted(result, key=lambda p: p['lo'])
 
-def fetch_page(key, code, month, page, per_page=5000, *, delays=(1, 2)):
+class TemporaryFailure(CollectionError):
+    """Only transport errors eligible for retaining a prior month."""
+
+
+def daily_page(deadline, delays):
+    def request(*args):
+        if time.monotonic() >= deadline:
+            raise TemporaryFailure('Daily collection time budget exhausted')
+        return fetch_page(*args, delays=delays, timeout=15)
+    return request
+
+
+def fetch_page(key, code, month, page, per_page=5000, *, delays=(1, 2), timeout=45):
     query = urlencode({'serviceKey': unquote(key), 'LAWD_CD': code, 'DEAL_YMD': month,
                        'pageNo': page, 'numOfRows': per_page})
     label = f"{code} {month} page {page}"
     for attempt in range(len(delays) + 1):
         wait = 0
         try:
-            with urlopen(API + '?' + query, timeout=45) as response:
+            with urlopen(API + '?' + query, timeout=timeout) as response:
                 root = ET.fromstring(response.read())
             if root.findtext('.//resultCode', '') not in ('00','000','0','200'):
                 raise CollectionError(f'{code} {month} page {page}: API rejected request')
@@ -144,7 +156,7 @@ def fetch_page(key, code, month, page, per_page=5000, *, delays=(1, 2)):
             reason = f"HTTP {exc.code}"
             retry_after = (exc.headers or {}).get("Retry-After", "")
             exc.close()
-            if exc.code not in (408, 429, 500, 502, 503, 504):
+            if exc.code not in (408, 500, 502, 503, 504):
                 raise CollectionError(f"{label}: {reason}") from None
             if retry_after.isdigit() and len(retry_after) < 10:
                 wait = int(retry_after)
@@ -159,7 +171,7 @@ def fetch_page(key, code, month, page, per_page=5000, *, delays=(1, 2)):
         except Exception as exc:
             raise CollectionError(f"{label}: unexpected {type(exc).__name__}") from None
         if attempt == len(delays):
-            raise CollectionError(f"{label}: {reason} after {attempt + 1} attempts")
+            raise TemporaryFailure(f"{label}: {reason} after {attempt + 1} attempts")
         delay = max(wait, delays[attempt])
         print(f"{label}: {reason}, attempt {attempt + 1}, retry in {delay}s", flush=True)
         time.sleep(delay)
@@ -343,18 +355,21 @@ def main():
         reads, retained = reuse_plan(recent, cutoff, seed, canonical, archive_meta['partitions'])
         if seed.get('mappingHash', mapping) != mapping:
             retained.clear()
+    for key_name in seed.get('pendingRefresh', []):
+        retained.pop(tuple(key_name.split('/')), None)
     refresh = [job for job in recent if job not in retained]
     jobs = refresh + sorted(historical)
     print(f"Site partitions: API {len(jobs)-len(reads)}, archive {len(reads)}, retained {len(retained)}", flush=True)
     fresh, coverage = [], list(retained.values())
-    def collect(job):
+    deadline = time.monotonic() + 30 * 60
+    def collect(job, final):
         code, month = job
         checked = reads.get(job, today.isoformat())
         if job in reads:
             path = options.archive_manifest.parent / code / (month + '.json.gz')
             items = json.loads(gzip.decompress(path.read_bytes()))['records']
         else:
-            items = fetch_month(key, code, month)
+            items = fetch_month(key, code, month, daily_page(deadline, (5, 15) if final else (2, 5)))
         normalized = [normalize(item,code,month,targets,checked) for item in items
                       if sale_identity_matches(item, identities.get((code, targets.get((code, norm(item.get('aptNm')))))))]
         normalized = [r for r in normalized if r and r['거래일'] <= cutoff.isoformat()]
@@ -367,19 +382,45 @@ def main():
         print(f'{code} {month}: total {len(items)}, target {len(normalized)}', flush=True)
         return normalized, {'region':code,'month':month,'apiTotalRows':len(items),'targetRows':len(normalized), 'checkedOn':checked,
                             'via':'archive' if job in reads else 'api'}
+    failed = set()
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-        for records, info in pool.map(collect, jobs):
-            fresh.extend(records)
-            coverage.append(info)
+        for final in (False, True):
+            pending = {job: pool.submit(collect, job, final) for job in jobs}
+            jobs = []
+            for job, task in pending.items():
+                try:
+                    records, info = task.result()
+                except TemporaryFailure as error:
+                    if not final:
+                        jobs.append(job)
+                    else:
+                        failed.add(job)
+                        print(f"::warning::{job[0]}/{job[1]} not refreshed: {error}")
+                    continue
+                fresh.extend(records)
+                coverage.append(info)
+            if not jobs:
+                break
+    if failed and (len(coverage) == len(retained) or seed.get('mappingHash', mapping) != mapping):
+        raise CollectionError('No successful refresh or incomplete mapping migration; retaining publication')
+    prior = {(e['region'], e['month']): e for e in seed.get('automaticCoverage', [])}
+    for job in failed:
+        historical.pop(job, None)
+        if job in prior:
+            entry = prior[job]
+            coverage.append(dict(entry, checkedOn=entry.get('checkedOn',seed['asOf'])))
     previous = [row for row in old if row['단지명'] not in historical.get(
         (row['지역코드'], row['거래일'][:7].replace('-', '')), ())]
-    rows = replace_months(previous, fresh, set(refresh))
+    rows = replace_months(previous, fresh, set(refresh) - failed)
     coverage.sort(key=lambda e: (e['region'], e['month']))
     for entry in coverage:
         code, month = entry['region'], entry['month']
         for name in historical.get((code, month), ()):
             verified_history[(code, month, name)] = {'region': code, 'month': month, 'name': name}
     meta = summarize(seed, rows, today.isoformat(), cutoff, coverage)
+    meta['pendingRefresh'] = sorted('/'.join(job) for job in failed)
+    if failed:
+        meta['note'] += f' 일부 갱신 지연 {len(failed)}개 지역·월.'
     meta['mappingHash'] = mapping
     meta['targetHistoryCoverage'] = list(verified_history.values())
     meta['trackedTargets'] = [{'code': code, 'n': name} for (code, _), name in sorted(canonical.items())]

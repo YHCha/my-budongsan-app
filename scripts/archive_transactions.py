@@ -9,7 +9,7 @@ import os
 import subprocess
 import time
 
-from update_site_transactions import CollectionError, KST, fetch_month, fetch_page, months, normalize, norm
+from update_site_transactions import CollectionError, TemporaryFailure, daily_page, KST, fetch_month, fetch_page, months, normalize, norm
 
 LEGACY_REGIONS = ('11170', '11680', '11710', '41131', '41135', '41597')
 PRE_SUJI_REGIONS = ('11170', '11680', '11710', '41131', '41133', '41135', '41597')
@@ -38,7 +38,8 @@ def plan(manifest, cutoff, batch=12):
     missing = [j for j in all_jobs if '/'.join(j) not in entries and j not in recent][:batch]
     audit = sorted((j for j in all_jobs if '/'.join(j) in entries and j not in recent),
                    key=lambda j: (entries['/'.join(j)]['checkedAt'], j))[:batch]
-    return sorted(recent | set(missing) | set(audit))
+    retry = {tuple(key.split('/')) for key in manifest.get('pendingRefresh', [])}
+    return sorted(recent | set(missing) | set(audit) | (retry & set(all_jobs)))
 
 
 def missing_jobs(manifest, cutoff):
@@ -123,9 +124,29 @@ def collect(directory, cutoff, fetcher, dry_run=False, batch=12, now=None, jobs=
     checked = now or datetime.now(KST).isoformat()
     pending = {}
     selected = plan(manifest, cutoff, batch) if jobs is None else jobs
-    for code, month in selected:
+    failed = []
+    def attempts():
+        batch = selected
+        for attempt in range(3):
+            retry = []
+            for code, month in batch:
+                yield code, month, retry, attempt
+            if not retry:
+                break
+            batch = retry
+    for code, month, retry, attempt in attempts():
         key = code + '/' + month
-        items = fetcher(code, month)
+        try:
+            items = fetcher(code, month)
+        except TemporaryFailure as error:
+            if jobs is not None:
+                raise
+            if attempt < 2:
+                retry.append((code, month))
+            else:
+                failed.append(key)
+                print(f'::warning::{key} not refreshed: {error}')
+            continue
         data = partition(code, month, items, checked)
         previous = manifest['partitions'].get(key)
         # A successful but suspicious drop requires manual investigation, never silent deletion.
@@ -138,6 +159,10 @@ def collect(directory, cutoff, fetcher, dry_run=False, batch=12, now=None, jobs=
             print(f'Validated {key}: {len(items)} records', flush=True)
     if sum(e['bytes'] for e in manifest['partitions'].values()) > MAX_ARCHIVE:
         raise CollectionError('Archive size budget exceeded; move to object storage before expanding')
+    if jobs is None:
+        if failed and not pending:
+            raise CollectionError('No successful archive refresh')
+        manifest['pendingRefresh'] = failed
     total = len(REGIONS) * len(list(months(START, cutoff)))
     manifest.update(contractMonthThrough=cutoff.strftime('%Y%m'),
                     completedPartitions=len(manifest['partitions']), expectedPartitions=total,
@@ -234,7 +259,7 @@ def main():
     key = os.environ.get('MOLIT_SERVICE_KEY', '').strip()
     if not key:
         raise CollectionError('MOLIT_SERVICE_KEY is not configured')
-    pages = PacedPages()
+    pages = PacedPages() if args.full_backfill else PacedPages(daily_page(time.monotonic() + 35*60, ()))
     fetcher = lambda c, m: fetch_month(key, c, m, fetcher=pages)
     if args.full_backfill:
         expected = os.environ.get('ARCHIVE_EXPECTED')

@@ -68,6 +68,28 @@ class ArchiveTests(unittest.TestCase):
             with self.assertRaises(a.CollectionError):
                 a.load(directory)
 
+    def test_partial_daily_retries_preserve_prior_and_recover(self):
+        jobs = [('11170','202001'), ('11680','202001')]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(a, 'plan', return_value=jobs):
+            directory = Path(tmp)
+            day = date(2020,1,31)
+            before = a.collect(directory,day,lambda *_:[self.item()],now='2020-02-01')
+            calls = []
+            def fetch(code, month):
+                calls.append(code)
+                if code == '11170':
+                    raise a.TemporaryFailure('timeout')
+                return [self.item(cdealType='O')]
+            result = a.collect(directory,day,fetch,now='2020-02-02')
+            self.assertEqual(calls,['11170','11680','11170','11170'])
+            self.assertEqual(result['pendingRefresh'],['11170/202001'])
+            self.assertEqual(result['partitions']['11170/202001'],before['partitions']['11170/202001'])
+            self.assertEqual(result['partitions']['11680/202001']['checkedAt'],'2020-02-02')
+            with self.assertRaises(a.CollectionError):
+                a.collect(directory,day,lambda *_:fetch('11170','202001'))
+            self.assertEqual(a.load(directory),result)
+            self.assertEqual(a.collect(directory,day,lambda *_:[self.item()])['pendingRefresh'],[])
+
     def test_later_partition_failure_writes_nothing(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(a, 'plan', return_value=[('11170', '202001'), ('11680', '202001')]):
             def fetch(code, month):

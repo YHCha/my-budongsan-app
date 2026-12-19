@@ -73,6 +73,27 @@ class RefreshTests(unittest.TestCase):
         with self.assertRaises(m.CollectionError):
             m.fetch_month('not-a-key','41135','202609',lambda *a:(1,[{},{}]))
 
+    def test_partial_refresh_preserves_failed_month_and_date(self):
+        import os, sys, tempfile
+        from unittest.mock import patch
+        seed = dict(note='',asOf='2026-10-02',includedRows=1,complexes=[dict(code='41135',n=self.row()['단지명'])],
+                    automaticCoverage=[dict(region='41135',month='202609',checkedOn='2026-10-01')])
+        def fetch(key, code, month, fetcher):
+            if month == '202609':
+                raise m.TemporaryFailure('timeout')
+            return []
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ,MOLIT_SERVICE_KEY='test'), patch.object(
+                sys,'argv',['test','--data-dir',tmp]), patch.object(m,'load_previous', return_value=(seed,[self.row()])), patch.object(
+                m,'catalog_candidates',return_value=[]), patch.object(m,'EXTRA_TARGETS',{}), patch.object(
+                m,'months',return_value=['202609','202610']), patch.object(m,'fetch_month',side_effect=fetch) as api, patch.object(
+                m,'summarize',side_effect=lambda seed,rows,day,cutoff,coverage:dict(seed,automaticCoverage=coverage,rawRows=len(rows))):
+            m.main()
+            bundle=json.loads((Path(tmp)/'latest.json').read_text(encoding='utf8'))
+            self.assertEqual(api.call_count,3)
+            self.assertIn('142000',bundle['transactionsCsv'])
+            self.assertEqual(bundle['snapshot']['pendingRefresh'],['41135/202609'])
+            self.assertEqual(bundle['snapshot']['automaticCoverage'][0]['checkedOn'],'2026-10-01')
+
     def test_empty_replacement_aborts(self):
         with self.assertRaises(m.CollectionError):
             m.replace_months([self.row()],[],{('41135','202609')})
